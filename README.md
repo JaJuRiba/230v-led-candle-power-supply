@@ -1,6 +1,6 @@
 # 230 V Mains-Powered LED Candle Supply — V1
 
-**Concept only. No 230 V schematic, installation approval, or manufacturing release.**
+**[M3: integrated supply development](hardware/m3/README.md)** — shared secondary buck and five protected ports under study. No manufacturing, mains or installation release. The earlier prototypes below are DC-only.
 
 The eventual design takes 230 V AC mains input and provides a shared, securely configurable, isolated DC voltage for one to five LED candles, with individual protection for each output. A separate Shelly relay is intended to handle scheduling in the eventual installation. The final power-supply rating is open. The first prototype uses only low-voltage DC from an external, isolated, current-limited supply. The reference settings are 3.0 V and 4.5 V; the 1.5–6 V range is optional.
 
