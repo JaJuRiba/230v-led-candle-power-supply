@@ -1,5 +1,7 @@
 # M3 | One voltage regulator, five current limits
 
+[Simulation results and circuit budgets](simulation.md) · [Five-port model](ports.cir) · [Weld fault model](weld.cir)
+
 **Offline secondary design. NOT FOR FABRICATION OR ENERGIZATION.** No external module substituted. P1 remains DC-only. No branch or primary connection released.
 
 ```mermaid

@@ -1,0 +1,26 @@
+M3 secondary, high-side weld at t=0; NOT FOR FABRICATION OR ENERGIZATION
+* mode 0=3V, 1=4.5V. Effective L and C, not part markings.
+.param mode=0 lag=1u induct=15u cap=47u start=3.09515+1.515*mode
+.param trip=3.22+1.61*mode
+Vfault sw 0 14
+L1 sw sense {induct} ic=0.6
+Resr sense store 10m
+C1 store 0 {cap} ic={start}
+* First trip only: delay line carries ideal comparator decision to breaker.
+Bcmp edge 0 V=V(sense)>{trip}?1:0
+Rsrc edge tx 50
+Tlag tx 0 rx 0 Z0=50 TD={lag}
+Rterm rx 0 50
+Sguard sense bank 0 rx bilateral on
+.model bilateral sw(ron=0.035 roff=1e10 vt=-0.25 vh=0.01)
+Cbank bank 0 5u ic={start}
+Rleak bank 0 100meg
+* Zero load; no help from sinks. Stop before LC reversal.
+.tran 2n 12u uic
+.meas tran detect when v(edge)=0.5 rise=1
+.meas tran opened when v(rx)=0.26 rise=1
+.meas tran peak max v(bank)
+.meas tran tracking find v(bank) when v(edge)=0.5 rise=1
+.meas tran residual find v(bank) at=11.99u
+.meas tran current find i(L1) when v(rx)=0.26 rise=1
+.end

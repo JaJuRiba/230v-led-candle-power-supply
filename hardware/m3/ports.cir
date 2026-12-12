@@ -1,0 +1,24 @@
+M3 static dummy ports: NOT FOR FABRICATION OR ENERGIZATION
+* Sweep the dummy short across every output, 0=all healthy.
+.param mode=0 fault=0 rail=(3.015+1.5*mode)*0.99
+Vreg sense 0 {rail}
+Rguard sense bank 35m
+Iaux bank 0 4m
+.subckt port in out params: bad=0
+* Black box current limit; no dynamics or reverse protection modeled.
+Blim in local I=min(80m,max(0,V(in,local)/0.135))
+Rlead local out 0.2
+Rtest out 0 {bad?0.01:1e9}
+Itest out 0 {bad?0:50m}
+.ends
+X1 bank p1 port bad={fault==1}
+X2 bank p2 port bad={fault==2}
+X3 bank p3 port bad={fault==3}
+X4 bank p4 port bad={fault==4}
+X5 bank p5 port bad={fault==5}
+.control
+op
+print v(bank) v(p1) v(p2) v(p3) v(p4) v(p5) i(Vreg)
+quit
+.endc
+.end
