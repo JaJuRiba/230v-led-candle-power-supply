@@ -1,0 +1,18 @@
+M3 secondary review: current conditioning downstream of all upstream storage
+* Initial condition represents the instant AFTER an ideal input voltage step.
+* VINIT includes the capacitive feedthrough of CX; no peak of that edge inferred.
+.param H=6.2 VINIT=3.10 CB=5u CX=1n RPATH=0.1 ILIM=0.4
+.param TFAST=50n TSTOP=1u TSTEP=0.25n INITIALARM=0
+.options reltol=1e-6 vntol=1e-8
+Vfault upstream 0 {H}
+Cfeed upstream bank {CX} ic={H-VINIT}
+Cbank bank 0 {CB} ic={VINIT}
+* Never derives cutoff or feedback timing from a component model.
+* Keep limiter disabled until TFAST, then cap the passive path at ILIM.
+Vmode armed 0 PWL(0 {INITIALARM} {TFAST} {INITIALARM} {TFAST+1p} 1)
+Bpath upstream bank I=max(0,min((v(upstream)-v(bank))/RPATH,ILIM+(1-v(armed))*1e6))
+Vmarker marker 0 PWL(0 0 {TSTOP} 1 {TSTOP+1n} 0)
+.tran {TSTEP} {TSTOP+1n} 0 {TSTEP} uic
+.meas tran endpoint FIND v(bank) AT={TSTOP}
+.meas tran peak MAX v(bank) FROM=0 TO={TSTOP}
+.end

@@ -21,6 +21,8 @@ KiCad 10.0.8 root export: 0 ERC errors and warnings; [72 nets checked](check_sta
 
 [Current-conditioned higher rail and local-capacitor weld](conditioned_weld.md): a local capacitor after the conditioner bypasses its forward limit during a final-pass short. With 4.7 µF effective, 7/24 modeled cases miss the provisional output ceiling at 250 ns after overdrive; 0.47 µF sensitivity is not a qualified regulator bypass. No new candidate wired into the KiCad hierarchy. Keep the revision E feeds open.
 
+[Downstream current conditioning](output_conditioner.md) moves the candidate limiter after the regulator storage. The instantaneous 400 mA control passes all modeled points; 50 ns already misses 3/36 at a 6.2 V weld stimulus. The screen derives a bank charge budget and rejects a fixed ballast or the prior TPS25947 lead for this role. No new part or feed is qualified.
+
 ## Guard and bias
 
 [Guard](Guard.kicad_sch) connects PERMIT to U502 IN+ and the detector to Q501 drain. IN− (BLOCK) is pulled high to DRV12, **not** to logic power. A future independent inhibit must tolerate that domain and keep the path off through bias loss. Do not bridge the open power interfaces. The UCC27517DBVR drives both gates relative to secondary ground, not relative to their moving common source. TI lists 23 ns maximum IN+ delay at 12 V with 1.8 nF; do not extend that test to this pair.[5]
