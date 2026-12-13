@@ -4,8 +4,15 @@ module test_admission;
   always #0.5 clk = !clk;
   reg common_ok = 1, arm = 1;
   reg [4:0] out_dead = 5'b11111, out_good = 0, fault = 0;
+  reg frame_seq = 0, send_frame = 1;
+  reg [4:0] current_valid = '1, current_trip = 0;
+  // A complete, timely frame per observation tick unless fault-injected.
+  always @(negedge clk) if (send_frame) frame_seq <= !frame_seq;
   wire [4:0] run;
-  admission dut(clk, common_ok, arm, out_dead, out_good, fault, run);
+  admission dut(.clk(clk), .common_ok(common_ok), .arm(arm),
+                .out_dead(out_dead), .out_good(out_good), .fault(fault),
+                .frame_seq(frame_seq), .current_valid(current_valid),
+                .current_trip(current_trip), .run(run));
   integer checks = 0;
   localparam integer DWELL = 28;
 
@@ -25,6 +32,9 @@ module test_admission;
     out_dead = '1;
     out_good = 0;
     fault = 0;
+    current_valid = '1;
+    current_trip = 0;
+    send_frame = 1;
     sample(1);
     common_ok = 1;
     sample(3);
@@ -175,6 +185,79 @@ module test_admission;
     fresh_arm();
     expect_run(1, "fresh ARM after common recovery starts again at port 1");
     $display("PASS common veto: async removal and fresh-edge rearm");
+
+    for (integer p = 0; p < 5; p++) begin
+      reset_session();
+      fresh_arm();
+      for (integer q = 0; q < p; q++) advance(q);
+      healthy(p);
+      sample(DWELL-1);
+      current_trip[p] = 1;   // FLAG silent; voltage still within its window.
+      sample(1);
+      expect_run(first_n(p), "overcurrent on final trial tick vetoes admission");
+      current_trip = 0;
+      sample(DWELL+1);
+      expect_run(first_n(p), "current fault does not retry or admit next port");
+
+      for (integer invalid = 0; invalid <= 1; invalid++) begin
+        reset_session();
+        fresh_arm();
+        for (integer q = 0; q < 5; q++) advance(q);
+        if (invalid) current_valid[p] = 0;
+        else current_trip[p] = 1;
+        sample(1);
+        expect_run(5'b11111 ^ (5'b00001 << p), "only online port with bad current observation drops");
+        current_valid = '1;
+        current_trip = 0;
+        sample(3);
+        expect_run(5'b11111 ^ (5'b00001 << p), "valid current recovery cannot restore RUN");
+      end
+    end
+    $display("PASS silent FLAG: current trip during admission; selective trip or invalid while online");
+
+    reset_session();
+    current_valid[4] = 0;
+    fresh_arm();
+    expect_run(0, "invalid inactive receiver blocks ARM");
+    current_valid = '1;
+    sample(1);
+    expect_run(0, "receiver recovery with held ARM cannot start");
+    fresh_arm();
+    current_valid[0] = 0;
+    sample(1);
+    expect_run(0, "invalid first trial observation removes RUN without dwell");
+
+    reset_session();
+    fresh_arm();
+    advance(0);
+    healthy(1);
+    send_frame = 0;
+    sample(2); // One frame may already be staged; next edge repeats it.
+    expect_run(0, "frozen frame drops both trial and accepted port");
+    send_frame = 1;
+    sample(3);
+    expect_run(0, "new frames cannot restore commands after a frame loss");
+
+    for (integer parity = 0; parity < 2; parity++) begin
+      reset_session();
+      fresh_arm();
+      for (integer p = 0; p < 5; p++) advance(p);
+      #0.001;
+      if (frame_seq != parity[0]) begin
+        sample(1);
+        #0.001;
+      end
+      if (frame_seq !== parity[0]) $fatal(1, "freeze parity setup failed");
+      send_frame = 0;
+      sample(1);
+      expect_run('1, "last fresh frame is usable");
+      sample(1);
+      expect_run(0, "missing frame clears every online command on first stale tick");
+      send_frame = 1;
+      sample(3);
+      expect_run(0, "online frame recovery cannot restore commands");
+    end
+    $display("PASS acquisition: blocks invalid ARM, rejects first invalid trial tick and frozen frames at both levels");
     $display("PASS %0d RUN assertions", checks);
     $finish(0);
   end

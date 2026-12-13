@@ -22,7 +22,7 @@ KiCad 10.0.8 root export: 0 ERC errors and warnings; [88 nets checked](check_cur
 
 ## Admission policy and alternative power-path screens
 
-[Five-port admission controller](admission.md): editable RTL implements default-off, one-at-a-time admission with voltage checks, delayed fault observation, selective branch removal and deliberate rearm. The digital testbench exercises all five fault positions during startup and after admission. The modeled FLAG signal is not hardware-qualified: near-match limiting may not assert it. Active telemetry, bias and output gates remain open; RUN1–5 are undriven.
+[Five-port admission controller](admission.md): editable RTL implements default-off staged admission, selective branch removal and deliberate rearm. A fresh current frame is required every tick; invalid or overcurrent readings stop the affected command even with matched voltage and no FLAG. Tests cover all five ports during startup and online, including whole-frame loss. No hardware receiver, bias or actuator is qualified; RUN1–5 are undriven.
 
 [Current-conditioned higher rail and local-capacitor weld](conditioned_weld.md): a local capacitor after the conditioner bypasses its forward limit during a final-pass short. With 4.7 µF effective, 7/24 modeled cases miss the provisional output ceiling at 250 ns after overdrive; 0.47 µF sensitivity is not a qualified regulator bypass. No new candidate wired into the KiCad hierarchy. Keep the revision E feeds open.
 

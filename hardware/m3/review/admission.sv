@@ -6,17 +6,24 @@ module admission #(
 )(
   input wire clk, common_ok, arm,
   input wire [4:0] out_dead, out_good, fault,
+  input wire frame_seq,
+  input wire [4:0] current_valid, current_trip,
   output wire [4:0] run
 );
   localparam [1:0] IDLE = 0, OBSERVE = 1, ISSUE = 2, HALTED = 3;
   reg [1:0] state;
-  reg seen_arm_low, good_last;
+  reg seen_arm_low, good_last, last_frame_seq;
   reg [4:0] accepted, trial, run_q;
   reg [$clog2(OBS_TICKS)-1:0] age;
-  wire [4:0] healthy = out_good & ~out_dead & ~fault;
+  // The receiver commits exactly one coherent, newly acquired frame per tick.
+  // A repeated sequence bit never extends permission, even if its payload
+  // still reads healthy. Per-channel validity preserves fault selectivity.
+  wire frame_fresh = frame_seq != last_frame_seq;
+  wire [4:0] current_ok = {5{frame_fresh}} & current_valid & ~current_trip;
+  wire [4:0] healthy = out_good & ~out_dead & ~fault & current_ok;
   wire [4:0] failed_accepted = accepted & ~healthy;
   wire [4:0] uncommanded = ~(accepted | trial);
-  wire inactive_ok = (uncommanded & ~(out_dead & ~out_good & ~fault)) == 0;
+  wire inactive_ok = (uncommanded & ~(out_dead & ~out_good & ~fault & current_ok)) == 0;
   wire trial_good = (trial & healthy) == trial;
   wire [4:0] next_trial = (~accepted) & (accepted + 5'b00001);
   assign run = common_ok ? run_q : 5'b0;
@@ -30,7 +37,9 @@ module admission #(
       run_q <= 0;
       age <= 0;
       good_last <= 0;
+      last_frame_seq <= 0;
     end else begin
+      last_frame_seq <= frame_seq;
       // A branch loss never reenables that branch in this session.
       accepted <= accepted & healthy;
       // Register each physical command; trial-to-accepted transfer must not
@@ -48,7 +57,7 @@ module admission #(
           end
         end
         OBSERVE: begin
-          if ((failed_accepted != 0) || !inactive_ok || ((trial & fault) != 0)) begin
+          if ((failed_accepted != 0) || !inactive_ok || ((trial & (fault | ~current_ok)) != 0)) begin
             trial <= 0;
             run_q <= accepted & healthy;
             state <= HALTED;
