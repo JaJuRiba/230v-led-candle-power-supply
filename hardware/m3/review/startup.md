@@ -1,5 +1,7 @@
 # M3 D | Default-off ports and matched startup
 
+This is the revision D record. [Revision E](staged.md) replaces the one undriven command with five independent inputs and retains the open power paths; the closure and collapse studies here are unchanged.
+
 **NOT FOR FABRICATION OR ENERGIZATION.** The five ON pull-downs and series resistors are in the editable review schematic; the precharge circuit, comparator, state machine, actuator changes and PORT_RUN driver are **not** implemented. No feed was joined. These are isolated secondary models, not a source-to-load or silicon simulation.
 
 ## Port enable interface in the root

@@ -1,10 +1,10 @@
-# M3 D | Secondary schematic review — production blocked
+# M3 E | Secondary schematic review — production blocked
 
 **NOT FOR FABRICATION OR ENERGIZATION.** [Project](m3.kicad_pro) · [Root](m3.kicad_sch) · [Monitor](Monitor.kicad_sch) · [PDF](m3.pdf) · [Netlist](net.xml) · [ERC](erc.rpt)
 
-**Release decision:** [Primary and fit](m3primary.md) · [Buck](buck.md) · [Five ports](ports.md) · [Matched startup and reverse collapse](startup.md). All five branches are drawn, none is powered. The root joins the sense, logic and return nets. CUT12 and DRV12 have no source. BUCK_OUT → PRE and SW_OUT → BANK are intentionally open. XR13 is the bank witness, not a supply. XR14 is the open PORT_RUN control interface. Do not connect these gaps.
+**Release decision:** [Primary and fit](m3primary.md) · [Buck](buck.md) · [Five ports](ports.md) · [Matched closure (D)](startup.md) · [Staged startup and reverse-path decision (E)](staged.md). All five branches are drawn, none is powered. The root joins the sense, logic and return nets. CUT12 and DRV12 have no source. BUCK_OUT → PRE and SW_OUT → BANK are intentionally open. XR13 is the BANK witness; XR14–18 are five independent, undriven RUN inputs. Do not connect these gaps.
 
-**Combined screen:** the proposed buck misses the low-mode monitor boundary by 12.89 mV. With the provisional 350 mΩ port resistance rather than 135 mΩ, subtract another 10.75 mV from the isolated buck study's healthy minima: 2.92444 / 4.39895 V before dynamics. The nominal 70 mA limit is conditional at 3.3 V. Each port now has its own ON pull-down and separate series command resistor; PORT_RUN has no driver. Matched closure improves normal startup in the model but provides no reverse isolation during a hard PRE collapse. No complete source-to-load simulation is claimed.
+**Combined screen:** the proposed buck misses the low-mode monitor boundary by 12.89 mV. With the provisional 350 mΩ port resistance rather than 135 mΩ, subtract another 10.75 mV from the isolated buck study's healthy minima: 2.92444 / 4.39895 V before dynamics. The nominal 70 mA limit is conditional at 3.3 V. Post-closure staged loading reduces the ideal current peak but cannot rescue excessive source impedance or a failed enable. Matched closure provides no reverse isolation during a hard PRE collapse. No complete source-to-load simulation is claimed.
 
 ![Root](svg/m3.svg)
 ![Monitor](svg/m3-Monitor.svg)
@@ -15,7 +15,7 @@
 ![Buck](svg/m3-Buck.svg)
 ![Ports](svg/m3-Ports.svg)
 
-KiCad 10.0.8 root export: 0 ERC errors and warnings; 68 nets, with exact critical memberships and otherwise unchanged connectivity against C. XR markers are review endpoints only. XML source path shortened to the filename. Passive pins do not check drive or power. Extracted CLI reported a missing global api.v1.schema.json resource separately. No qualified mains source, mode interlock, sequencer or complete feed. No PCB or factory files.
+KiCad 10.0.8 root export: 0 ERC errors and warnings; [72 nets checked](check_staged_net.py): exact new control nets, all other pin memberships unchanged against D (`be9e61c`). The audit rejects a bridged RUN1/RUN2 and a bridged SW_OUT/BANK. To reproduce, export the root with `kicad-cli sch export netlist --format kicadxml -o review.xml m3.kicad_sch` and run `python3 -B check_staged_net.py review.xml --baseline /path/to/revision-D-net.xml`. XR markers are review endpoints only. XML source path shortened to the filename. Passive pins do not check drive or power. Extracted CLI reported a missing global api.v1.schema.json resource separately. No qualified mains source, mode interlock, sequencer or complete feed. No PCB or factory files.
 
 ## Guard and bias
 

@@ -2,13 +2,13 @@
 <export version="E">
   <design>
     <source>m3.kicad_sch</source>
-    <date>2026-12-13T15:59:52</date>
+    <date>2026-12-13T16:40:01</date>
     <tool>Eeschema 10.0.8+dfsg-2</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>M3 | NOT FOR FABRICATION OR ENERGIZATION</title>
         <company />
-        <rev>D</rev>
+        <rev>E</rev>
         <date />
         <source>m3.kicad_sch</source>
         <comment number="1" value="" />
@@ -303,7 +303,95 @@
       <property name="exclude_from_bom" />
       <property name="exclude_from_board" />
       <sheetpath names="/" tstamps="/" />
-      <tstamps>dbd6da67-b97c-5622-8742-6383670407fe</tstamps>
+      <tstamps>83bc382d-acd6-5cfa-a0dc-dd4e6c46bf72</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XR15">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description="" />
+      <property name="Sheetname" value="m3" />
+      <property name="Sheetfile" value="m3.kicad_sch" />
+      <property name="exclude_from_bom" />
+      <property name="exclude_from_board" />
+      <sheetpath names="/" tstamps="/" />
+      <tstamps>69c0c5d2-1b47-56d0-a988-1fc83cea40af</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XR16">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description="" />
+      <property name="Sheetname" value="m3" />
+      <property name="Sheetfile" value="m3.kicad_sch" />
+      <property name="exclude_from_bom" />
+      <property name="exclude_from_board" />
+      <sheetpath names="/" tstamps="/" />
+      <tstamps>bd30f83b-7a9e-5ceb-b4f2-923cc9f375cc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XR17">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description="" />
+      <property name="Sheetname" value="m3" />
+      <property name="Sheetfile" value="m3.kicad_sch" />
+      <property name="exclude_from_bom" />
+      <property name="exclude_from_board" />
+      <sheetpath names="/" tstamps="/" />
+      <tstamps>31fce667-f61f-561c-ae18-e1f70eb13ae3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XR18">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description="" />
+      <property name="Sheetname" value="m3" />
+      <property name="Sheetfile" value="m3.kicad_sch" />
+      <property name="exclude_from_bom" />
+      <property name="exclude_from_board" />
+      <sheetpath names="/" tstamps="/" />
+      <tstamps>a697012c-b6da-5e4a-9395-ac1d60f3c68f</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2602,35 +2690,47 @@
       <node ref="U605" pin="7" pinfunction="OUT_7" pintype="output" />
       <node ref="U605" pin="8" pinfunction="OUT_8" pintype="passive" />
     </net>
-    <net code="38" name="/Ports/PORT_RUN" class="Default">
+    <net code="38" name="/Ports/RUN1" class="Default">
       <node ref="R621" pin="1" pintype="passive" />
-      <node ref="R622" pin="1" pintype="passive" />
-      <node ref="R623" pin="1" pintype="passive" />
-      <node ref="R624" pin="1" pintype="passive" />
-      <node ref="R625" pin="1" pintype="passive" />
       <node ref="XR14" pin="1" pintype="passive" />
     </net>
-    <net code="39" name="/Ports/SET1" class="Default">
+    <net code="39" name="/Ports/RUN2" class="Default">
+      <node ref="R622" pin="1" pintype="passive" />
+      <node ref="XR15" pin="1" pintype="passive" />
+    </net>
+    <net code="40" name="/Ports/RUN3" class="Default">
+      <node ref="R623" pin="1" pintype="passive" />
+      <node ref="XR16" pin="1" pintype="passive" />
+    </net>
+    <net code="41" name="/Ports/RUN4" class="Default">
+      <node ref="R624" pin="1" pintype="passive" />
+      <node ref="XR17" pin="1" pintype="passive" />
+    </net>
+    <net code="42" name="/Ports/RUN5" class="Default">
+      <node ref="R625" pin="1" pintype="passive" />
+      <node ref="XR18" pin="1" pintype="passive" />
+    </net>
+    <net code="43" name="/Ports/SET1" class="Default">
       <node ref="R601" pin="1" pintype="passive" />
       <node ref="U601" pin="5" pinfunction="SETI_5" pintype="passive" />
     </net>
-    <net code="40" name="/Ports/SET2" class="Default">
+    <net code="44" name="/Ports/SET2" class="Default">
       <node ref="R602" pin="1" pintype="passive" />
       <node ref="U602" pin="5" pinfunction="SETI_5" pintype="passive" />
     </net>
-    <net code="41" name="/Ports/SET3" class="Default">
+    <net code="45" name="/Ports/SET3" class="Default">
       <node ref="R603" pin="1" pintype="passive" />
       <node ref="U603" pin="5" pinfunction="SETI_5" pintype="passive" />
     </net>
-    <net code="42" name="/Ports/SET4" class="Default">
+    <net code="46" name="/Ports/SET4" class="Default">
       <node ref="R604" pin="1" pintype="passive" />
       <node ref="U604" pin="5" pinfunction="SETI_5" pintype="passive" />
     </net>
-    <net code="43" name="/Ports/SET5" class="Default">
+    <net code="47" name="/Ports/SET5" class="Default">
       <node ref="R605" pin="1" pintype="passive" />
       <node ref="U605" pin="5" pinfunction="SETI_5" pintype="passive" />
     </net>
-    <net code="44" name="/SEC_RET" class="Default">
+    <net code="48" name="/SEC_RET" class="Default">
       <node ref="C301" pin="2" pintype="passive" />
       <node ref="C302" pin="2" pintype="passive" />
       <node ref="C303" pin="2" pintype="passive" />
@@ -2694,76 +2794,76 @@
       <node ref="U701" pin="1" pinfunction="PGND_1" pintype="passive" />
       <node ref="U701" pin="9" pinfunction="PAD_9" pintype="passive" />
     </net>
-    <net code="45" name="unconnected-(U301-NC-Pad1)" class="Default">
+    <net code="49" name="unconnected-(U301-NC-Pad1)" class="Default">
       <node ref="U301" pin="1" pinfunction="NC_1" pintype="no_connect" />
     </net>
-    <net code="46" name="unconnected-(U301-NC-Pad7)" class="Default">
+    <net code="50" name="unconnected-(U301-NC-Pad7)" class="Default">
       <node ref="U301" pin="7" pinfunction="NC_7" pintype="no_connect" />
     </net>
-    <net code="47" name="unconnected-(U301-NC-Pad8)" class="Default">
+    <net code="51" name="unconnected-(U301-NC-Pad8)" class="Default">
       <node ref="U301" pin="8" pinfunction="NC_8" pintype="no_connect" />
     </net>
-    <net code="48" name="unconnected-(U301-TEMP-Pad3)" class="Default">
+    <net code="52" name="unconnected-(U301-TEMP-Pad3)" class="Default">
       <node ref="U301" pin="3" pinfunction="TEMP_3" pintype="passive+no_connect" />
     </net>
-    <net code="49" name="unconnected-(U301-TRIM/NR-Pad5)" class="Default">
+    <net code="53" name="unconnected-(U301-TRIM/NR-Pad5)" class="Default">
       <node ref="U301" pin="5" pinfunction="TRIM/NR_5" pintype="passive+no_connect" />
     </net>
-    <net code="50" name="unconnected-(U402-Q_N-Pad3)" class="Default">
+    <net code="54" name="unconnected-(U402-Q_N-Pad3)" class="Default">
       <node ref="U402" pin="3" pinfunction="Q_N_3" pintype="passive+no_connect" />
     </net>
-    <net code="51" name="unconnected-(U501-EN-Pad3)" class="Default">
+    <net code="55" name="unconnected-(U501-EN-Pad3)" class="Default">
       <node ref="U501" pin="3" pinfunction="EN_3" pintype="passive+no_connect" />
     </net>
-    <net code="52" name="unconnected-(U501-NC-Pad4)" class="Default">
+    <net code="56" name="unconnected-(U501-NC-Pad4)" class="Default">
       <node ref="U501" pin="4" pinfunction="NC_4" pintype="no_connect" />
     </net>
-    <net code="53" name="unconnected-(U601-FLAG_N-Pad2)" class="Default">
+    <net code="57" name="unconnected-(U601-FLAG_N-Pad2)" class="Default">
       <node ref="U601" pin="2" pinfunction="FLAG_N_2" pintype="open_collector+no_connect" />
     </net>
-    <net code="54" name="unconnected-(U601-NC-Pad6)" class="Default">
+    <net code="58" name="unconnected-(U601-NC-Pad6)" class="Default">
       <node ref="U601" pin="6" pinfunction="NC_6" pintype="no_connect" />
     </net>
-    <net code="55" name="unconnected-(U601-NC-Pad9)" class="Default">
+    <net code="59" name="unconnected-(U601-NC-Pad9)" class="Default">
       <node ref="U601" pin="9" pinfunction="NC_9" pintype="no_connect" />
     </net>
-    <net code="56" name="unconnected-(U602-FLAG_N-Pad2)" class="Default">
+    <net code="60" name="unconnected-(U602-FLAG_N-Pad2)" class="Default">
       <node ref="U602" pin="2" pinfunction="FLAG_N_2" pintype="open_collector+no_connect" />
     </net>
-    <net code="57" name="unconnected-(U602-NC-Pad6)" class="Default">
+    <net code="61" name="unconnected-(U602-NC-Pad6)" class="Default">
       <node ref="U602" pin="6" pinfunction="NC_6" pintype="no_connect" />
     </net>
-    <net code="58" name="unconnected-(U602-NC-Pad9)" class="Default">
+    <net code="62" name="unconnected-(U602-NC-Pad9)" class="Default">
       <node ref="U602" pin="9" pinfunction="NC_9" pintype="no_connect" />
     </net>
-    <net code="59" name="unconnected-(U603-FLAG_N-Pad2)" class="Default">
+    <net code="63" name="unconnected-(U603-FLAG_N-Pad2)" class="Default">
       <node ref="U603" pin="2" pinfunction="FLAG_N_2" pintype="open_collector+no_connect" />
     </net>
-    <net code="60" name="unconnected-(U603-NC-Pad6)" class="Default">
+    <net code="64" name="unconnected-(U603-NC-Pad6)" class="Default">
       <node ref="U603" pin="6" pinfunction="NC_6" pintype="no_connect" />
     </net>
-    <net code="61" name="unconnected-(U603-NC-Pad9)" class="Default">
+    <net code="65" name="unconnected-(U603-NC-Pad9)" class="Default">
       <node ref="U603" pin="9" pinfunction="NC_9" pintype="no_connect" />
     </net>
-    <net code="62" name="unconnected-(U604-FLAG_N-Pad2)" class="Default">
+    <net code="66" name="unconnected-(U604-FLAG_N-Pad2)" class="Default">
       <node ref="U604" pin="2" pinfunction="FLAG_N_2" pintype="open_collector+no_connect" />
     </net>
-    <net code="63" name="unconnected-(U604-NC-Pad6)" class="Default">
+    <net code="67" name="unconnected-(U604-NC-Pad6)" class="Default">
       <node ref="U604" pin="6" pinfunction="NC_6" pintype="no_connect" />
     </net>
-    <net code="64" name="unconnected-(U604-NC-Pad9)" class="Default">
+    <net code="68" name="unconnected-(U604-NC-Pad9)" class="Default">
       <node ref="U604" pin="9" pinfunction="NC_9" pintype="no_connect" />
     </net>
-    <net code="65" name="unconnected-(U605-FLAG_N-Pad2)" class="Default">
+    <net code="69" name="unconnected-(U605-FLAG_N-Pad2)" class="Default">
       <node ref="U605" pin="2" pinfunction="FLAG_N_2" pintype="open_collector+no_connect" />
     </net>
-    <net code="66" name="unconnected-(U605-NC-Pad6)" class="Default">
+    <net code="70" name="unconnected-(U605-NC-Pad6)" class="Default">
       <node ref="U605" pin="6" pinfunction="NC_6" pintype="no_connect" />
     </net>
-    <net code="67" name="unconnected-(U605-NC-Pad9)" class="Default">
+    <net code="71" name="unconnected-(U605-NC-Pad9)" class="Default">
       <node ref="U605" pin="9" pinfunction="NC_9" pintype="no_connect" />
     </net>
-    <net code="68" name="unconnected-(U701-PG-Pad4)" class="Default">
+    <net code="72" name="unconnected-(U701-PG-Pad4)" class="Default">
       <node ref="U701" pin="4" pinfunction="PG_4" pintype="passive+no_connect" />
     </net>
   </nets>

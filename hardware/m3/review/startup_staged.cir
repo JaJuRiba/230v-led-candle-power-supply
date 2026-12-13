@@ -1,0 +1,20 @@
+M3 E post-closure startup fixture; ideal limiters, no silicon model
+* @PARAMS@
+Vsrc src 0 {target}
+Rfeed src pre {feed}
+Cpre pre 0 47u ic={target-overhead*feed}
+Rpath pre x 35m
+Lloop x bank 25n ic={overhead}
+Iaux bank 0 {overhead}
+Cbank bank 0 {bankcap} ic={target-overhead*(feed+35m)}
+* @PORTS@
+.options reltol=1e-6
+.tran 100n 5200u 0 {step} uic
+.meas tran bank_lo min v(bank) from=20u
+.meas tran bank_hi max v(bank) from=20u
+.meas tran loop_peak max i(Lloop) from=20u
+.meas tran source_peak max par('-i(Vsrc)') from=20u
+.meas tran bank_final find v(bank) at=5100u
+.meas tran source_final find par('-i(Vsrc)') at=5100u
+* @MEAS@
+.end

@@ -4,14 +4,14 @@
 
 ## Interface and pin audit
 
-In project `m3`, use sheet `Ports` (`Ports.kicad_sch`), sheet symbol UUID `6505ab1e-7430-44d0-8099-2fd3ecae06b0` under `2342916e-7009-576a-9c8e-0ad31bd841e5`. Register `M3Ports` as `${KIPRJMOD}/M3Ports.kicad_sym`. Three passive sheet pins: `BANK` (future post-disconnect positive, **leave open at XR13**, never PRE or AUX5), `SEC_RET` (floating common secondary return), and `PORT_RUN` (**undriven at XR14**). No protection bypass. Revision D removes the ON-to-BANK straps; see [startup interface](startup.md). No implemented ready sequencer, flag telemetry or per-port reset. ON toggling and bank brownouts can clear faults. Parent must prevent unsafe restart.
+In project `m3`, use sheet `Ports` (`Ports.kicad_sch`), sheet symbol UUID `6505ab1e-7430-44d0-8099-2fd3ecae06b0` under `2342916e-7009-576a-9c8e-0ad31bd841e5`. Register `M3Ports` as `${KIPRJMOD}/M3Ports.kicad_sym`. Seven passive sheet pins: `BANK` (future post-disconnect positive, **leave open at XR13**, never PRE or AUX5), `SEC_RET` (floating common secondary return), and `RUN1`–`RUN5` (**undriven at XR14–18**). No protection bypass. Revision E splits D's common command to support [staged load admission](staged.md). No implemented ready sequencer, flag telemetry or per-port reset. ON toggling and bank brownouts can clear faults. Parent must prevent unsafe restart.
 
 For i = 1…5, U601–605 are **MAX4995BAVB+T**, 10-pin UTQFN, not AUT or ATA. Ordering table and pin descriptions pp. 1, 7–8.[5]
 
 | Pins | Expected connection |
 |---|---|
 | 1, 10 IN | BANK; C601–605 pin 1, one local bypass per device |
-| 3 ON active high | Private ONi, between series R621–625 (1 kΩ from PORT_RUN) and pull-down R631–635 (10 kΩ to SEC_RET) |
+| 3 ON active high | Private ONi, between series R621–625 (1 kΩ from RUNi) and pull-down R631–635 (10 kΩ to SEC_RET) |
 | 4 GND | SEC_RET, as are the SETI resistor, pull-down and bypass capacitor pin 2s |
 | 5 SETI | private SETi to R601–605 pin 1, 412 kΩ; short quiet trace, no added capacitor, keep total ≤20 pF |
 | 7, 8 OUT | both tied to same private OUTi, C611–615 pin 1 and J601 odd pin 2i−1 |
@@ -49,7 +49,7 @@ Use ceramic IN and OUT bypasses per pp. 7–8, 11; require ≥1 µF effective ea
 
 ## Verification boundary
 
-Revision D root: KiCad CLI 10.0.8, BANK and PORT_RUN undriven and SEC_RET joined. ERC 0 errors / 0 warnings; SVG and XML exported from the root. The [netlist checker](check_startup_net.py) audits each ON branch and preserves all other revision C net memberships, including FLAG/NC and connector pairs. Duplicate power terminals use passive pins with one driving OUT per switch; ERC does not establish source availability. CLI reported missing API schema at startup. No silicon simulation, PCB or physical qualification.
+Revision E root: KiCad CLI 10.0.8, BANK and RUN1–5 undriven and SEC_RET joined. ERC 0 errors / 0 warnings; SVG and XML exported from the root. The [netlist checker](check_staged_net.py) checks exactly one local resistor and one virtual endpoint per RUN input, with all other revision D net memberships preserved. Duplicate power terminals use passive pins with one driving OUT per switch; ERC does not establish source availability. CLI reported missing API schema at startup. No silicon simulation, PCB or physical qualification.
 
 **NOT RUN** at either voltage: unloaded, one and five regulated 50 mA dummy sinks, cold start, load steps, rotating single fault with four healthy loads, collapse and restart. Nominal resistive equivalents 60 Ω / 90 Ω dissipate 150 / 225 mW at exact setpoints; allow ≥0.5 W derated and use controlled sinks for exact current. Future isolated, energy-bounded evaluation must verify 60–80 mA across voltage/drop/temperature, latch time, peak and integrated excess current, minimum healthy output, resets, source limiting and recovery. Reject if a healthy branch drops out or if the required limits cannot be established.
 
