@@ -1,1 +1,5 @@
-(sym_lib_table (version 7) (lib (name "M3Monitor") (type "KiCad") (uri "${KIPRJMOD}/M3Monitor.kicad_sym") (options "") (descr "M3 review")))
+(sym_lib_table (version 7)
+(lib (name "M3Monitor") (type "KiCad") (uri "${KIPRJMOD}/M3Monitor.kicad_sym") (options "") (descr "M3 review"))
+(lib (name "M3Guard") (type "KiCad") (uri "${KIPRJMOD}/M3Guard.kicad_sym") (options "") (descr "M3 review"))
+(lib (name "M3Buck") (type "KiCad") (uri "${KIPRJMOD}/M3Buck.kicad_sym") (options "") (descr "M3 review"))
+(lib (name "M3Ports") (type "KiCad") (uri "${KIPRJMOD}/M3Ports.kicad_sym") (options "") (descr "M3 review")))

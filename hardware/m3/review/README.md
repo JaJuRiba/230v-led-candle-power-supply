@@ -1,17 +1,43 @@
-# M3 B | Overvoltage detector and fault memory, not a disconnect
+# M3 C | Secondary schematic review — production blocked
 
 **NOT FOR FABRICATION OR ENERGIZATION.** [Project](m3.kicad_pro) · [Root](m3.kicad_sch) · [Monitor](Monitor.kicad_sch) · [PDF](m3.pdf) · [Netlist](net.xml) · [ERC](erc.rpt)
+
+**Release decision:** [Primary and fit](m3primary.md) · [Buck](buck.md) · [Five ports](ports.md). All five branches are drawn, none is powered. The root joins the sense, logic and return nets. CUT12 and DRV12 have no source. BUCK_OUT → PRE and SW_OUT → BANK are intentionally open. XR13 is the bank witness, not a supply. Do not connect these gaps.
+
+**Combined screen:** the proposed buck misses the low-mode monitor boundary by 12.89 mV. With the new provisional 350 mΩ port resistance rather than 135 mΩ, subtract another 10.75 mV from the isolated buck study's healthy minima: 2.92444 / 4.39895 V before dynamics. The nominal 70 mA limit is conditional at 3.3 V. ON follows BANK, so precharge cannot assume disabled loads. These findings supersede the individual studies wherever their assumptions differ. No complete source-to-load simulation is claimed.
 
 ![Root](svg/m3.svg)
 ![Monitor](svg/m3-Monitor.svg)
 
 ![Fault memory](svg/m3-Lock.svg)
 
-KiCad 10.0.8 root export: eleven connected nets plus six singleton unused pins. XR1/5/6/7 are review endpoints only. XML source path shortened to the filename. Zero ERC errors/warnings; passive pins do not check drive or power. Extracted CLI reported a missing global api.v1.schema.json resource separately. The independent AUX5 source, feedback key agreement, sequencer, driver, switch, buck and five ports are not implemented here.
+![Guard](svg/m3-Guard.svg)
+![Buck](svg/m3-Buck.svg)
+![Ports](svg/m3-Ports.svg)
+
+KiCad 10.0.8 root export. XR markers are review endpoints only. XML source path shortened to the filename. Passive pins do not check drive or power. Extracted CLI reported a missing global api.v1.schema.json resource separately. No qualified mains source, mode interlock, sequencer or complete feed. No PCB or factory files.
+
+## Guard and bias
+
+[Guard](Guard.kicad_sch) connects PERMIT to U502 IN+ and the detector to Q501 drain. IN− (BLOCK) is pulled high to DRV12, **not** to logic power. A future independent inhibit must tolerate that domain and keep the path off through bias loss. Do not bridge the open power interfaces. The UCC27517DBVR drives both gates relative to secondary ground, not relative to their moving common source. TI lists 23 ns maximum IN+ delay at 12 V with 1.8 nF; do not extend that test to this pair.[5]
+
+Q501/Q502 CSD17577Q3A: top view S1–3, G4, D5–8, exposed drain. Off-state body diodes point from common source to each drain; enhanced channels conduct both ways. At 10.5 V drive supply, 0.2 V assumed loss and 4.61015 V source, VGS is 5.69 V. Twice 6.4 mΩ at the 4.5 V, 10 A, 25 °C test point gives 12.8 mΩ; doubling for sensitivity leaves 9.4 mΩ of 35 mΩ for everything else. Not a hot guarantee. Ratings 30 V VDS, ±20 V VGS: a stiff 14 V step into a lossless LC from zero can approach 28 V even before ringing. No avalanche, backfeed or hot SOA credit.[6]
+
+Illustrative only: reserve 30 ns of 179.4 ns for the driver. To remove two 35 nC charges in 149.4 ns needs 0.469 A average total. The charge is a 10 V data-sheet point, not a bound at 13.3 V. Gate resistors, the Miller plateau, differential source movement and the driver's actual sink waveform govern cessation. No 250 ns claim.[5][6]
+
+U501 TPS70950DBVR uses the plain DBV pinout, not A/B: EN intentionally floating per TI, NC open. At 6 mA assumed AUX load, 13.3 V to 4.9 V gives ~50 mW excluding bias. Require 2.2–47 µF effective total output capacitance and verify ESR and startup. DRV12 is not powered. Check AUX5 injection during collapse, input surge and the complete current budget before enabling.[7]
+
+## Why SW_OUT stays open
+
+The detector watches PRE, which can **fall** while an empty downstream capacitor rings high. In [transfer.cir](transfer.cir), an ideal abrupt connection joins a charged 47 µF reservoir to 5, 12, 13.2 or 26.4 µF through 25 nH and 35/100/220 mΩ with no regulator refill. The last case lumps the switched capacitance into BANK for sensitivity. At 35 mΩ and 5 µF the simulated peaks are 4.105 and 6.115 V for low and high mode; two of 24 cases exceed the dummy ceilings even before ringing reserve. This is a counterexample to assuming safe closure, not measured overshoot. [Results](transfer.txt).
+
+[Equalization study](equalize.cir): a different, stiff source and an ideal 10 mA limited precharger with 1 Ω taper toward 99% of PRE, then forced connection at 7 ms through 36 mΩ and 25 nH. With 1 mA bank draw all eight cases stay below the provisional ceilings. With 9 mA draw **six of eight exceed them**: a timer alone cannot qualify closure. [Results](equalize.txt). Run `ngspice -n -b transfer.cir` and `ngspice -n -b equalize.cir` (44.2); compare CASE lines. The 10 ns maximum step corrects two false crossings at 26.4 µF and 9 mA: 3.38074 / 5.05295 V. A damped series RLC calculation with constant draw, recorded initial voltage and zero initial loop current sampled every 1 ns over 5 µs agrees within 0.1 mV for all 16 voltage peaks. This checks closure only. Even below the ceilings the ideal model reaches 70 A briefly; this is not a hardware current prediction.
+
+Require verified bank voltage tracking, bounded charging and independent interruption. A candidate precharge path must not bypass shutdown, including a failed switch. Keep loads disabled until ready; check actual bank capacitance, reverse collapse, hot-plug and fault recovery. Neither deck is a FET model. Precharge and voltage matching are **not implemented**.
 
 ## Fault memory
 
-[Lock sheet](Lock.kicad_sch): OV_REQ and INHIBIT feed U401 NOR. Either high pulls CLEAR_N low. U402 has D and PRE_N tied high. True Q (5), not inverted Q (3), is PERMIT. The detector and memory share the unsupplied AUX5 and SEC_RET nets. A fresh ARM rising edge is required after clear releases. R401/R404 request shutdown on open inputs; R402/R403 bias ARM and PERMIT low. These defaults assume valid logic power; the memory is volatile. There is deliberately no ARM source or driver.[3][4]
+[Lock sheet](Lock.kicad_sch): OV_REQ and INHIBIT feed U401 NOR. Either high pulls CLEAR_N low. U402 has D and PRE_N tied high. True Q (5), not inverted Q (3), is PERMIT. The detector and memory share AUX5 and SEC_RET. A fresh ARM rising edge is required after clear releases. R401/R404 request shutdown on open inputs; R402/R403 bias ARM and PERMIT low. These defaults assume valid logic power; the memory is volatile. There is deliberately no ARM source.[3][4]
 
 At 5 V, use 4.5 ns NOR and 6.1 ns asynchronous clear propagation for the timing screen (through 125 °C, data sheet switching test conditions). CLR low minimum 2 ns, inactive at least 1 ns before clock; require clean actively driven edges, no direct button or RC clock. Check input slew, comparator loading including R404 and minimum fault pulse at the actual pins.[3][4] The 10.6 ns sum is only the logic allocation. Reserving 60 ns for detection after overdrive leaves 179.4 ns of the 250 ns target for remaining delay including true interruption. Neither allocation is an end-to-end guarantee. Require independent hardware disable through power ramp/loss and until bias, mode and rail have settled; no blind ARM after brownout.
 
@@ -45,3 +71,9 @@ The large simulated coil currents expose the limits of an ideal fixed inductor a
 [3] https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf
 
 [4] https://www.ti.com/lit/ds/symlink/sn74lvc1g02.pdf
+
+[5] https://www.ti.com/lit/ds/symlink/ucc27517.pdf
+
+[6] https://www.ti.com/lit/ds/symlink/csd17577q3a.pdf
+
+[7] https://www.ti.com/lit/ds/symlink/tps709.pdf

@@ -1,0 +1,34 @@
+M3 C startup alternative, conditional only. NOT FOR FABRICATION OR ENERGIZATION
+* Ideal current-limited precharge followed by closure. Disabled port loads.
+* Stiff supply. 10 mA current source stops at >=99% of target, before closure.
+.param v=4.61015 path=0.035 bank=12u bleed=0.001
+Vpre pre 0 {v}
+Venable cmd 0 pulse(0 1 7m 1n 1n 2m 10m)
+* In a fault the real switch must NOT close. Timed closure here is a negative control.
+Bcharge 0 out I=(V(cmd)<0.5)?min(0.010,max(0,(0.99*V(pre)-V(out))/1)):0
+Rpath pre pin {path}
+Smain pin drain cmd 0 pass
+.model pass sw(ron=0.001 roff=1e10 vt=0.5 vh=0.01)
+Lloop drain out 25n ic=0
+Cbank out 0 {bank} ic=0
+Bload out 0 I={bleed}*min(1,max(0,V(out)/0.1))
+.control
+foreach volts 3.09515 4.61015
+ foreach caps 5u 12u 13.2u 26.4u
+  foreach leak 0.001 0.009
+   alterparam v=$volts
+   alterparam bank=$caps
+   alterparam bleed=$leak
+   reset
+   tran 10n 7.005m 6.999m 10n uic
+   meas tran initial find v(out) at=6.9999m
+   meas tran peak max v(out) from=7m to=7.005m
+   meas tran current max i(Lloop) from=7m to=7.005m
+   echo CASE $volts $caps $leak $&initial $&peak $&current
+   destroy all
+  end
+ end
+end
+quit
+.endc
+.end

@@ -2,13 +2,13 @@
 <export version="E">
   <design>
     <source>m3.kicad_sch</source>
-    <date>2026-12-13T08:02:22</date>
+    <date>2026-12-13T08:41:21</date>
     <tool>Eeschema 10.0.8+dfsg-2</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>M3 | NOT FOR FABRICATION OR ENERGIZATION</title>
         <company />
-        <rev>B</rev>
+        <rev>C</rev>
         <date />
         <source>m3.kicad_sch</source>
         <comment number="1" value="" />
@@ -58,30 +58,62 @@
         <comment number="9" value="" />
       </title_block>
     </sheet>
+    <sheet number="4" name="/Guard/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae05b0/">
+      <title_block>
+        <title>M3 | NOT FOR FABRICATION OR ENERGIZATION</title>
+        <company />
+        <rev>C</rev>
+        <date />
+        <source>Guard.kicad_sch</source>
+        <comment number="1" value="" />
+        <comment number="2" value="" />
+        <comment number="3" value="" />
+        <comment number="4" value="" />
+        <comment number="5" value="" />
+        <comment number="6" value="" />
+        <comment number="7" value="" />
+        <comment number="8" value="" />
+        <comment number="9" value="" />
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/Buck/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae07b0/">
+      <title_block>
+        <title>M3 | NOT FOR FABRICATION OR ENERGIZATION</title>
+        <company />
+        <rev>B1</rev>
+        <date />
+        <source>Buck.kicad_sch</source>
+        <comment number="1" value="" />
+        <comment number="2" value="" />
+        <comment number="3" value="" />
+        <comment number="4" value="" />
+        <comment number="5" value="" />
+        <comment number="6" value="" />
+        <comment number="7" value="" />
+        <comment number="8" value="" />
+        <comment number="9" value="" />
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/">
+      <title_block>
+        <title>M3 | Branch limiters - review only</title>
+        <company />
+        <rev />
+        <date />
+        <source>Ports.kicad_sch</source>
+        <comment number="1" value="" />
+        <comment number="2" value="" />
+        <comment number="3" value="" />
+        <comment number="4" value="" />
+        <comment number="5" value="" />
+        <comment number="6" value="" />
+        <comment number="7" value="" />
+        <comment number="8" value="" />
+        <comment number="9" value="" />
+      </title_block>
+    </sheet>
   </design>
   <components>
-    <comp ref="XR1">
-      <value>PortLeft</value>
-      <fields>
-        <field name="Footprint" />
-        <field name="Datasheet" />
-        <field name="Description" />
-      </fields>
-      <libsource lib="M3Monitor" part="PortLeft" description="" />
-      <property name="Sheetname" value="m3" />
-      <property name="Sheetfile" value="m3.kicad_sch" />
-      <property name="exclude_from_bom" />
-      <property name="exclude_from_board" />
-      <sheetpath names="/" tstamps="/" />
-      <tstamps>6fa5080a-21be-58aa-9a48-bdd3307715e1</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1" />
-          </pins>
-        </unit>
-      </units>
-    </comp>
     <comp ref="XR5">
       <value>PortLeft</value>
       <fields>
@@ -95,7 +127,7 @@
       <property name="exclude_from_bom" />
       <property name="exclude_from_board" />
       <sheetpath names="/" tstamps="/" />
-      <tstamps>c037ce28-30e9-56bf-8c8d-7b5cf70d8806</tstamps>
+      <tstamps>cf23a997-5521-5c5c-baff-a2a8db540f96</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -117,7 +149,7 @@
       <property name="exclude_from_bom" />
       <property name="exclude_from_board" />
       <sheetpath names="/" tstamps="/" />
-      <tstamps>1924a900-562d-5d6c-9b70-30e1ccbc7c74</tstamps>
+      <tstamps>0fc88cba-5212-5c2a-8639-b4d509ead46e</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -126,7 +158,7 @@
         </unit>
       </units>
     </comp>
-    <comp ref="XR7">
+    <comp ref="XR8">
       <value>PortLeft</value>
       <fields>
         <field name="Footprint" />
@@ -139,7 +171,117 @@
       <property name="exclude_from_bom" />
       <property name="exclude_from_board" />
       <sheetpath names="/" tstamps="/" />
-      <tstamps>58076459-2ee6-5e58-96df-52c14be90be0</tstamps>
+      <tstamps>b72d2669-49a2-54d5-98c3-799eacdc9273</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XR9">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description="" />
+      <property name="Sheetname" value="m3" />
+      <property name="Sheetfile" value="m3.kicad_sch" />
+      <property name="exclude_from_bom" />
+      <property name="exclude_from_board" />
+      <sheetpath names="/" tstamps="/" />
+      <tstamps>caac0246-46f7-5491-a9bd-29e66850ea8e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XR10">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description="" />
+      <property name="Sheetname" value="m3" />
+      <property name="Sheetfile" value="m3.kicad_sch" />
+      <property name="exclude_from_bom" />
+      <property name="exclude_from_board" />
+      <sheetpath names="/" tstamps="/" />
+      <tstamps>90a710e3-d193-5d15-b08a-d7368676713f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XR11">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description="" />
+      <property name="Sheetname" value="m3" />
+      <property name="Sheetfile" value="m3.kicad_sch" />
+      <property name="exclude_from_bom" />
+      <property name="exclude_from_board" />
+      <sheetpath names="/" tstamps="/" />
+      <tstamps>3dc9e6fe-e296-5289-9c89-e810c2d5bb89</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XR12">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description="" />
+      <property name="Sheetname" value="m3" />
+      <property name="Sheetfile" value="m3.kicad_sch" />
+      <property name="exclude_from_bom" />
+      <property name="exclude_from_board" />
+      <sheetpath names="/" tstamps="/" />
+      <tstamps>e3a2bc2c-24fe-5ea4-83fa-532d02dd70b7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XR13">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description="" />
+      <property name="Sheetname" value="m3" />
+      <property name="Sheetfile" value="m3.kicad_sch" />
+      <property name="exclude_from_bom" />
+      <property name="exclude_from_board" />
+      <sheetpath names="/" tstamps="/" />
+      <tstamps>c817801b-0b08-5a13-9ecd-c7a7e5e64129</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -523,8 +665,1280 @@
         </unit>
       </units>
     </comp>
+    <comp ref="C501">
+      <value>4.7uF 35V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Guard" part="C" description="" />
+      <property name="Sheetname" value="Guard" />
+      <property name="Sheetfile" value="Guard.kicad_sch" />
+      <sheetpath names="/Guard/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae05b0/" />
+      <tstamps>7ed884ee-a2b2-5a0c-a1a6-db674a7e8e05</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C502">
+      <value>4.7uF 16V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Guard" part="C" description="" />
+      <property name="Sheetname" value="Guard" />
+      <property name="Sheetfile" value="Guard.kicad_sch" />
+      <sheetpath names="/Guard/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae05b0/" />
+      <tstamps>30d27eba-e4aa-5496-a22c-088e86d18ff1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C503">
+      <value>100nF 35V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Guard" part="C" description="" />
+      <property name="Sheetname" value="Guard" />
+      <property name="Sheetfile" value="Guard.kicad_sch" />
+      <sheetpath names="/Guard/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae05b0/" />
+      <tstamps>2e67b9ee-f54c-5e6c-af9e-f3d3abbabffb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C504">
+      <value>2.2uF 35V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Guard" part="C" description="" />
+      <property name="Sheetname" value="Guard" />
+      <property name="Sheetfile" value="Guard.kicad_sch" />
+      <sheetpath names="/Guard/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae05b0/" />
+      <tstamps>842e888a-7d93-56ba-a3fc-02c8ae9f0006</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q501">
+      <value>CSD17577Q3A</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Guard" part="FET" description="" />
+      <property name="Sheetname" value="Guard" />
+      <property name="Sheetfile" value="Guard.kicad_sch" />
+      <sheetpath names="/Guard/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae05b0/" />
+      <tstamps>a4a39fc4-e91e-559c-a49d-534150e782bb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+            <pin num="3" />
+            <pin num="4" />
+            <pin num="5" />
+            <pin num="6" />
+            <pin num="7" />
+            <pin num="8" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q502">
+      <value>CSD17577Q3A</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Guard" part="FET" description="" />
+      <property name="Sheetname" value="Guard" />
+      <property name="Sheetfile" value="Guard.kicad_sch" />
+      <sheetpath names="/Guard/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae05b0/" />
+      <tstamps>9e360728-3daa-5304-8e4c-8ac5d3cb815f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+            <pin num="3" />
+            <pin num="4" />
+            <pin num="5" />
+            <pin num="6" />
+            <pin num="7" />
+            <pin num="8" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R501">
+      <value>47k</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Guard" part="R" description="" />
+      <property name="Sheetname" value="Guard" />
+      <property name="Sheetfile" value="Guard.kicad_sch" />
+      <sheetpath names="/Guard/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae05b0/" />
+      <tstamps>61bf022d-bb1c-5cad-8aff-5dbe5c2de44c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R502">
+      <value>4.7</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Guard" part="R" description="" />
+      <property name="Sheetname" value="Guard" />
+      <property name="Sheetfile" value="Guard.kicad_sch" />
+      <sheetpath names="/Guard/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae05b0/" />
+      <tstamps>ef3db0b0-44bd-5daf-87ca-872e9b09ccad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R503">
+      <value>4.7</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Guard" part="R" description="" />
+      <property name="Sheetname" value="Guard" />
+      <property name="Sheetfile" value="Guard.kicad_sch" />
+      <sheetpath names="/Guard/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae05b0/" />
+      <tstamps>6762efd8-cf3e-5a85-a261-3b7eee0e0c28</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R504">
+      <value>47k</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Guard" part="R" description="" />
+      <property name="Sheetname" value="Guard" />
+      <property name="Sheetfile" value="Guard.kicad_sch" />
+      <sheetpath names="/Guard/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae05b0/" />
+      <tstamps>8b70b23d-1031-50ef-9b76-188d8c3616b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R505">
+      <value>47k</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Guard" part="R" description="" />
+      <property name="Sheetname" value="Guard" />
+      <property name="Sheetfile" value="Guard.kicad_sch" />
+      <sheetpath names="/Guard/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae05b0/" />
+      <tstamps>8578196a-28f0-5fec-8be0-26d760b2a931</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U501">
+      <value>TPS70950DBVR</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Guard" part="AUX" description="" />
+      <property name="Sheetname" value="Guard" />
+      <property name="Sheetfile" value="Guard.kicad_sch" />
+      <sheetpath names="/Guard/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae05b0/" />
+      <tstamps>27f02e09-02d8-5679-b6ca-90744b891813</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="3" />
+            <pin num="2" />
+            <pin num="5" />
+            <pin num="4" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U502">
+      <value>UCC27517DBVR</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Guard" part="Driver" description="" />
+      <property name="Sheetname" value="Guard" />
+      <property name="Sheetfile" value="Guard.kicad_sch" />
+      <sheetpath names="/Guard/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae05b0/" />
+      <tstamps>0c849f0d-9709-5903-bb51-0ee1f003dc18</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="3" />
+            <pin num="4" />
+            <pin num="2" />
+            <pin num="5" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C701">
+      <value>4.7uF 50V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Buck" part="C" description="" />
+      <property name="Sheetname" value="Buck" />
+      <property name="Sheetfile" value="Buck.kicad_sch" />
+      <sheetpath names="/Buck/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae07b0/" />
+      <tstamps>7c718afc-d7f7-5b9d-a85f-8f4be2867075</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C702">
+      <value>220nF 50V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Buck" part="C" description="" />
+      <property name="Sheetname" value="Buck" />
+      <property name="Sheetfile" value="Buck.kicad_sch" />
+      <sheetpath names="/Buck/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae07b0/" />
+      <tstamps>62d09483-e40d-5f81-ba48-0bf8a86c3f80</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C703">
+      <value>1uF 16V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Buck" part="C" description="" />
+      <property name="Sheetname" value="Buck" />
+      <property name="Sheetfile" value="Buck.kicad_sch" />
+      <sheetpath names="/Buck/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae07b0/" />
+      <tstamps>75b17ba5-1ada-5b43-bace-ecf26031b8e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C704">
+      <value>100nF 16V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Buck" part="C" description="" />
+      <property name="Sheetname" value="Buck" />
+      <property name="Sheetfile" value="Buck.kicad_sch" />
+      <sheetpath names="/Buck/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae07b0/" />
+      <tstamps>9f05cb0a-7d04-531f-b329-810c22fa8f61</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C705">
+      <value>22uF 50V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Buck" part="C" description="" />
+      <property name="Sheetname" value="Buck" />
+      <property name="Sheetfile" value="Buck.kicad_sch" />
+      <sheetpath names="/Buck/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae07b0/" />
+      <tstamps>cbeda5c6-f54b-5521-a833-4bcf075b7cf1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C706">
+      <value>22uF 50V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Buck" part="C" description="" />
+      <property name="Sheetname" value="Buck" />
+      <property name="Sheetfile" value="Buck.kicad_sch" />
+      <sheetpath names="/Buck/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae07b0/" />
+      <tstamps>1d10d54c-f654-5265-bdfd-3aaa0297fb32</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C707">
+      <value>22uF 50V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Buck" part="C" description="" />
+      <property name="Sheetname" value="Buck" />
+      <property name="Sheetfile" value="Buck.kicad_sch" />
+      <sheetpath names="/Buck/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae07b0/" />
+      <tstamps>e0e5e651-6958-5f36-a6f1-954cb6629145</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP701">
+      <value>HIGH / OPEN</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Buck" part="Key" description="" />
+      <property name="Sheetname" value="Buck" />
+      <property name="Sheetfile" value="Buck.kicad_sch" />
+      <sheetpath names="/Buck/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae07b0/" />
+      <tstamps>0c05d005-9ff6-5552-beae-c3901b7c5559</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L701">
+      <value>22uH XAL6060-223MEC</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Buck" part="L" description="" />
+      <property name="Sheetname" value="Buck" />
+      <property name="Sheetfile" value="Buck.kicad_sch" />
+      <sheetpath names="/Buck/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae07b0/" />
+      <tstamps>e8f19f81-69c3-5f33-a8c7-231bef25e6bd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R701">
+      <value>60.4k</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Buck" part="R" description="" />
+      <property name="Sheetname" value="Buck" />
+      <property name="Sheetfile" value="Buck.kicad_sch" />
+      <sheetpath names="/Buck/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae07b0/" />
+      <tstamps>669369cd-dfa7-5cb4-9345-c39e27a57e68</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R702">
+      <value>49R9</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Buck" part="R" description="" />
+      <property name="Sheetname" value="Buck" />
+      <property name="Sheetfile" value="Buck.kicad_sch" />
+      <sheetpath names="/Buck/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae07b0/" />
+      <tstamps>b576ddc4-2a26-54e8-9ffe-af5a80325a51</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R703">
+      <value>30.0k</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Buck" part="R" description="" />
+      <property name="Sheetname" value="Buck" />
+      <property name="Sheetfile" value="Buck.kicad_sch" />
+      <sheetpath names="/Buck/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae07b0/" />
+      <tstamps>71425744-f8ac-5f4d-afe7-370c45eadc7f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R704">
+      <value>40.3k</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Buck" part="R" description="" />
+      <property name="Sheetname" value="Buck" />
+      <property name="Sheetfile" value="Buck.kicad_sch" />
+      <sheetpath names="/Buck/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae07b0/" />
+      <tstamps>32a464a7-52c5-55de-a0ba-20697a8c5547</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R705">
+      <value>61.9k</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Buck" part="R" description="" />
+      <property name="Sheetname" value="Buck" />
+      <property name="Sheetfile" value="Buck.kicad_sch" />
+      <sheetpath names="/Buck/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae07b0/" />
+      <tstamps>aedfa539-c7a7-5e15-ac9c-57ac10433d62</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R706">
+      <value>10.0k</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Buck" part="R" description="" />
+      <property name="Sheetname" value="Buck" />
+      <property name="Sheetfile" value="Buck.kicad_sch" />
+      <sheetpath names="/Buck/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae07b0/" />
+      <tstamps>0cf0308a-6bf4-55f3-b21c-754b5fe46abf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U701">
+      <value>LMR36510ADDAR</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Buck" part="LMR36510DDA" description="" />
+      <property name="Sheetname" value="Buck" />
+      <property name="Sheetfile" value="Buck.kicad_sch" />
+      <sheetpath names="/Buck/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae07b0/" />
+      <tstamps>566beae4-467c-5f85-9e50-f4d51e78373f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2" />
+            <pin num="3" />
+            <pin num="6" />
+            <pin num="1" />
+            <pin num="9" />
+            <pin num="7" />
+            <pin num="8" />
+            <pin num="5" />
+            <pin num="4" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C601">
+      <value>2.2uF 16V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="C" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>539ca779-2bc9-5161-8d00-eda3e4a8eff5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C602">
+      <value>2.2uF 16V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="C" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>28be01de-00aa-5a0b-b220-a4f5e1738a46</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C603">
+      <value>2.2uF 16V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="C" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>e3ded342-9944-5dea-89f3-9f0049658ad3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C604">
+      <value>2.2uF 16V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="C" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>75de8512-9706-5582-b514-7e385d719783</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C605">
+      <value>2.2uF 16V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="C" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>48de7d92-20b1-578a-b86d-88e9a64784b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C611">
+      <value>2.2uF 16V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="C" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>641e8039-19ec-5c12-8d15-c51ac921c6f0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C612">
+      <value>2.2uF 16V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="C" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>88461dc0-b198-504e-8b6b-190ae2f6b493</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C613">
+      <value>2.2uF 16V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="C" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>c7b0b25a-9792-5ed2-86c0-b533042d8ca8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C614">
+      <value>2.2uF 16V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="C" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>e056a604-1bff-5d0c-8022-709d6a726add</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C615">
+      <value>2.2uF 16V</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="C" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>44ba727a-0ef5-589d-837c-3122d4ba979d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J601">
+      <value>5 x (+ / RET)</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="Pairs" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>63c6d872-f887-5cd9-b9fa-a83e92c43f78</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+            <pin num="3" />
+            <pin num="4" />
+            <pin num="5" />
+            <pin num="6" />
+            <pin num="7" />
+            <pin num="8" />
+            <pin num="9" />
+            <pin num="10" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R601">
+      <value>412k 1%</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="R" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>d685eaf4-79e7-5a50-b474-5e4347e8b56f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R602">
+      <value>412k 1%</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="R" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>3e0c735e-ef64-5a9c-a038-98e8cac8c201</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R603">
+      <value>412k 1%</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="R" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>ff8ee1d4-d155-551d-8e8b-cbc14d4f920c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R604">
+      <value>412k 1%</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="R" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>e8ccf228-72a1-5312-910a-3c15149d0a0f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R605">
+      <value>412k 1%</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="R" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>100070ed-7d0e-5947-9782-437999f44749</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U601">
+      <value>MAX4995BAVB+T</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="MAX4995BAVB+T" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>3252a13c-0e9f-54fa-8cfb-05452f91f444</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="10" />
+            <pin num="3" />
+            <pin num="5" />
+            <pin num="4" />
+            <pin num="7" />
+            <pin num="8" />
+            <pin num="2" />
+            <pin num="6" />
+            <pin num="9" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U602">
+      <value>MAX4995BAVB+T</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="MAX4995BAVB+T" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>b65b9a8e-f91f-59b7-859f-72fb6dae0cae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="10" />
+            <pin num="3" />
+            <pin num="5" />
+            <pin num="4" />
+            <pin num="7" />
+            <pin num="8" />
+            <pin num="2" />
+            <pin num="6" />
+            <pin num="9" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U603">
+      <value>MAX4995BAVB+T</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="MAX4995BAVB+T" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>53832929-6a7d-5374-b77e-4bb5350a6294</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="10" />
+            <pin num="3" />
+            <pin num="5" />
+            <pin num="4" />
+            <pin num="7" />
+            <pin num="8" />
+            <pin num="2" />
+            <pin num="6" />
+            <pin num="9" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U604">
+      <value>MAX4995BAVB+T</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="MAX4995BAVB+T" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>5fbdea68-726a-5939-b469-714be79f69ba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="10" />
+            <pin num="3" />
+            <pin num="5" />
+            <pin num="4" />
+            <pin num="7" />
+            <pin num="8" />
+            <pin num="2" />
+            <pin num="6" />
+            <pin num="9" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U605">
+      <value>MAX4995BAVB+T</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Ports" part="MAX4995BAVB+T" description="" />
+      <property name="Sheetname" value="Ports" />
+      <property name="Sheetfile" value="Ports.kicad_sch" />
+      <sheetpath names="/Ports/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/" />
+      <tstamps>4af7473b-c819-519b-8437-1393f27a01d0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="10" />
+            <pin num="3" />
+            <pin num="5" />
+            <pin num="4" />
+            <pin num="7" />
+            <pin num="8" />
+            <pin num="2" />
+            <pin num="6" />
+            <pin num="9" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
   </components>
   <libparts>
+    <libpart lib="M3Buck" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive" />
+        <pin num="2" name="" type="passive" />
+      </pins>
+    </libpart>
+    <libpart lib="M3Buck" part="Key">
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">Key</field>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive" />
+        <pin num="2" name="" type="passive" />
+      </pins>
+    </libpart>
+    <libpart lib="M3Buck" part="L">
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive" />
+        <pin num="2" name="" type="passive" />
+      </pins>
+    </libpart>
+    <libpart lib="M3Buck" part="LMR36510DDA">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LMR36510DDA</field>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <pins>
+        <pin num="1" name="PGND" type="passive" />
+        <pin num="2" name="VIN" type="passive" />
+        <pin num="3" name="EN" type="passive" />
+        <pin num="4" name="PG" type="passive" />
+        <pin num="5" name="FB" type="passive" />
+        <pin num="6" name="VCC" type="passive" />
+        <pin num="7" name="BOOT" type="passive" />
+        <pin num="8" name="SW" type="passive" />
+        <pin num="9" name="PAD" type="passive" />
+      </pins>
+    </libpart>
+    <libpart lib="M3Buck" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive" />
+        <pin num="2" name="" type="passive" />
+      </pins>
+    </libpart>
+    <libpart lib="M3Guard" part="AUX">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AUX</field>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive" />
+        <pin num="2" name="GND" type="passive" />
+        <pin num="3" name="EN" type="passive" />
+        <pin num="4" name="NC" type="no_connect" />
+        <pin num="5" name="OUT" type="passive" />
+      </pins>
+    </libpart>
+    <libpart lib="M3Guard" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive" />
+        <pin num="2" name="" type="passive" />
+      </pins>
+    </libpart>
+    <libpart lib="M3Guard" part="Driver">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Driver</field>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="passive" />
+        <pin num="2" name="GND" type="passive" />
+        <pin num="3" name="IN+" type="passive" />
+        <pin num="4" name="IN-" type="passive" />
+        <pin num="5" name="OUT" type="passive" />
+      </pins>
+    </libpart>
+    <libpart lib="M3Guard" part="FET">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">FET</field>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <pins>
+        <pin num="1" name="S" type="passive" />
+        <pin num="2" name="S" type="passive" />
+        <pin num="3" name="S" type="passive" />
+        <pin num="4" name="G" type="passive" />
+        <pin num="5" name="D" type="passive" />
+        <pin num="6" name="D" type="passive" />
+        <pin num="7" name="D" type="passive" />
+        <pin num="8" name="D" type="passive" />
+      </pins>
+    </libpart>
+    <libpart lib="M3Guard" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive" />
+        <pin num="2" name="" type="passive" />
+      </pins>
+    </libpart>
     <libpart lib="M3Monitor" part="C">
       <fields>
         <field name="Reference">C</field>
@@ -646,23 +2060,96 @@
         <pin num="5" name="VCC" type="passive" />
       </pins>
     </libpart>
+    <libpart lib="M3Ports" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive" />
+        <pin num="2" name="" type="passive" />
+      </pins>
+    </libpart>
+    <libpart lib="M3Ports" part="MAX4995BAVB+T">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MAX4995BAVB+T</field>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive" />
+        <pin num="2" name="FLAG_N" type="open_collector" />
+        <pin num="3" name="ON" type="passive" />
+        <pin num="4" name="GND" type="passive" />
+        <pin num="5" name="SETI" type="passive" />
+        <pin num="6" name="NC" type="no_connect" />
+        <pin num="7" name="OUT" type="output" />
+        <pin num="8" name="OUT" type="passive" />
+        <pin num="9" name="NC" type="no_connect" />
+        <pin num="10" name="IN" type="passive" />
+      </pins>
+    </libpart>
+    <libpart lib="M3Ports" part="Pairs">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Pairs</field>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive" />
+        <pin num="2" name="RET" type="passive" />
+        <pin num="3" name="+" type="passive" />
+        <pin num="4" name="RET" type="passive" />
+        <pin num="5" name="+" type="passive" />
+        <pin num="6" name="RET" type="passive" />
+        <pin num="7" name="+" type="passive" />
+        <pin num="8" name="RET" type="passive" />
+        <pin num="9" name="+" type="passive" />
+        <pin num="10" name="RET" type="passive" />
+      </pins>
+    </libpart>
+    <libpart lib="M3Ports" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive" />
+        <pin num="2" name="" type="passive" />
+      </pins>
+    </libpart>
   </libparts>
   <libraries>
+    <library logical="M3Buck">
+      <uri>${KIPRJMOD}/M3Buck.kicad_sym</uri>
+    </library>
+    <library logical="M3Guard">
+      <uri>${KIPRJMOD}/M3Guard.kicad_sym</uri>
+    </library>
     <library logical="M3Monitor">
       <uri>${KIPRJMOD}/M3Monitor.kicad_sym</uri>
     </library>
+    <library logical="M3Ports">
+      <uri>${KIPRJMOD}/M3Ports.kicad_sym</uri>
+    </library>
   </libraries>
   <nets>
-    <net code="1" name="/Lock/ARM" class="Default">
-      <node ref="R402" pin="1" pintype="passive" />
-      <node ref="U402" pin="1" pinfunction="CLK_1" pintype="passive" />
-      <node ref="XR6" pin="1" pintype="passive" />
-    </net>
-    <net code="2" name="/Lock/AUX5" class="Default">
+    <net code="1" name="/AUX5" class="Default">
       <node ref="C301" pin="1" pintype="passive" />
       <node ref="C303" pin="1" pintype="passive" />
       <node ref="C401" pin="1" pintype="passive" />
       <node ref="C402" pin="1" pintype="passive" />
+      <node ref="C502" pin="1" pintype="passive" />
       <node ref="R401" pin="1" pintype="passive" />
       <node ref="R404" pin="1" pintype="passive" />
       <node ref="U301" pin="2" pinfunction="VIN_2" pintype="passive" />
@@ -671,77 +2158,348 @@
       <node ref="U402" pin="2" pinfunction="D_2" pintype="passive" />
       <node ref="U402" pin="7" pinfunction="PRE_N_7" pintype="passive" />
       <node ref="U402" pin="8" pinfunction="VCC_8" pintype="passive" />
+      <node ref="U501" pin="5" pinfunction="OUT_5" pintype="passive" />
     </net>
-    <net code="3" name="/Lock/CLEAR_N" class="Default">
+    <net code="2" name="/Buck/BOOT" class="Default">
+      <node ref="C704" pin="1" pintype="passive" />
+      <node ref="U701" pin="7" pinfunction="BOOT_7" pintype="passive" />
+    </net>
+    <net code="3" name="/Buck/BUCK_OUT" class="Default">
+      <node ref="C705" pin="1" pintype="passive" />
+      <node ref="C706" pin="1" pintype="passive" />
+      <node ref="C707" pin="1" pintype="passive" />
+      <node ref="L701" pin="2" pintype="passive" />
+      <node ref="R701" pin="1" pintype="passive" />
+      <node ref="XR12" pin="1" pintype="passive" />
+    </net>
+    <net code="4" name="/Buck/CUT12" class="Default">
+      <node ref="C701" pin="1" pintype="passive" />
+      <node ref="C702" pin="1" pintype="passive" />
+      <node ref="R705" pin="1" pintype="passive" />
+      <node ref="U701" pin="2" pinfunction="VIN_2" pintype="passive" />
+      <node ref="XR11" pin="1" pintype="passive" />
+    </net>
+    <net code="5" name="/Buck/EN" class="Default">
+      <node ref="R705" pin="2" pintype="passive" />
+      <node ref="R706" pin="1" pintype="passive" />
+      <node ref="U701" pin="3" pinfunction="EN_3" pintype="passive" />
+    </net>
+    <net code="6" name="/Buck/FB" class="Default">
+      <node ref="R702" pin="2" pintype="passive" />
+      <node ref="R703" pin="1" pintype="passive" />
+      <node ref="R704" pin="1" pintype="passive" />
+      <node ref="U701" pin="5" pinfunction="FB_5" pintype="passive" />
+    </net>
+    <net code="7" name="/Buck/KEY_H" class="Default">
+      <node ref="JP701" pin="1" pintype="passive" />
+      <node ref="R704" pin="2" pintype="passive" />
+    </net>
+    <net code="8" name="/Buck/SW" class="Default">
+      <node ref="C704" pin="2" pintype="passive" />
+      <node ref="L701" pin="1" pintype="passive" />
+      <node ref="U701" pin="8" pinfunction="SW_8" pintype="passive" />
+    </net>
+    <net code="9" name="/Buck/TAP" class="Default">
+      <node ref="R701" pin="2" pintype="passive" />
+      <node ref="R702" pin="1" pintype="passive" />
+    </net>
+    <net code="10" name="/Buck/VCC" class="Default">
+      <node ref="C703" pin="1" pintype="passive" />
+      <node ref="U701" pin="6" pinfunction="VCC_6" pintype="passive" />
+    </net>
+    <net code="11" name="/Guard/BLOCK" class="Default">
+      <node ref="R501" pin="2" pintype="passive" />
+      <node ref="U502" pin="4" pinfunction="IN-_4" pintype="passive" />
+      <node ref="XR9" pin="1" pintype="passive" />
+    </net>
+    <net code="12" name="/Guard/COMMON_S" class="Default">
+      <node ref="Q501" pin="1" pinfunction="S_1" pintype="passive" />
+      <node ref="Q501" pin="2" pinfunction="S_2" pintype="passive" />
+      <node ref="Q501" pin="3" pinfunction="S_3" pintype="passive" />
+      <node ref="Q502" pin="1" pinfunction="S_1" pintype="passive" />
+      <node ref="Q502" pin="2" pinfunction="S_2" pintype="passive" />
+      <node ref="Q502" pin="3" pinfunction="S_3" pintype="passive" />
+    </net>
+    <net code="13" name="/Guard/DRIVE" class="Default">
+      <node ref="R502" pin="1" pintype="passive" />
+      <node ref="R503" pin="1" pintype="passive" />
+      <node ref="U502" pin="5" pinfunction="OUT_5" pintype="passive" />
+    </net>
+    <net code="14" name="/Guard/DRV12" class="Default">
+      <node ref="C501" pin="1" pintype="passive" />
+      <node ref="C503" pin="1" pintype="passive" />
+      <node ref="C504" pin="1" pintype="passive" />
+      <node ref="R501" pin="1" pintype="passive" />
+      <node ref="U501" pin="1" pinfunction="IN_1" pintype="passive" />
+      <node ref="U502" pin="1" pinfunction="VDD_1" pintype="passive" />
+      <node ref="XR8" pin="1" pintype="passive" />
+    </net>
+    <net code="15" name="/Guard/G1" class="Default">
+      <node ref="Q501" pin="4" pinfunction="G_4" pintype="passive" />
+      <node ref="R502" pin="2" pintype="passive" />
+      <node ref="R504" pin="1" pintype="passive" />
+    </net>
+    <net code="16" name="/Guard/G2" class="Default">
+      <node ref="Q502" pin="4" pinfunction="G_4" pintype="passive" />
+      <node ref="R503" pin="2" pintype="passive" />
+      <node ref="R505" pin="1" pintype="passive" />
+    </net>
+    <net code="17" name="/Guard/SW_OUT" class="Default">
+      <node ref="Q502" pin="5" pinfunction="D_5" pintype="passive" />
+      <node ref="Q502" pin="6" pinfunction="D_6" pintype="passive" />
+      <node ref="Q502" pin="7" pinfunction="D_7" pintype="passive" />
+      <node ref="Q502" pin="8" pinfunction="D_8" pintype="passive" />
+      <node ref="XR10" pin="1" pintype="passive" />
+    </net>
+    <net code="18" name="/Lock/ARM" class="Default">
+      <node ref="R402" pin="1" pintype="passive" />
+      <node ref="U402" pin="1" pinfunction="CLK_1" pintype="passive" />
+      <node ref="XR6" pin="1" pintype="passive" />
+    </net>
+    <net code="19" name="/Lock/CLEAR_N" class="Default">
       <node ref="U401" pin="4" pinfunction="Y_4" pintype="passive" />
       <node ref="U402" pin="6" pinfunction="CLR_N_6" pintype="passive" />
     </net>
-    <net code="4" name="/Lock/INHIBIT" class="Default">
+    <net code="20" name="/Lock/INHIBIT" class="Default">
       <node ref="R401" pin="2" pintype="passive" />
       <node ref="U401" pin="2" pinfunction="B_2" pintype="passive" />
       <node ref="XR5" pin="1" pintype="passive" />
     </net>
-    <net code="5" name="/Lock/OV_REQ" class="Default">
-      <node ref="R404" pin="2" pintype="passive" />
-      <node ref="U302" pin="1" pinfunction="OUT_1" pintype="passive" />
-      <node ref="U401" pin="1" pinfunction="A_1" pintype="passive" />
-    </net>
-    <net code="6" name="/Lock/PERMIT" class="Default">
-      <node ref="R403" pin="1" pintype="passive" />
-      <node ref="U402" pin="5" pinfunction="Q_5" pintype="passive" />
-      <node ref="XR7" pin="1" pintype="passive" />
-    </net>
-    <net code="7" name="/Lock/SEC_RET" class="Default">
-      <node ref="C301" pin="2" pintype="passive" />
-      <node ref="C302" pin="2" pintype="passive" />
-      <node ref="C303" pin="2" pintype="passive" />
-      <node ref="C401" pin="2" pintype="passive" />
-      <node ref="C402" pin="2" pintype="passive" />
-      <node ref="JP301" pin="2" pintype="passive" />
-      <node ref="R302" pin="2" pintype="passive" />
-      <node ref="R402" pin="2" pintype="passive" />
-      <node ref="R403" pin="2" pintype="passive" />
-      <node ref="U301" pin="4" pinfunction="GND_4" pintype="passive" />
-      <node ref="U302" pin="2" pinfunction="GND_2" pintype="passive" />
-      <node ref="U401" pin="3" pinfunction="GND_3" pintype="passive" />
-      <node ref="U402" pin="4" pinfunction="GND_4" pintype="passive" />
-    </net>
-    <net code="8" name="/Monitor/KEY" class="Default">
+    <net code="21" name="/Monitor/KEY" class="Default">
       <node ref="JP301" pin="1" pintype="passive" />
       <node ref="R303" pin="2" pintype="passive" />
     </net>
-    <net code="9" name="/Monitor/PRE" class="Default">
-      <node ref="R301" pin="1" pintype="passive" />
-      <node ref="XR1" pin="1" pintype="passive" />
-    </net>
-    <net code="10" name="/Monitor/REF2V5" class="Default">
+    <net code="22" name="/Monitor/REF2V5" class="Default">
       <node ref="C302" pin="1" pintype="passive" />
       <node ref="U301" pin="6" pinfunction="VOUT_6" pintype="passive" />
       <node ref="U302" pin="4" pinfunction="IN-_4" pintype="passive" />
     </net>
-    <net code="11" name="/Monitor/SENSE" class="Default">
+    <net code="23" name="/Monitor/SENSE" class="Default">
       <node ref="R301" pin="2" pintype="passive" />
       <node ref="R302" pin="1" pintype="passive" />
       <node ref="R303" pin="1" pintype="passive" />
       <node ref="U302" pin="3" pinfunction="IN+_3" pintype="passive" />
     </net>
-    <net code="12" name="unconnected-(U301-NC-Pad1)" class="Default">
+    <net code="24" name="/OV_REQ" class="Default">
+      <node ref="R404" pin="2" pintype="passive" />
+      <node ref="U302" pin="1" pinfunction="OUT_1" pintype="passive" />
+      <node ref="U401" pin="1" pinfunction="A_1" pintype="passive" />
+    </net>
+    <net code="25" name="/PERMIT" class="Default">
+      <node ref="R403" pin="1" pintype="passive" />
+      <node ref="U402" pin="5" pinfunction="Q_5" pintype="passive" />
+      <node ref="U502" pin="3" pinfunction="IN+_3" pintype="passive" />
+    </net>
+    <net code="26" name="/PRE" class="Default">
+      <node ref="Q501" pin="5" pinfunction="D_5" pintype="passive" />
+      <node ref="Q501" pin="6" pinfunction="D_6" pintype="passive" />
+      <node ref="Q501" pin="7" pinfunction="D_7" pintype="passive" />
+      <node ref="Q501" pin="8" pinfunction="D_8" pintype="passive" />
+      <node ref="R301" pin="1" pintype="passive" />
+    </net>
+    <net code="27" name="/Ports/BANK" class="Default">
+      <node ref="C601" pin="1" pintype="passive" />
+      <node ref="C602" pin="1" pintype="passive" />
+      <node ref="C603" pin="1" pintype="passive" />
+      <node ref="C604" pin="1" pintype="passive" />
+      <node ref="C605" pin="1" pintype="passive" />
+      <node ref="U601" pin="1" pinfunction="IN_1" pintype="passive" />
+      <node ref="U601" pin="10" pinfunction="IN_10" pintype="passive" />
+      <node ref="U601" pin="3" pinfunction="ON_3" pintype="passive" />
+      <node ref="U602" pin="1" pinfunction="IN_1" pintype="passive" />
+      <node ref="U602" pin="10" pinfunction="IN_10" pintype="passive" />
+      <node ref="U602" pin="3" pinfunction="ON_3" pintype="passive" />
+      <node ref="U603" pin="1" pinfunction="IN_1" pintype="passive" />
+      <node ref="U603" pin="10" pinfunction="IN_10" pintype="passive" />
+      <node ref="U603" pin="3" pinfunction="ON_3" pintype="passive" />
+      <node ref="U604" pin="1" pinfunction="IN_1" pintype="passive" />
+      <node ref="U604" pin="10" pinfunction="IN_10" pintype="passive" />
+      <node ref="U604" pin="3" pinfunction="ON_3" pintype="passive" />
+      <node ref="U605" pin="1" pinfunction="IN_1" pintype="passive" />
+      <node ref="U605" pin="10" pinfunction="IN_10" pintype="passive" />
+      <node ref="U605" pin="3" pinfunction="ON_3" pintype="passive" />
+      <node ref="XR13" pin="1" pintype="passive" />
+    </net>
+    <net code="28" name="/Ports/OUT1" class="Default">
+      <node ref="C611" pin="1" pintype="passive" />
+      <node ref="J601" pin="1" pinfunction="+_1" pintype="passive" />
+      <node ref="U601" pin="7" pinfunction="OUT_7" pintype="output" />
+      <node ref="U601" pin="8" pinfunction="OUT_8" pintype="passive" />
+    </net>
+    <net code="29" name="/Ports/OUT2" class="Default">
+      <node ref="C612" pin="1" pintype="passive" />
+      <node ref="J601" pin="3" pinfunction="+_3" pintype="passive" />
+      <node ref="U602" pin="7" pinfunction="OUT_7" pintype="output" />
+      <node ref="U602" pin="8" pinfunction="OUT_8" pintype="passive" />
+    </net>
+    <net code="30" name="/Ports/OUT3" class="Default">
+      <node ref="C613" pin="1" pintype="passive" />
+      <node ref="J601" pin="5" pinfunction="+_5" pintype="passive" />
+      <node ref="U603" pin="7" pinfunction="OUT_7" pintype="output" />
+      <node ref="U603" pin="8" pinfunction="OUT_8" pintype="passive" />
+    </net>
+    <net code="31" name="/Ports/OUT4" class="Default">
+      <node ref="C614" pin="1" pintype="passive" />
+      <node ref="J601" pin="7" pinfunction="+_7" pintype="passive" />
+      <node ref="U604" pin="7" pinfunction="OUT_7" pintype="output" />
+      <node ref="U604" pin="8" pinfunction="OUT_8" pintype="passive" />
+    </net>
+    <net code="32" name="/Ports/OUT5" class="Default">
+      <node ref="C615" pin="1" pintype="passive" />
+      <node ref="J601" pin="9" pinfunction="+_9" pintype="passive" />
+      <node ref="U605" pin="7" pinfunction="OUT_7" pintype="output" />
+      <node ref="U605" pin="8" pinfunction="OUT_8" pintype="passive" />
+    </net>
+    <net code="33" name="/Ports/SET1" class="Default">
+      <node ref="R601" pin="1" pintype="passive" />
+      <node ref="U601" pin="5" pinfunction="SETI_5" pintype="passive" />
+    </net>
+    <net code="34" name="/Ports/SET2" class="Default">
+      <node ref="R602" pin="1" pintype="passive" />
+      <node ref="U602" pin="5" pinfunction="SETI_5" pintype="passive" />
+    </net>
+    <net code="35" name="/Ports/SET3" class="Default">
+      <node ref="R603" pin="1" pintype="passive" />
+      <node ref="U603" pin="5" pinfunction="SETI_5" pintype="passive" />
+    </net>
+    <net code="36" name="/Ports/SET4" class="Default">
+      <node ref="R604" pin="1" pintype="passive" />
+      <node ref="U604" pin="5" pinfunction="SETI_5" pintype="passive" />
+    </net>
+    <net code="37" name="/Ports/SET5" class="Default">
+      <node ref="R605" pin="1" pintype="passive" />
+      <node ref="U605" pin="5" pinfunction="SETI_5" pintype="passive" />
+    </net>
+    <net code="38" name="/SEC_RET" class="Default">
+      <node ref="C301" pin="2" pintype="passive" />
+      <node ref="C302" pin="2" pintype="passive" />
+      <node ref="C303" pin="2" pintype="passive" />
+      <node ref="C401" pin="2" pintype="passive" />
+      <node ref="C402" pin="2" pintype="passive" />
+      <node ref="C501" pin="2" pintype="passive" />
+      <node ref="C502" pin="2" pintype="passive" />
+      <node ref="C503" pin="2" pintype="passive" />
+      <node ref="C504" pin="2" pintype="passive" />
+      <node ref="C601" pin="2" pintype="passive" />
+      <node ref="C602" pin="2" pintype="passive" />
+      <node ref="C603" pin="2" pintype="passive" />
+      <node ref="C604" pin="2" pintype="passive" />
+      <node ref="C605" pin="2" pintype="passive" />
+      <node ref="C611" pin="2" pintype="passive" />
+      <node ref="C612" pin="2" pintype="passive" />
+      <node ref="C613" pin="2" pintype="passive" />
+      <node ref="C614" pin="2" pintype="passive" />
+      <node ref="C615" pin="2" pintype="passive" />
+      <node ref="C701" pin="2" pintype="passive" />
+      <node ref="C702" pin="2" pintype="passive" />
+      <node ref="C703" pin="2" pintype="passive" />
+      <node ref="C705" pin="2" pintype="passive" />
+      <node ref="C706" pin="2" pintype="passive" />
+      <node ref="C707" pin="2" pintype="passive" />
+      <node ref="J601" pin="10" pinfunction="RET_10" pintype="passive" />
+      <node ref="J601" pin="2" pinfunction="RET_2" pintype="passive" />
+      <node ref="J601" pin="4" pinfunction="RET_4" pintype="passive" />
+      <node ref="J601" pin="6" pinfunction="RET_6" pintype="passive" />
+      <node ref="J601" pin="8" pinfunction="RET_8" pintype="passive" />
+      <node ref="JP301" pin="2" pintype="passive" />
+      <node ref="JP701" pin="2" pintype="passive" />
+      <node ref="R302" pin="2" pintype="passive" />
+      <node ref="R402" pin="2" pintype="passive" />
+      <node ref="R403" pin="2" pintype="passive" />
+      <node ref="R504" pin="2" pintype="passive" />
+      <node ref="R505" pin="2" pintype="passive" />
+      <node ref="R601" pin="2" pintype="passive" />
+      <node ref="R602" pin="2" pintype="passive" />
+      <node ref="R603" pin="2" pintype="passive" />
+      <node ref="R604" pin="2" pintype="passive" />
+      <node ref="R605" pin="2" pintype="passive" />
+      <node ref="R703" pin="2" pintype="passive" />
+      <node ref="R706" pin="2" pintype="passive" />
+      <node ref="U301" pin="4" pinfunction="GND_4" pintype="passive" />
+      <node ref="U302" pin="2" pinfunction="GND_2" pintype="passive" />
+      <node ref="U401" pin="3" pinfunction="GND_3" pintype="passive" />
+      <node ref="U402" pin="4" pinfunction="GND_4" pintype="passive" />
+      <node ref="U501" pin="2" pinfunction="GND_2" pintype="passive" />
+      <node ref="U502" pin="2" pinfunction="GND_2" pintype="passive" />
+      <node ref="U601" pin="4" pinfunction="GND_4" pintype="passive" />
+      <node ref="U602" pin="4" pinfunction="GND_4" pintype="passive" />
+      <node ref="U603" pin="4" pinfunction="GND_4" pintype="passive" />
+      <node ref="U604" pin="4" pinfunction="GND_4" pintype="passive" />
+      <node ref="U605" pin="4" pinfunction="GND_4" pintype="passive" />
+      <node ref="U701" pin="1" pinfunction="PGND_1" pintype="passive" />
+      <node ref="U701" pin="9" pinfunction="PAD_9" pintype="passive" />
+    </net>
+    <net code="39" name="unconnected-(U301-NC-Pad1)" class="Default">
       <node ref="U301" pin="1" pinfunction="NC_1" pintype="no_connect" />
     </net>
-    <net code="13" name="unconnected-(U301-NC-Pad7)" class="Default">
+    <net code="40" name="unconnected-(U301-NC-Pad7)" class="Default">
       <node ref="U301" pin="7" pinfunction="NC_7" pintype="no_connect" />
     </net>
-    <net code="14" name="unconnected-(U301-NC-Pad8)" class="Default">
+    <net code="41" name="unconnected-(U301-NC-Pad8)" class="Default">
       <node ref="U301" pin="8" pinfunction="NC_8" pintype="no_connect" />
     </net>
-    <net code="15" name="unconnected-(U301-TEMP-Pad3)" class="Default">
+    <net code="42" name="unconnected-(U301-TEMP-Pad3)" class="Default">
       <node ref="U301" pin="3" pinfunction="TEMP_3" pintype="passive+no_connect" />
     </net>
-    <net code="16" name="unconnected-(U301-TRIM/NR-Pad5)" class="Default">
+    <net code="43" name="unconnected-(U301-TRIM/NR-Pad5)" class="Default">
       <node ref="U301" pin="5" pinfunction="TRIM/NR_5" pintype="passive+no_connect" />
     </net>
-    <net code="17" name="unconnected-(U402-Q_N-Pad3)" class="Default">
+    <net code="44" name="unconnected-(U402-Q_N-Pad3)" class="Default">
       <node ref="U402" pin="3" pinfunction="Q_N_3" pintype="passive+no_connect" />
+    </net>
+    <net code="45" name="unconnected-(U501-EN-Pad3)" class="Default">
+      <node ref="U501" pin="3" pinfunction="EN_3" pintype="passive+no_connect" />
+    </net>
+    <net code="46" name="unconnected-(U501-NC-Pad4)" class="Default">
+      <node ref="U501" pin="4" pinfunction="NC_4" pintype="no_connect" />
+    </net>
+    <net code="47" name="unconnected-(U601-FLAG_N-Pad2)" class="Default">
+      <node ref="U601" pin="2" pinfunction="FLAG_N_2" pintype="open_collector+no_connect" />
+    </net>
+    <net code="48" name="unconnected-(U601-NC-Pad6)" class="Default">
+      <node ref="U601" pin="6" pinfunction="NC_6" pintype="no_connect" />
+    </net>
+    <net code="49" name="unconnected-(U601-NC-Pad9)" class="Default">
+      <node ref="U601" pin="9" pinfunction="NC_9" pintype="no_connect" />
+    </net>
+    <net code="50" name="unconnected-(U602-FLAG_N-Pad2)" class="Default">
+      <node ref="U602" pin="2" pinfunction="FLAG_N_2" pintype="open_collector+no_connect" />
+    </net>
+    <net code="51" name="unconnected-(U602-NC-Pad6)" class="Default">
+      <node ref="U602" pin="6" pinfunction="NC_6" pintype="no_connect" />
+    </net>
+    <net code="52" name="unconnected-(U602-NC-Pad9)" class="Default">
+      <node ref="U602" pin="9" pinfunction="NC_9" pintype="no_connect" />
+    </net>
+    <net code="53" name="unconnected-(U603-FLAG_N-Pad2)" class="Default">
+      <node ref="U603" pin="2" pinfunction="FLAG_N_2" pintype="open_collector+no_connect" />
+    </net>
+    <net code="54" name="unconnected-(U603-NC-Pad6)" class="Default">
+      <node ref="U603" pin="6" pinfunction="NC_6" pintype="no_connect" />
+    </net>
+    <net code="55" name="unconnected-(U603-NC-Pad9)" class="Default">
+      <node ref="U603" pin="9" pinfunction="NC_9" pintype="no_connect" />
+    </net>
+    <net code="56" name="unconnected-(U604-FLAG_N-Pad2)" class="Default">
+      <node ref="U604" pin="2" pinfunction="FLAG_N_2" pintype="open_collector+no_connect" />
+    </net>
+    <net code="57" name="unconnected-(U604-NC-Pad6)" class="Default">
+      <node ref="U604" pin="6" pinfunction="NC_6" pintype="no_connect" />
+    </net>
+    <net code="58" name="unconnected-(U604-NC-Pad9)" class="Default">
+      <node ref="U604" pin="9" pinfunction="NC_9" pintype="no_connect" />
+    </net>
+    <net code="59" name="unconnected-(U605-FLAG_N-Pad2)" class="Default">
+      <node ref="U605" pin="2" pinfunction="FLAG_N_2" pintype="open_collector+no_connect" />
+    </net>
+    <net code="60" name="unconnected-(U605-NC-Pad6)" class="Default">
+      <node ref="U605" pin="6" pinfunction="NC_6" pintype="no_connect" />
+    </net>
+    <net code="61" name="unconnected-(U605-NC-Pad9)" class="Default">
+      <node ref="U605" pin="9" pinfunction="NC_9" pintype="no_connect" />
+    </net>
+    <net code="62" name="unconnected-(U701-PG-Pad4)" class="Default">
+      <node ref="U701" pin="4" pinfunction="PG_4" pintype="passive+no_connect" />
     </net>
   </nets>
 </export>

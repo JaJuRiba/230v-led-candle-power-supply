@@ -1,0 +1,27 @@
+M3 C charge sharing only / NOT FOR FABRICATION OR ENERGIZATION
+* First microseconds of closure, source blocked, zero load, no regulator refill.
+.param v=4.61 path=0.035 reservoir=47u bank=5u
+Cpre pre 0 {reservoir} ic={v}
+Rpath pre pin {path}
+Lloop pin out 25n ic=0
+Cbank out 0 {bank} ic=0
+.control
+foreach volts 3.09515 4.61015
+ foreach resistance 0.035 0.1 0.22
+  foreach caps 5u 12u 13.2u 26.4u
+   alterparam v=$volts
+   alterparam path=$resistance
+   alterparam bank=$caps
+   reset
+   tran 0.5n 12u uic
+   meas tran peak max v(out)
+   meas tran current max i(Lloop)
+   meas tran valley min v(pre)
+   echo CASE $volts $resistance $caps $&peak $&current $&valley
+   destroy all
+  end
+ end
+end
+quit
+.endc
+.end
