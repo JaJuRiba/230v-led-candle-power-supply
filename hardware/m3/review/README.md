@@ -1,4 +1,4 @@
-# M3 G | Secondary schematic review — production blocked
+# M3 H | Secondary schematic review — production blocked
 
 **NOT FOR FABRICATION OR ENERGIZATION.** [Project](m3.kicad_pro) · [Root](m3.kicad_sch) · [Monitor](Monitor.kicad_sch) · [PDF](m3.pdf) · [Netlist](net.xml) · [ERC](erc.rpt)
 
@@ -16,8 +16,9 @@
 ![Ports](svg/m3-Ports.svg)
 ![Passive admission sense taps](svg/m3-Ports-Sense.svg)
 ![Passive FLAG supervision](svg/m3-Ports-Flag.svg)
+![Series current-observation interfaces](svg/m3-Ports-Current.svg)
 
-KiCad 10.0.8 root export: 0 ERC errors and warnings; [83 nets checked](check_flag_net.py) against F (`0239c2a`). The [Sense child](sense.md) retains six passive voltage taps. The new [Flag child](flag.md) adds five passive line-supervision networks with open receiver and excitation boundaries. Neither is wired to the admission logic. Passive pins do not check drive or power. No qualified mains source, mode interlock, hardware sequencer or complete feed. No PCB or factory files.
+KiCad 10.0.8 root export: 0 ERC errors and warnings; [88 nets checked](check_current_net.py) against G (`ae40f97`). The [Current child](current.md) adds five 0.10 Ω shunts between the local switch bypasses and the connectors, with open Kelvin receiver boundaries. Under the modeled allocations, 50 mA healthy and 60 mA measured overload are separable even if FLAG is silent; keep the ~5.1 mV added full-load drop in the rail budget. [Voltage taps](sense.md) remain connector-side and [FLAG networks](flag.md) unchanged. No receiver wired to admission, no qualified mains source, mode interlock, hardware sequencer or complete feed. No PCB or factory files.
 
 ## Admission policy and alternative power-path screens
 

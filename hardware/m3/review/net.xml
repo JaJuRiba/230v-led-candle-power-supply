@@ -2,13 +2,13 @@
 <export version="E">
   <design>
     <source>m3.kicad_sch</source>
-    <date>2026-12-13T21:40:36</date>
+    <date>2026-12-13T22:20:04</date>
     <tool>Eeschema 10.0.8+dfsg-2</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>M3 | NOT FOR FABRICATION OR ENERGIZATION</title>
         <company/>
-        <rev>G</rev>
+        <rev>H</rev>
         <date/>
         <source>m3.kicad_sch</source>
         <comment number="1" value=""/>
@@ -137,6 +137,24 @@
         <rev>G</rev>
         <date/>
         <source>Flag.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="9" name="/Ports/Current/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/20024132-9a6c-593e-a54f-9c4d5c128778/">
+      <title_block>
+        <title>M3 H | Series current-observation interfaces</title>
+        <company/>
+        <rev>H</rev>
+        <date/>
+        <source>Current.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -3084,6 +3102,331 @@
         </unit>
       </units>
     </comp>
+    <comp ref="R851">
+      <value>0.10R 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M3Ports" part="R" description=""/>
+      <property name="Sheetname" value="Current"/>
+      <property name="Sheetfile" value="Current.kicad_sch"/>
+      <sheetpath names="/Ports/Current/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/20024132-9a6c-593e-a54f-9c4d5c128778/"/>
+      <tstamps>3481f126-1a75-5a60-8838-c09b2f0315d1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R852">
+      <value>0.10R 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M3Ports" part="R" description=""/>
+      <property name="Sheetname" value="Current"/>
+      <property name="Sheetfile" value="Current.kicad_sch"/>
+      <sheetpath names="/Ports/Current/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/20024132-9a6c-593e-a54f-9c4d5c128778/"/>
+      <tstamps>730cf961-d1ea-5b48-a2a9-d44fff81c1f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R853">
+      <value>0.10R 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M3Ports" part="R" description=""/>
+      <property name="Sheetname" value="Current"/>
+      <property name="Sheetfile" value="Current.kicad_sch"/>
+      <sheetpath names="/Ports/Current/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/20024132-9a6c-593e-a54f-9c4d5c128778/"/>
+      <tstamps>8d941c22-3fec-55a2-8c56-d5ee85e23795</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R854">
+      <value>0.10R 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M3Ports" part="R" description=""/>
+      <property name="Sheetname" value="Current"/>
+      <property name="Sheetfile" value="Current.kicad_sch"/>
+      <sheetpath names="/Ports/Current/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/20024132-9a6c-593e-a54f-9c4d5c128778/"/>
+      <tstamps>8897a93e-e0f8-596f-90a2-f2c44129e89b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R855">
+      <value>0.10R 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M3Ports" part="R" description=""/>
+      <property name="Sheetname" value="Current"/>
+      <property name="Sheetfile" value="Current.kicad_sch"/>
+      <sheetpath names="/Ports/Current/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/20024132-9a6c-593e-a54f-9c4d5c128778/"/>
+      <tstamps>2c0f3ea0-1234-51be-92f7-7beb940c729f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XN1">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description=""/>
+      <property name="Sheetname" value="Current"/>
+      <property name="Sheetfile" value="Current.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/Ports/Current/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/20024132-9a6c-593e-a54f-9c4d5c128778/"/>
+      <tstamps>f5700901-f24a-51ee-852f-282a542a9ffb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XN2">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description=""/>
+      <property name="Sheetname" value="Current"/>
+      <property name="Sheetfile" value="Current.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/Ports/Current/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/20024132-9a6c-593e-a54f-9c4d5c128778/"/>
+      <tstamps>889aee26-81fc-5a83-949d-f52e6ddbf192</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XN3">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description=""/>
+      <property name="Sheetname" value="Current"/>
+      <property name="Sheetfile" value="Current.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/Ports/Current/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/20024132-9a6c-593e-a54f-9c4d5c128778/"/>
+      <tstamps>b61aa826-fe63-5df6-8fdf-2cf4b153d40e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XN4">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description=""/>
+      <property name="Sheetname" value="Current"/>
+      <property name="Sheetfile" value="Current.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/Ports/Current/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/20024132-9a6c-593e-a54f-9c4d5c128778/"/>
+      <tstamps>3b034c13-49b8-5d21-9557-43a67b41f8c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XN5">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description=""/>
+      <property name="Sheetname" value="Current"/>
+      <property name="Sheetfile" value="Current.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/Ports/Current/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/20024132-9a6c-593e-a54f-9c4d5c128778/"/>
+      <tstamps>b9cd161f-322a-5ab7-8887-c71e0f9a475e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XP1">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description=""/>
+      <property name="Sheetname" value="Current"/>
+      <property name="Sheetfile" value="Current.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/Ports/Current/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/20024132-9a6c-593e-a54f-9c4d5c128778/"/>
+      <tstamps>9d55759e-47bd-5ad1-a1f2-df4be76c82f5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XP2">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description=""/>
+      <property name="Sheetname" value="Current"/>
+      <property name="Sheetfile" value="Current.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/Ports/Current/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/20024132-9a6c-593e-a54f-9c4d5c128778/"/>
+      <tstamps>d119cdd5-fe2c-5f82-ae18-f98ff6b994fb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XP3">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description=""/>
+      <property name="Sheetname" value="Current"/>
+      <property name="Sheetfile" value="Current.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/Ports/Current/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/20024132-9a6c-593e-a54f-9c4d5c128778/"/>
+      <tstamps>2e4dea7f-29c0-5605-aa8a-66974cd9fa05</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XP4">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description=""/>
+      <property name="Sheetname" value="Current"/>
+      <property name="Sheetfile" value="Current.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/Ports/Current/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/20024132-9a6c-593e-a54f-9c4d5c128778/"/>
+      <tstamps>b834cb5d-0f29-5754-856c-29ce1c7a5d14</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="XP5">
+      <value>PortLeft</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="M3Monitor" part="PortLeft" description=""/>
+      <property name="Sheetname" value="Current"/>
+      <property name="Sheetfile" value="Current.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/Ports/Current/" tstamps="/6505ab1e-7430-44d0-8099-2fd3ecae06b0/20024132-9a6c-593e-a54f-9c4d5c128778/"/>
+      <tstamps>e70caf96-7859-50c6-9ea4-ae8806ab35a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
   </components>
   <libparts>
     <libpart lib="M3Buck" part="C">
@@ -3688,39 +4031,34 @@
       <node ref="U605" pin="3" pinfunction="ON_3" pintype="passive"/>
     </net>
     <net code="43" name="/Ports/OUT1" class="Default">
-      <node ref="C611" pin="1" pintype="passive"/>
       <node ref="J601" pin="1" pinfunction="+_1" pintype="passive"/>
       <node ref="R811" pin="1" pintype="passive"/>
-      <node ref="U601" pin="7" pinfunction="OUT_7" pintype="output"/>
-      <node ref="U601" pin="8" pinfunction="OUT_8" pintype="passive"/>
+      <node ref="R851" pin="2" pintype="passive"/>
+      <node ref="XN1" pin="1" pintype="passive"/>
     </net>
     <net code="44" name="/Ports/OUT2" class="Default">
-      <node ref="C612" pin="1" pintype="passive"/>
       <node ref="J601" pin="3" pinfunction="+_3" pintype="passive"/>
       <node ref="R812" pin="1" pintype="passive"/>
-      <node ref="U602" pin="7" pinfunction="OUT_7" pintype="output"/>
-      <node ref="U602" pin="8" pinfunction="OUT_8" pintype="passive"/>
+      <node ref="R852" pin="2" pintype="passive"/>
+      <node ref="XN2" pin="1" pintype="passive"/>
     </net>
     <net code="45" name="/Ports/OUT3" class="Default">
-      <node ref="C613" pin="1" pintype="passive"/>
       <node ref="J601" pin="5" pinfunction="+_5" pintype="passive"/>
       <node ref="R813" pin="1" pintype="passive"/>
-      <node ref="U603" pin="7" pinfunction="OUT_7" pintype="output"/>
-      <node ref="U603" pin="8" pinfunction="OUT_8" pintype="passive"/>
+      <node ref="R853" pin="2" pintype="passive"/>
+      <node ref="XN3" pin="1" pintype="passive"/>
     </net>
     <net code="46" name="/Ports/OUT4" class="Default">
-      <node ref="C614" pin="1" pintype="passive"/>
       <node ref="J601" pin="7" pinfunction="+_7" pintype="passive"/>
       <node ref="R814" pin="1" pintype="passive"/>
-      <node ref="U604" pin="7" pinfunction="OUT_7" pintype="output"/>
-      <node ref="U604" pin="8" pinfunction="OUT_8" pintype="passive"/>
+      <node ref="R854" pin="2" pintype="passive"/>
+      <node ref="XN4" pin="1" pintype="passive"/>
     </net>
     <net code="47" name="/Ports/OUT5" class="Default">
-      <node ref="C615" pin="1" pintype="passive"/>
       <node ref="J601" pin="9" pinfunction="+_9" pintype="passive"/>
       <node ref="R815" pin="1" pintype="passive"/>
-      <node ref="U605" pin="7" pinfunction="OUT_7" pintype="output"/>
-      <node ref="U605" pin="8" pinfunction="OUT_8" pintype="passive"/>
+      <node ref="R855" pin="2" pintype="passive"/>
+      <node ref="XN5" pin="1" pintype="passive"/>
     </net>
     <net code="48" name="/Ports/RUN1" class="Default">
       <node ref="R621" pin="1" pintype="passive"/>
@@ -3762,43 +4100,78 @@
       <node ref="R605" pin="1" pintype="passive"/>
       <node ref="U605" pin="5" pinfunction="SETI_5" pintype="passive"/>
     </net>
-    <net code="58" name="/Ports/Sense/TAP0" class="Default">
+    <net code="58" name="/Ports/SW1" class="Default">
+      <node ref="C611" pin="1" pintype="passive"/>
+      <node ref="R851" pin="1" pintype="passive"/>
+      <node ref="U601" pin="7" pinfunction="OUT_7" pintype="output"/>
+      <node ref="U601" pin="8" pinfunction="OUT_8" pintype="passive"/>
+      <node ref="XP1" pin="1" pintype="passive"/>
+    </net>
+    <net code="59" name="/Ports/SW2" class="Default">
+      <node ref="C612" pin="1" pintype="passive"/>
+      <node ref="R852" pin="1" pintype="passive"/>
+      <node ref="U602" pin="7" pinfunction="OUT_7" pintype="output"/>
+      <node ref="U602" pin="8" pinfunction="OUT_8" pintype="passive"/>
+      <node ref="XP2" pin="1" pintype="passive"/>
+    </net>
+    <net code="60" name="/Ports/SW3" class="Default">
+      <node ref="C613" pin="1" pintype="passive"/>
+      <node ref="R853" pin="1" pintype="passive"/>
+      <node ref="U603" pin="7" pinfunction="OUT_7" pintype="output"/>
+      <node ref="U603" pin="8" pinfunction="OUT_8" pintype="passive"/>
+      <node ref="XP3" pin="1" pintype="passive"/>
+    </net>
+    <net code="61" name="/Ports/SW4" class="Default">
+      <node ref="C614" pin="1" pintype="passive"/>
+      <node ref="R854" pin="1" pintype="passive"/>
+      <node ref="U604" pin="7" pinfunction="OUT_7" pintype="output"/>
+      <node ref="U604" pin="8" pinfunction="OUT_8" pintype="passive"/>
+      <node ref="XP4" pin="1" pintype="passive"/>
+    </net>
+    <net code="62" name="/Ports/SW5" class="Default">
+      <node ref="C615" pin="1" pintype="passive"/>
+      <node ref="R855" pin="1" pintype="passive"/>
+      <node ref="U605" pin="7" pinfunction="OUT_7" pintype="output"/>
+      <node ref="U605" pin="8" pinfunction="OUT_8" pintype="passive"/>
+      <node ref="XP5" pin="1" pintype="passive"/>
+    </net>
+    <net code="63" name="/Ports/Sense/TAP0" class="Default">
       <node ref="C810" pin="1" pintype="passive"/>
       <node ref="R810" pin="2" pintype="passive"/>
       <node ref="R820" pin="1" pintype="passive"/>
       <node ref="XS0" pin="1" pintype="passive"/>
     </net>
-    <net code="59" name="/Ports/Sense/TAP1" class="Default">
+    <net code="64" name="/Ports/Sense/TAP1" class="Default">
       <node ref="C811" pin="1" pintype="passive"/>
       <node ref="R811" pin="2" pintype="passive"/>
       <node ref="R821" pin="1" pintype="passive"/>
       <node ref="XS1" pin="1" pintype="passive"/>
     </net>
-    <net code="60" name="/Ports/Sense/TAP2" class="Default">
+    <net code="65" name="/Ports/Sense/TAP2" class="Default">
       <node ref="C812" pin="1" pintype="passive"/>
       <node ref="R812" pin="2" pintype="passive"/>
       <node ref="R822" pin="1" pintype="passive"/>
       <node ref="XS2" pin="1" pintype="passive"/>
     </net>
-    <net code="61" name="/Ports/Sense/TAP3" class="Default">
+    <net code="66" name="/Ports/Sense/TAP3" class="Default">
       <node ref="C813" pin="1" pintype="passive"/>
       <node ref="R813" pin="2" pintype="passive"/>
       <node ref="R823" pin="1" pintype="passive"/>
       <node ref="XS3" pin="1" pintype="passive"/>
     </net>
-    <net code="62" name="/Ports/Sense/TAP4" class="Default">
+    <net code="67" name="/Ports/Sense/TAP4" class="Default">
       <node ref="C814" pin="1" pintype="passive"/>
       <node ref="R814" pin="2" pintype="passive"/>
       <node ref="R824" pin="1" pintype="passive"/>
       <node ref="XS4" pin="1" pintype="passive"/>
     </net>
-    <net code="63" name="/Ports/Sense/TAP5" class="Default">
+    <net code="68" name="/Ports/Sense/TAP5" class="Default">
       <node ref="C815" pin="1" pintype="passive"/>
       <node ref="R815" pin="2" pintype="passive"/>
       <node ref="R825" pin="1" pintype="passive"/>
       <node ref="XS5" pin="1" pintype="passive"/>
     </net>
-    <net code="64" name="/SEC_RET" class="Default">
+    <net code="69" name="/SEC_RET" class="Default">
       <node ref="C301" pin="2" pintype="passive"/>
       <node ref="C302" pin="2" pintype="passive"/>
       <node ref="C303" pin="2" pintype="passive"/>
@@ -3879,61 +4252,61 @@
       <node ref="U701" pin="1" pinfunction="PGND_1" pintype="passive"/>
       <node ref="U701" pin="9" pinfunction="PAD_9" pintype="passive"/>
     </net>
-    <net code="65" name="unconnected-(U301-NC-Pad1)" class="Default">
+    <net code="70" name="unconnected-(U301-NC-Pad1)" class="Default">
       <node ref="U301" pin="1" pinfunction="NC_1" pintype="no_connect"/>
     </net>
-    <net code="66" name="unconnected-(U301-NC-Pad7)" class="Default">
+    <net code="71" name="unconnected-(U301-NC-Pad7)" class="Default">
       <node ref="U301" pin="7" pinfunction="NC_7" pintype="no_connect"/>
     </net>
-    <net code="67" name="unconnected-(U301-NC-Pad8)" class="Default">
+    <net code="72" name="unconnected-(U301-NC-Pad8)" class="Default">
       <node ref="U301" pin="8" pinfunction="NC_8" pintype="no_connect"/>
     </net>
-    <net code="68" name="unconnected-(U301-TEMP-Pad3)" class="Default">
+    <net code="73" name="unconnected-(U301-TEMP-Pad3)" class="Default">
       <node ref="U301" pin="3" pinfunction="TEMP_3" pintype="passive+no_connect"/>
     </net>
-    <net code="69" name="unconnected-(U301-TRIM/NR-Pad5)" class="Default">
+    <net code="74" name="unconnected-(U301-TRIM/NR-Pad5)" class="Default">
       <node ref="U301" pin="5" pinfunction="TRIM/NR_5" pintype="passive+no_connect"/>
     </net>
-    <net code="70" name="unconnected-(U402-Q_N-Pad3)" class="Default">
+    <net code="75" name="unconnected-(U402-Q_N-Pad3)" class="Default">
       <node ref="U402" pin="3" pinfunction="Q_N_3" pintype="passive+no_connect"/>
     </net>
-    <net code="71" name="unconnected-(U501-EN-Pad3)" class="Default">
+    <net code="76" name="unconnected-(U501-EN-Pad3)" class="Default">
       <node ref="U501" pin="3" pinfunction="EN_3" pintype="passive+no_connect"/>
     </net>
-    <net code="72" name="unconnected-(U501-NC-Pad4)" class="Default">
+    <net code="77" name="unconnected-(U501-NC-Pad4)" class="Default">
       <node ref="U501" pin="4" pinfunction="NC_4" pintype="no_connect"/>
     </net>
-    <net code="73" name="unconnected-(U601-NC-Pad6)" class="Default">
+    <net code="78" name="unconnected-(U601-NC-Pad6)" class="Default">
       <node ref="U601" pin="6" pinfunction="NC_6" pintype="no_connect"/>
     </net>
-    <net code="74" name="unconnected-(U601-NC-Pad9)" class="Default">
+    <net code="79" name="unconnected-(U601-NC-Pad9)" class="Default">
       <node ref="U601" pin="9" pinfunction="NC_9" pintype="no_connect"/>
     </net>
-    <net code="75" name="unconnected-(U602-NC-Pad6)" class="Default">
+    <net code="80" name="unconnected-(U602-NC-Pad6)" class="Default">
       <node ref="U602" pin="6" pinfunction="NC_6" pintype="no_connect"/>
     </net>
-    <net code="76" name="unconnected-(U602-NC-Pad9)" class="Default">
+    <net code="81" name="unconnected-(U602-NC-Pad9)" class="Default">
       <node ref="U602" pin="9" pinfunction="NC_9" pintype="no_connect"/>
     </net>
-    <net code="77" name="unconnected-(U603-NC-Pad6)" class="Default">
+    <net code="82" name="unconnected-(U603-NC-Pad6)" class="Default">
       <node ref="U603" pin="6" pinfunction="NC_6" pintype="no_connect"/>
     </net>
-    <net code="78" name="unconnected-(U603-NC-Pad9)" class="Default">
+    <net code="83" name="unconnected-(U603-NC-Pad9)" class="Default">
       <node ref="U603" pin="9" pinfunction="NC_9" pintype="no_connect"/>
     </net>
-    <net code="79" name="unconnected-(U604-NC-Pad6)" class="Default">
+    <net code="84" name="unconnected-(U604-NC-Pad6)" class="Default">
       <node ref="U604" pin="6" pinfunction="NC_6" pintype="no_connect"/>
     </net>
-    <net code="80" name="unconnected-(U604-NC-Pad9)" class="Default">
+    <net code="85" name="unconnected-(U604-NC-Pad9)" class="Default">
       <node ref="U604" pin="9" pinfunction="NC_9" pintype="no_connect"/>
     </net>
-    <net code="81" name="unconnected-(U605-NC-Pad6)" class="Default">
+    <net code="86" name="unconnected-(U605-NC-Pad6)" class="Default">
       <node ref="U605" pin="6" pinfunction="NC_6" pintype="no_connect"/>
     </net>
-    <net code="82" name="unconnected-(U605-NC-Pad9)" class="Default">
+    <net code="87" name="unconnected-(U605-NC-Pad9)" class="Default">
       <node ref="U605" pin="9" pinfunction="NC_9" pintype="no_connect"/>
     </net>
-    <net code="83" name="unconnected-(U701-PG-Pad4)" class="Default">
+    <net code="88" name="unconnected-(U701-PG-Pad4)" class="Default">
       <node ref="U701" pin="4" pinfunction="PG_4" pintype="passive+no_connect"/>
     </net>
   </nets>

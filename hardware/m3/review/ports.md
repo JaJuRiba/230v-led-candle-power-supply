@@ -14,7 +14,7 @@ For i = 1…5, U601–605 are **MAX4995BAVB+T**, 10-pin UTQFN, not AUT or ATA. O
 | 3 ON active high | Private ONi, between series R621–625 (1 kΩ from RUNi) and pull-down R631–635 (10 kΩ to SEC_RET) |
 | 4 GND | SEC_RET, as are the SETI resistor, pull-down and bypass capacitor pin 2s |
 | 5 SETI | private SETi to R601–605 pin 1, 412 kΩ; short quiet trace, no added capacitor, keep total ≤20 pF |
-| 7, 8 OUT | both tied to same private OUTi, C611–615 pin 1 and J601 odd pin 2i−1 |
+| 7, 8 OUT | both tied to private SWi and C611–615 pin 1; H adds R851–855 in series from SWi to connector OUTi ([Current](current.md)) |
 | 2 FLAG active low open drain; 6, 9 NC | pin 2 goes to its own passive [FLAG supervision](flag.md) network in G; 6 and 9 stay individually marked no-connect |
 | J601 pairs 1/2, 3/4, 5/6, 7/8, 9/10 | OUT1…5 respectively, followed by SEC_RET on every even pin; not isolated returns |
 
@@ -39,7 +39,7 @@ Healthy far end = 0.99 × (3.015 or 4.515) − 0.035 × Ibank − 0.050 × (0.35
 | Five × 50 mA + overhead | 254 mA | 2.94846 / 4.43346 | 2.89846 / 4.38346 |
 | Four × 50 + assumed 80 mA fault + overhead | 284 mA | 2.94741 / 4.43241 | 2.89741 / 4.38241 |
 
-This costs another 10.75 mV versus the original DC model. No evidence that the upstream supply maintains these levels. Retain the conditional raw-input screen: (0.284+0.026)×4.61015/(10.5×0.75)+0.008 = 189.5 mA. Not a peak rating.
+This costs another 10.75 mV versus the original DC model. The table predates H's shunts; [subtract up to another 5.075 mV](current.md) at a healthy 50 mA terminal load plus tap. No evidence that the upstream supply maintains these levels. Retain the conditional raw-input screen: (0.284+0.026)×4.61015/(10.5×0.75)+0.008 = 189.5 mA. Not a peak rating.
 
 The B switch limits then opens on sustained overload; blanking 10/16.3/22.6 ms, not instantaneous. Reaction 5 µs typical at 3.3 V and 578 kΩ is **not** a maximum here. Thermal shutdown is not normal control. The reverse-blocking leakage spec after shutdown is not a reverse transient bound.[5]
 

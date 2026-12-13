@@ -1,0 +1,14 @@
+Shunt 0.100 ohm, total tolerance ±1.0%; trip 1.050 V
+zero                          0.485984 to 0.514016 V
+50 mA load + tap              0.981501 to 1.023571 V
+55 mA ambiguous control       1.028338 to 1.071738 V
+60 mA detect allocation       1.077640 to 1.122440 V
+65 mA near-match example      1.126942 to 1.173142 V
+80 mA sensitivity             1.274848 to 1.325248 V
+-20 mA reverse sensitivity    0.283176 to 0.316776 V
+Healthy / 60 mA decision margins: 26.429 / 27.640 mV
+Worst 50.25 mA / 80 mA added drop: 5.075 / 8.080 mV
+80 mA shunt dissipation: 0.646 mW (steady illustration)
+Near-match example OUT 4.550 V; switch VIN−VOUT with shunt: 53.59 to 53.72 mV
+Target continuous overload acquisition: 2.291 ms; fastest dwell less acquisition target: 25.160 ms
+Controls: 55 mA ambiguous; shunt bypass aliases zero; reverse does not assert forward trip; ±50 mV receiver fails.
