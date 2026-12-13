@@ -1,0 +1,8 @@
+DEAD: 72.943 < 78.0 < 82.634 mV
+3.0 V: healthy tap [0.882524, 0.990026] V; window [0.881, 1.000] V; minimum margin 1.524 mV
+4.5 V: healthy tap [1.334770, 1.470704] V; window [1.328, 1.478] V; minimum margin 5.927 mV
+Unpowered 0.30 V clamp: 0.247 mA per tap, 1.479 mA six taps
+Six taps draw at most 1.284 mA with valid receiver
+One-pole 1% step settling: 26.12 us (stiff source, no receiver acquisition)
+Discharge to physical 0.20 V: 232.09 ms (conditional, never a timer interlock)
+Negative controls: wrong mode rejected; tighter window, wider error, open top and clamp expose limits
