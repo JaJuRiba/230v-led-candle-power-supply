@@ -1,6 +1,6 @@
 # M3 | One voltage regulator, five current limits
 
-[Revision A: editable detector and fault study](review/README.md) · [Two-page schematic PDF](review/m3.pdf)
+[Revision B: detector and fault memory](review/README.md) · [Three-page schematic PDF](review/m3.pdf)
 
 [Simulation results and circuit budgets](simulation.md) · [Five-port model](ports.cir) · [Weld fault model](weld.cir)
 

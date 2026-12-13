@@ -2,13 +2,13 @@
 <export version="E">
   <design>
     <source>m3.kicad_sch</source>
-    <date>2026-12-13T06:01:17</date>
+    <date>2026-12-13T08:02:22</date>
     <tool>Eeschema 10.0.8+dfsg-2</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>M3 | NOT FOR FABRICATION OR ENERGIZATION</title>
         <company />
-        <rev>A</rev>
+        <rev>B</rev>
         <date />
         <source>m3.kicad_sch</source>
         <comment number="1" value="" />
@@ -26,9 +26,27 @@
       <title_block>
         <title>M3 | NOT FOR FABRICATION OR ENERGIZATION</title>
         <company />
-        <rev>A</rev>
+        <rev>B</rev>
         <date />
         <source>Monitor.kicad_sch</source>
+        <comment number="1" value="" />
+        <comment number="2" value="" />
+        <comment number="3" value="" />
+        <comment number="4" value="" />
+        <comment number="5" value="" />
+        <comment number="6" value="" />
+        <comment number="7" value="" />
+        <comment number="8" value="" />
+        <comment number="9" value="" />
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/Lock/" tstamps="/24be8d74-8a83-4dcf-aa81-d28d52ce91fc/">
+      <title_block>
+        <title>M3 | NOT FOR FABRICATION OR ENERGIZATION</title>
+        <company />
+        <rev>B</rev>
+        <date />
+        <source>Lock.kicad_sch</source>
         <comment number="1" value="" />
         <comment number="2" value="" />
         <comment number="3" value="" />
@@ -64,7 +82,7 @@
         </unit>
       </units>
     </comp>
-    <comp ref="XR2">
+    <comp ref="XR5">
       <value>PortLeft</value>
       <fields>
         <field name="Footprint" />
@@ -77,7 +95,7 @@
       <property name="exclude_from_bom" />
       <property name="exclude_from_board" />
       <sheetpath names="/" tstamps="/" />
-      <tstamps>0b227f18-b6f5-51a3-af39-4cda75e31a87</tstamps>
+      <tstamps>c037ce28-30e9-56bf-8c8d-7b5cf70d8806</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -86,7 +104,7 @@
         </unit>
       </units>
     </comp>
-    <comp ref="XR3">
+    <comp ref="XR6">
       <value>PortLeft</value>
       <fields>
         <field name="Footprint" />
@@ -99,7 +117,7 @@
       <property name="exclude_from_bom" />
       <property name="exclude_from_board" />
       <sheetpath names="/" tstamps="/" />
-      <tstamps>eff8eb54-7f5b-5fd8-8540-6c5584a001e0</tstamps>
+      <tstamps>1924a900-562d-5d6c-9b70-30e1ccbc7c74</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -108,7 +126,7 @@
         </unit>
       </units>
     </comp>
-    <comp ref="XR4">
+    <comp ref="XR7">
       <value>PortLeft</value>
       <fields>
         <field name="Footprint" />
@@ -121,7 +139,7 @@
       <property name="exclude_from_bom" />
       <property name="exclude_from_board" />
       <sheetpath names="/" tstamps="/" />
-      <tstamps>c083f8df-dbdb-5275-bb95-82fad9f1c225</tstamps>
+      <tstamps>58076459-2ee6-5e58-96df-52c14be90be0</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -328,6 +346,183 @@
         </unit>
       </units>
     </comp>
+    <comp ref="C401">
+      <value>100nF</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Monitor" part="C" description="" />
+      <property name="Sheetname" value="Lock" />
+      <property name="Sheetfile" value="Lock.kicad_sch" />
+      <sheetpath names="/Lock/" tstamps="/24be8d74-8a83-4dcf-aa81-d28d52ce91fc/" />
+      <tstamps>c02b93b5-e8f6-58fc-811b-8eb1a2a7ce2d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C402">
+      <value>100nF</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Monitor" part="C" description="" />
+      <property name="Sheetname" value="Lock" />
+      <property name="Sheetfile" value="Lock.kicad_sch" />
+      <sheetpath names="/Lock/" tstamps="/24be8d74-8a83-4dcf-aa81-d28d52ce91fc/" />
+      <tstamps>f701336a-1099-59c0-b070-b4e9def7aecb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R401">
+      <value>10k</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Monitor" part="R" description="" />
+      <property name="Sheetname" value="Lock" />
+      <property name="Sheetfile" value="Lock.kicad_sch" />
+      <sheetpath names="/Lock/" tstamps="/24be8d74-8a83-4dcf-aa81-d28d52ce91fc/" />
+      <tstamps>7d77d0d6-74b8-5857-ac61-6147e1d7ec6f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R402">
+      <value>10k</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Monitor" part="R" description="" />
+      <property name="Sheetname" value="Lock" />
+      <property name="Sheetfile" value="Lock.kicad_sch" />
+      <sheetpath names="/Lock/" tstamps="/24be8d74-8a83-4dcf-aa81-d28d52ce91fc/" />
+      <tstamps>f4b64ab0-9f5b-5717-8733-a4ea83cfb3ce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R403">
+      <value>10k</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Monitor" part="R" description="" />
+      <property name="Sheetname" value="Lock" />
+      <property name="Sheetfile" value="Lock.kicad_sch" />
+      <sheetpath names="/Lock/" tstamps="/24be8d74-8a83-4dcf-aa81-d28d52ce91fc/" />
+      <tstamps>6af5f76b-8939-5c38-94f8-85a0db9f3c2d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R404">
+      <value>10k</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Monitor" part="R" description="" />
+      <property name="Sheetname" value="Lock" />
+      <property name="Sheetfile" value="Lock.kicad_sch" />
+      <sheetpath names="/Lock/" tstamps="/24be8d74-8a83-4dcf-aa81-d28d52ce91fc/" />
+      <tstamps>6fccca19-d55f-5550-964a-82684efa7166</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1" />
+            <pin num="2" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U401">
+      <value>SN74LVC1G02DBVR</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Monitor" part="NOR" description="" />
+      <property name="Sheetname" value="Lock" />
+      <property name="Sheetfile" value="Lock.kicad_sch" />
+      <sheetpath names="/Lock/" tstamps="/24be8d74-8a83-4dcf-aa81-d28d52ce91fc/" />
+      <tstamps>7f8a8815-563a-5f13-8144-a4cd387c38c0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="5" />
+            <pin num="1" />
+            <pin num="2" />
+            <pin num="3" />
+            <pin num="4" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U402">
+      <value>SN74LVC1G74DCTR</value>
+      <fields>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <libsource lib="M3Monitor" part="DFF" description="" />
+      <property name="Sheetname" value="Lock" />
+      <property name="Sheetfile" value="Lock.kicad_sch" />
+      <sheetpath names="/Lock/" tstamps="/24be8d74-8a83-4dcf-aa81-d28d52ce91fc/" />
+      <tstamps>6840088c-b017-5420-ad1c-d706ff4980bb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="8" />
+            <pin num="2" />
+            <pin num="1" />
+            <pin num="4" />
+            <pin num="7" />
+            <pin num="6" />
+            <pin num="5" />
+            <pin num="3" />
+          </pins>
+        </unit>
+      </units>
+    </comp>
   </components>
   <libparts>
     <libpart lib="M3Monitor" part="C">
@@ -343,6 +538,25 @@
         <pin num="2" name="" type="passive" />
       </pins>
     </libpart>
+    <libpart lib="M3Monitor" part="DFF">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">DFF</field>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <pins>
+        <pin num="1" name="CLK" type="passive" />
+        <pin num="2" name="D" type="passive" />
+        <pin num="3" name="Q_N" type="passive" />
+        <pin num="4" name="GND" type="passive" />
+        <pin num="5" name="Q" type="passive" />
+        <pin num="6" name="CLR_N" type="passive" />
+        <pin num="7" name="PRE_N" type="passive" />
+        <pin num="8" name="VCC" type="passive" />
+      </pins>
+    </libpart>
     <libpart lib="M3Monitor" part="Key">
       <fields>
         <field name="Reference">JP</field>
@@ -354,6 +568,22 @@
       <pins>
         <pin num="1" name="" type="passive" />
         <pin num="2" name="" type="passive" />
+      </pins>
+    </libpart>
+    <libpart lib="M3Monitor" part="NOR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">NOR</field>
+        <field name="Footprint" />
+        <field name="Datasheet" />
+        <field name="Description" />
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive" />
+        <pin num="2" name="B" type="passive" />
+        <pin num="3" name="GND" type="passive" />
+        <pin num="4" name="Y" type="passive" />
+        <pin num="5" name="VCC" type="passive" />
       </pins>
     </libpart>
     <libpart lib="M3Monitor" part="PortLeft">
@@ -423,60 +653,95 @@
     </library>
   </libraries>
   <nets>
-    <net code="1" name="/Monitor/AUX5" class="Default">
+    <net code="1" name="/Lock/ARM" class="Default">
+      <node ref="R402" pin="1" pintype="passive" />
+      <node ref="U402" pin="1" pinfunction="CLK_1" pintype="passive" />
+      <node ref="XR6" pin="1" pintype="passive" />
+    </net>
+    <net code="2" name="/Lock/AUX5" class="Default">
       <node ref="C301" pin="1" pintype="passive" />
       <node ref="C303" pin="1" pintype="passive" />
+      <node ref="C401" pin="1" pintype="passive" />
+      <node ref="C402" pin="1" pintype="passive" />
+      <node ref="R401" pin="1" pintype="passive" />
+      <node ref="R404" pin="1" pintype="passive" />
       <node ref="U301" pin="2" pinfunction="VIN_2" pintype="passive" />
       <node ref="U302" pin="5" pinfunction="VCC_5" pintype="passive" />
-      <node ref="XR2" pin="1" pintype="passive" />
+      <node ref="U401" pin="5" pinfunction="VCC_5" pintype="passive" />
+      <node ref="U402" pin="2" pinfunction="D_2" pintype="passive" />
+      <node ref="U402" pin="7" pinfunction="PRE_N_7" pintype="passive" />
+      <node ref="U402" pin="8" pinfunction="VCC_8" pintype="passive" />
     </net>
-    <net code="2" name="/Monitor/KEY" class="Default">
+    <net code="3" name="/Lock/CLEAR_N" class="Default">
+      <node ref="U401" pin="4" pinfunction="Y_4" pintype="passive" />
+      <node ref="U402" pin="6" pinfunction="CLR_N_6" pintype="passive" />
+    </net>
+    <net code="4" name="/Lock/INHIBIT" class="Default">
+      <node ref="R401" pin="2" pintype="passive" />
+      <node ref="U401" pin="2" pinfunction="B_2" pintype="passive" />
+      <node ref="XR5" pin="1" pintype="passive" />
+    </net>
+    <net code="5" name="/Lock/OV_REQ" class="Default">
+      <node ref="R404" pin="2" pintype="passive" />
+      <node ref="U302" pin="1" pinfunction="OUT_1" pintype="passive" />
+      <node ref="U401" pin="1" pinfunction="A_1" pintype="passive" />
+    </net>
+    <net code="6" name="/Lock/PERMIT" class="Default">
+      <node ref="R403" pin="1" pintype="passive" />
+      <node ref="U402" pin="5" pinfunction="Q_5" pintype="passive" />
+      <node ref="XR7" pin="1" pintype="passive" />
+    </net>
+    <net code="7" name="/Lock/SEC_RET" class="Default">
+      <node ref="C301" pin="2" pintype="passive" />
+      <node ref="C302" pin="2" pintype="passive" />
+      <node ref="C303" pin="2" pintype="passive" />
+      <node ref="C401" pin="2" pintype="passive" />
+      <node ref="C402" pin="2" pintype="passive" />
+      <node ref="JP301" pin="2" pintype="passive" />
+      <node ref="R302" pin="2" pintype="passive" />
+      <node ref="R402" pin="2" pintype="passive" />
+      <node ref="R403" pin="2" pintype="passive" />
+      <node ref="U301" pin="4" pinfunction="GND_4" pintype="passive" />
+      <node ref="U302" pin="2" pinfunction="GND_2" pintype="passive" />
+      <node ref="U401" pin="3" pinfunction="GND_3" pintype="passive" />
+      <node ref="U402" pin="4" pinfunction="GND_4" pintype="passive" />
+    </net>
+    <net code="8" name="/Monitor/KEY" class="Default">
       <node ref="JP301" pin="1" pintype="passive" />
       <node ref="R303" pin="2" pintype="passive" />
     </net>
-    <net code="3" name="/Monitor/OV_REQ" class="Default">
-      <node ref="U302" pin="1" pinfunction="OUT_1" pintype="passive" />
-      <node ref="XR4" pin="1" pintype="passive" />
-    </net>
-    <net code="4" name="/Monitor/PRE" class="Default">
+    <net code="9" name="/Monitor/PRE" class="Default">
       <node ref="R301" pin="1" pintype="passive" />
       <node ref="XR1" pin="1" pintype="passive" />
     </net>
-    <net code="5" name="/Monitor/REF2V5" class="Default">
+    <net code="10" name="/Monitor/REF2V5" class="Default">
       <node ref="C302" pin="1" pintype="passive" />
       <node ref="U301" pin="6" pinfunction="VOUT_6" pintype="passive" />
       <node ref="U302" pin="4" pinfunction="IN-_4" pintype="passive" />
     </net>
-    <net code="6" name="/Monitor/SEC_RET" class="Default">
-      <node ref="C301" pin="2" pintype="passive" />
-      <node ref="C302" pin="2" pintype="passive" />
-      <node ref="C303" pin="2" pintype="passive" />
-      <node ref="JP301" pin="2" pintype="passive" />
-      <node ref="R302" pin="2" pintype="passive" />
-      <node ref="U301" pin="4" pinfunction="GND_4" pintype="passive" />
-      <node ref="U302" pin="2" pinfunction="GND_2" pintype="passive" />
-      <node ref="XR3" pin="1" pintype="passive" />
-    </net>
-    <net code="7" name="/Monitor/SENSE" class="Default">
+    <net code="11" name="/Monitor/SENSE" class="Default">
       <node ref="R301" pin="2" pintype="passive" />
       <node ref="R302" pin="1" pintype="passive" />
       <node ref="R303" pin="1" pintype="passive" />
       <node ref="U302" pin="3" pinfunction="IN+_3" pintype="passive" />
     </net>
-    <net code="8" name="unconnected-(U301-NC-Pad1)" class="Default">
+    <net code="12" name="unconnected-(U301-NC-Pad1)" class="Default">
       <node ref="U301" pin="1" pinfunction="NC_1" pintype="no_connect" />
     </net>
-    <net code="9" name="unconnected-(U301-NC-Pad7)" class="Default">
+    <net code="13" name="unconnected-(U301-NC-Pad7)" class="Default">
       <node ref="U301" pin="7" pinfunction="NC_7" pintype="no_connect" />
     </net>
-    <net code="10" name="unconnected-(U301-NC-Pad8)" class="Default">
+    <net code="14" name="unconnected-(U301-NC-Pad8)" class="Default">
       <node ref="U301" pin="8" pinfunction="NC_8" pintype="no_connect" />
     </net>
-    <net code="11" name="unconnected-(U301-TEMP-Pad3)" class="Default">
+    <net code="15" name="unconnected-(U301-TEMP-Pad3)" class="Default">
       <node ref="U301" pin="3" pinfunction="TEMP_3" pintype="passive+no_connect" />
     </net>
-    <net code="12" name="unconnected-(U301-TRIM/NR-Pad5)" class="Default">
+    <net code="16" name="unconnected-(U301-TRIM/NR-Pad5)" class="Default">
       <node ref="U301" pin="5" pinfunction="TRIM/NR_5" pintype="passive+no_connect" />
+    </net>
+    <net code="17" name="unconnected-(U402-Q_N-Pad3)" class="Default">
+      <node ref="U402" pin="3" pinfunction="Q_N_3" pintype="passive+no_connect" />
     </net>
   </nets>
 </export>
