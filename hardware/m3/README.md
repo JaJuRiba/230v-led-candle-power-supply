@@ -1,6 +1,6 @@
 # M3 | One voltage regulator, five current limits
 
-[Revision F: secondary circuit review](review/README.md) · [Schematic PDF](review/m3.pdf) · [Matched closure](review/startup.md) · [Port staging and reverse-path decision](review/staged.md) · [Passive admission sense taps](review/sense.md)
+[Revision G: secondary circuit review](review/README.md) · [Schematic PDF](review/m3.pdf) · [Matched closure](review/startup.md) · [Port staging and reverse-path decision](review/staged.md) · [Passive admission sense taps](review/sense.md) · [Passive FLAG supervision](review/flag.md)
 
 [Simulation results and circuit budgets](simulation.md) · [Five-port model](ports.cir) · [Buck weld fault model](weld.cir) · [Alternative higher-rail weld screen](review/conditioned_weld.md)
 

@@ -15,7 +15,7 @@ For i = 1…5, U601–605 are **MAX4995BAVB+T**, 10-pin UTQFN, not AUT or ATA. O
 | 4 GND | SEC_RET, as are the SETI resistor, pull-down and bypass capacitor pin 2s |
 | 5 SETI | private SETi to R601–605 pin 1, 412 kΩ; short quiet trace, no added capacitor, keep total ≤20 pF |
 | 7, 8 OUT | both tied to same private OUTi, C611–615 pin 1 and J601 odd pin 2i−1 |
-| 2 FLAG active low open drain; 6, 9 NC | individually marked no-connect, never tied together |
+| 2 FLAG active low open drain; 6, 9 NC | pin 2 goes to its own passive [FLAG supervision](flag.md) network in G; 6 and 9 stay individually marked no-connect |
 | J601 pairs 1/2, 3/4, 5/6, 7/8, 9/10 | OUT1…5 respectively, followed by SEC_RET on every even pin; not isolated returns |
 
 Connector is a logical harness definition. No footprints or purchase release. Verify keying, contact resistance, package orientation and land pattern before layout. Route separate returns to a low-impedance common point, not through SETI grounds.

@@ -1,4 +1,4 @@
-# M3 F | Secondary schematic review — production blocked
+# M3 G | Secondary schematic review — production blocked
 
 **NOT FOR FABRICATION OR ENERGIZATION.** [Project](m3.kicad_pro) · [Root](m3.kicad_sch) · [Monitor](Monitor.kicad_sch) · [PDF](m3.pdf) · [Netlist](net.xml) · [ERC](erc.rpt)
 
@@ -15,12 +15,13 @@
 ![Buck](svg/m3-Buck.svg)
 ![Ports](svg/m3-Ports.svg)
 ![Passive admission sense taps](svg/m3-Ports-Sense.svg)
+![Passive FLAG supervision](svg/m3-Ports-Flag.svg)
 
-KiCad 10.0.8 root export: 0 ERC errors and warnings; [78 nets checked](check_sense_net.py) against E (`2c1bca5`). The [Sense child](sense.md) adds six passive voltage taps to BANK and OUT1–5; its virtual receiver boundaries are open, not wired to the admission logic. The audit checks exact pin memberships and rejects TAP-to-RUN and power bridges. XR and XS markers are review endpoints only. Passive pins do not check drive or power. No qualified mains source, mode interlock, hardware sequencer or complete feed. No PCB or factory files.
+KiCad 10.0.8 root export: 0 ERC errors and warnings; [83 nets checked](check_flag_net.py) against F (`0239c2a`). The [Sense child](sense.md) retains six passive voltage taps. The new [Flag child](flag.md) adds five passive line-supervision networks with open receiver and excitation boundaries. Neither is wired to the admission logic. Passive pins do not check drive or power. No qualified mains source, mode interlock, hardware sequencer or complete feed. No PCB or factory files.
 
 ## Admission policy and alternative power-path screens
 
-[Five-port admission controller](admission.md): editable RTL implements default-off, one-at-a-time admission with voltage checks, delayed fault observation, selective branch removal and deliberate rearm. The digital testbench exercises all five fault positions during startup and after admission. The voltage taps are present but the receiver, FLAG link, bias and output gate are not implemented; RUN1–5 remain undriven.
+[Five-port admission controller](admission.md): editable RTL implements default-off, one-at-a-time admission with voltage checks, delayed fault observation, selective branch removal and deliberate rearm. The digital testbench exercises all five fault positions during startup and after admission. The modeled FLAG signal is not hardware-qualified: near-match limiting may not assert it. Active telemetry, bias and output gates remain open; RUN1–5 are undriven.
 
 [Current-conditioned higher rail and local-capacitor weld](conditioned_weld.md): a local capacitor after the conditioner bypasses its forward limit during a final-pass short. With 4.7 µF effective, 7/24 modeled cases miss the provisional output ceiling at 250 ns after overdrive; 0.47 µF sensitivity is not a qualified regulator bypass. No new candidate wired into the KiCad hierarchy. Keep the revision E feeds open.
 

@@ -1,0 +1,21 @@
+Healthy, excitation on              +1.5608 to  +1.7398 V
+Healthy, excitation high-Z          -0.0755 to  +0.0755 V
+Open line or termination, on        +3.1787 to  +3.4213 V
+Asserted FLAG, on                   -0.0250 to  +0.4250 V
+Hard return short, on               -0.0250 to  +0.0250 V
+Hard BANK short, on                 +2.8750 to  +4.6450 V
+Maximum excitation source current: 0.340 mA per branch under a ground short
+Five intact lines, max passive draw: 0.858 mA, excluding active bias
+0.1 ohm link, excited side          +1.0121 to  +1.1888 V
+0.1 ohm link, high-Z side           +1.0121 to  +1.1888 V
+1000 ohm link, excited side         +1.0466 to  +1.2230 V
+1000 ohm link, high-Z side          +0.9438 to  +1.1196 V
+10000 ohm link, excited side        +1.2325 to  +1.4083 V
+10000 ohm link, high-Z side         +0.5757 to  +0.7452 V
+100000 ohm link, excited side       +1.4897 to  +1.6675 V
+100000 ohm link, high-Z side        +0.0664 to  +0.2215 V
+1e+06 ohm link, excited side        +1.5528 to  +1.7316 V
+1e+06 ohm link, high-Z side         -0.0592 to  +0.0921 V
+One 10.1k/200pF pole: tau 2.02 us, 1% at 9.30 us
+Five walking excitation phases allocate 250 us settling; no acquisition or CDC included.
+Always-on cross-short and open device-stub controls alias; passive supervision is not independent protection.
