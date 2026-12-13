@@ -1,0 +1,11 @@
+M3 bounded interstage: forced final pass weld, no load or cutoff credit
+.param VB=3.09515 VF=3.337227 RR=0.035 LL=25n CB=5u DT=0.5n
+* Stiff first-stage supply across an already charged and newly welded branch.
+Vcrest feed 0 {VF}
+Rpath feed path {RR}
+Lpath path bank {LL} IC=0
+Cbank bank 0 {CB} IC={VB}
+.tran {DT} 60u 0 {DT} UIC
+.meas tran peak MAX v(bank)
+.meas tran ipk MAX i(Lpath)
+.end
