@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "M3Monitor") (type "KiCad") (uri "${KIPRJMOD}/M3Monitor.kicad_sym") (options "") (descr "M3 review")))

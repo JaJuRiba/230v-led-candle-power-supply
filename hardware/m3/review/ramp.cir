@@ -1,0 +1,53 @@
+M3 secondary only / NOT FOR FABRICATION OR ENERGIZATION
+* Latest detector corner with 20 mV additional comparator overdrive.
+.param mode=0 cap=47u ind=15u lag=500n init=2.90 current0=0.6
+.param top=2610*1.002 bot=10000*.998 key=4120*.998
+Vfault sw 0 14
+L1 sw pre {ind} ic={current0}
+Resr pre store 10m
+C1 store 0 {cap} ic={init}
+R301 pre sense {top}
+R302 sense 0 {bot}
+R303 sense 0 {mode?key:1e12}
+Ib sense 0 50n
+Cs sense 0 12p ic={init/(1+top*(1/bot+mode/key))}
+Bcmp edge 0 V=V(sense)>2.532?1:0
+Rsrc edge tx 50
+Tlag tx 0 rx 0 Z0=50 TD={lag}
+Rterm rx 0 50
+Vmeter pre upstream 0
+Sguard upstream bank 0 rx bilateral on
+.model bilateral sw(ron=0.035 roff=1e10 vt=-0.25 vh=0.01)
+Cbank bank 0 5u ic={init}
+Rleak bank 0 100meg
+.control
+set noaskquit
+foreach m 0 1
+ foreach induct 5u 15u
+  foreach c 22u 47u
+   foreach start 0 2.90 3.09515
+    foreach delay 250n 500n 3u
+     alterparam mode=$m
+     alterparam ind=$induct
+     alterparam cap=$c
+     alterparam init=$start
+     alterparam lag=$delay
+     reset
+     tran 2n 28u uic
+     meas tran detect when v(edge)=0.5 rise=1
+     meas tran opened when v(rx)=0.26 rise=1
+     meas tran peak max v(bank)
+     meas tran coil find i(L1) when v(rx)=0.26 rise=1
+     meas tran breaker max i(Vmeter)
+     meas tran tracked find v(bank) when v(edge)=0.5 rise=1
+     meas tran residual find v(bank) at=27.99u
+     echo CASE $m $induct $c $start $delay $&detect $&opened $&peak $&coil $&breaker $&tracked $&residual
+     destroy all
+    end
+   end
+  end
+ end
+end
+quit
+.endc
+.end
