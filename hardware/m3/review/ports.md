@@ -4,14 +4,15 @@
 
 ## Interface and pin audit
 
-In project `m3`, use sheet `Ports` (`Ports.kicad_sch`), sheet symbol UUID `6505ab1e-7430-44d0-8099-2fd3ecae06b0` under `2342916e-7009-576a-9c8e-0ad31bd841e5`. Register `M3Ports` as `${KIPRJMOD}/M3Ports.kicad_sym`. Two passive sheet pins only: `BANK` (future post-disconnect positive, **leave open at XR13**, never PRE or AUX5) and `SEC_RET` (floating common secondary return). No protection bypass. BANK powers and enables all five together; a charged bank may hold them on after disconnect. No independent inhibit, ready sequencing, flag telemetry or per-port reset. A deliberate bank cycle can reset all channels; brownouts can also clear faults. Parent must prevent unsafe restart.
+In project `m3`, use sheet `Ports` (`Ports.kicad_sch`), sheet symbol UUID `6505ab1e-7430-44d0-8099-2fd3ecae06b0` under `2342916e-7009-576a-9c8e-0ad31bd841e5`. Register `M3Ports` as `${KIPRJMOD}/M3Ports.kicad_sym`. Three passive sheet pins: `BANK` (future post-disconnect positive, **leave open at XR13**, never PRE or AUX5), `SEC_RET` (floating common secondary return), and `PORT_RUN` (**undriven at XR14**). No protection bypass. Revision D removes the ON-to-BANK straps; see [startup interface](startup.md). No implemented ready sequencer, flag telemetry or per-port reset. ON toggling and bank brownouts can clear faults. Parent must prevent unsafe restart.
 
 For i = 1…5, U601–605 are **MAX4995BAVB+T**, 10-pin UTQFN, not AUT or ATA. Ordering table and pin descriptions pp. 1, 7–8.[5]
 
 | Pins | Expected connection |
 |---|---|
-| 1, 10 IN; 3 ON active high | BANK; C601–605 pin 1, one local bypass per device |
-| 4 GND | SEC_RET, as are all resistor and capacitor pin 2s |
+| 1, 10 IN | BANK; C601–605 pin 1, one local bypass per device |
+| 3 ON active high | Private ONi, between series R621–625 (1 kΩ from PORT_RUN) and pull-down R631–635 (10 kΩ to SEC_RET) |
+| 4 GND | SEC_RET, as are the SETI resistor, pull-down and bypass capacitor pin 2s |
 | 5 SETI | private SETi to R601–605 pin 1, 412 kΩ; short quiet trace, no added capacitor, keep total ≤20 pF |
 | 7, 8 OUT | both tied to same private OUTi, C611–615 pin 1 and J601 odd pin 2i−1 |
 | 2 FLAG active low open drain; 6, 9 NC | individually marked no-connect, never tied together |
@@ -44,11 +45,11 @@ The B switch limits then opens on sustained overload; blanking 10/16.3/22.6 ms, 
 
 At assumed 80 mA into a short, normal high envelopes 3.09515/4.61015 V give 248/369 mW, up to 8.34 mJ at high mode for 22.6 ms of flat limiting alone. Steady illustration: 0.369 W × 143.1 °C/W ≈ 53 °C rise on the reference board, not pulse SOA or enclosure proof.[5] Repeated sub-blanking overloads may evade latch-off. Bound initial current, excess charge, capacitor discharge, temperature, common droop and fault recovery separately.
 
-Use ceramic IN and OUT bypasses per pp. 7–8, 11; require ≥1 µF effective each after bias, tolerance, aging and temperature.[5] Provisional 2.2 µF 16 V X7R each, impose ≤2.64 µF each. Thus up to 13.2 µF directly on BANK and another 13.2 µF switched, **not** the weld model’s 5 µF. Re-run disconnect and collapse studies with actual states and parasitics. Up to 28.1 µJ per local output at 4.61015 V can discharge without switch limiting. Count 26.4 µF inside 130 µF, leaving 103.6 µF elsewhere. At 0.20 V/ms this share needs 5.28 mA only if all nodes track; ON tied high does not ensure this. At just 10 mA spare, charging 2.64 µF to 4.61015 V takes 1.22 ms ideally; no credit for startup or hot plug without waveforms.
+Use ceramic IN and OUT bypasses per pp. 7–8, 11; require ≥1 µF effective each after bias, tolerance, aging and temperature.[5] Provisional 2.2 µF 16 V X7R each, impose ≤2.64 µF each. Thus up to 13.2 µF directly on BANK and another 13.2 µF switched, **not** the weld model’s 5 µF. Re-run disconnect and collapse studies with actual states and parasitics. Up to 28.1 µJ per local output at 4.61015 V can discharge without switch limiting. Count 26.4 µF inside 130 µF, leaving 103.6 µF elsewhere. At 0.20 V/ms this share needs 5.28 mA only if all nodes track; the enable topology alone does not ensure this. At just 10 mA spare, charging 2.64 µF to 4.61015 V takes 1.22 ms ideally; no credit for startup or hot plug without waveforms.
 
 ## Verification boundary
 
-Historical standalone check: KiCad CLI 10.0.8, disposable four-sheet M3 hierarchy, BANK deliberately NC and SEC_RET joined: ERC 0 errors / 0 warnings; SVG and XML export succeeded. Checked all 90 child pins in root XML, including individual no-connects and each connector pair. Duplicate power terminals use passive pins with one driving OUT per switch; ERC does not establish source availability. CLI reported missing API schema at startup. No repository integration, silicon simulation, PCB, or physical qualification.
+Revision D root: KiCad CLI 10.0.8, BANK and PORT_RUN undriven and SEC_RET joined. ERC 0 errors / 0 warnings; SVG and XML exported from the root. The [netlist checker](check_startup_net.py) audits each ON branch and preserves all other revision C net memberships, including FLAG/NC and connector pairs. Duplicate power terminals use passive pins with one driving OUT per switch; ERC does not establish source availability. CLI reported missing API schema at startup. No silicon simulation, PCB or physical qualification.
 
 **NOT RUN** at either voltage: unloaded, one and five regulated 50 mA dummy sinks, cold start, load steps, rotating single fault with four healthy loads, collapse and restart. Nominal resistive equivalents 60 Ω / 90 Ω dissipate 150 / 225 mW at exact setpoints; allow ≥0.5 W derated and use controlled sinks for exact current. Future isolated, energy-bounded evaluation must verify 60–80 mA across voltage/drop/temperature, latch time, peak and integrated excess current, minimum healthy output, resets, source limiting and recovery. Reject if a healthy branch drops out or if the required limits cannot be established.
 

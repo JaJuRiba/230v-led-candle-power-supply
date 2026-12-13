@@ -1,0 +1,19 @@
+M3 D matched closure screen, not a physical switch model
+* @PARAMS@
+Vsrc src 0 {target}
+Rfeed src pre 50m
+Cpre pre 0 47u ic={target}
+Rpath pre pin {path-0.001}
+Smain pin drain cmd 0 pass
+.model pass sw(ron=0.001 roff=1e10 vt=0.5 vh=0)
+Vcmd cmd 0 PWL(0 0 1u 0 1.001u 1)
+Lloop drain bank {ind} ic=0
+Cbank bank 0 {cap} ic={initial}
+Ioff bank 0 {leak}
+.options reltol=1e-6
+.tran 1n 11u 0 {step} uic
+.meas tran bank_hi max v(bank) from=1u to=11u
+.meas tran pre_lo min v(pre) from=1u to=11u
+.meas tran i_fwd max i(Lloop) from=1u to=11u
+.meas tran i_min min i(Lloop) from=1u to=11u
+.end

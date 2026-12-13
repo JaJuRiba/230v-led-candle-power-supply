@@ -1,0 +1,289 @@
+study,mode,case,cap_uF,path_ohm,ind_nH,leak_uA,elapsed_ms,mismatch_mV,bank_peak_V,pre_min_V,forward_A,reverse_A,reverse_uC,bank_end_V,i_end_A,bank_min_V,feed_ohm,enable_ramp_us,port_sum_A,out_end_V,delay_ns,result
+precharge,low,cold,5,,,0,12.62442,14.37509,,,,,,,,,,,,,,match
+precharge,low,cold,5,,,25,16.20956,14.8646,,,,,,,,,,,,,,match
+precharge,low,cold,5,,,50,,,,,,,,,,,,,,,,reject
+precharge,low,cold,5,,,100,,,,,,,,,,,,,,,,reject
+precharge,low,cold,5,,,1000,,,,,,,,,,,,,,,,reject
+precharge,low,cold,13.2,,,0,33.16448,14.76016,,,,,,,,,,,,,,match
+precharge,low,cold,13.2,,,25,42.62925,14.94803,,,,,,,,,,,,,,match
+precharge,low,cold,13.2,,,50,,,,,,,,,,,,,,,,reject
+precharge,low,cold,13.2,,,100,,,,,,,,,,,,,,,,reject
+precharge,low,cold,13.2,,,1000,,,,,,,,,,,,,,,,reject
+precharge,low,hot retained,13.2,,,0,,-200,,,,,,,,,,,,,,reject
+precharge,low,one port early at 1.7 V,,,,,,,,,0.002968404,,,,,,,,0.02816901,,,reject
+closure,low,cold 25 mV bound,5,0.015,10,25,,25,3.106583,3.091782,0.4238568,0.2457927,,,,,,,,,,screen pass
+closure,low,hot 25 mV bound,5,0.015,10,0,,-25,3.12015,3.09515,0.2457702,0.423755,,,,,,,,,,screen pass
+closure,low,cold 20 mV bound,5,0.015,10,25,,20,3.104297,3.092455,0.3391057,0.1966387,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,5,0.015,10,0,,-20,3.11515,3.09515,0.1966162,0.339004,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",5,0.015,10,1000,,603.5091,3.371172,3.013822,10.23366,5.933885,,,,,,,,,,screen fail
+closure,low,cold 25 mV bound,5,0.015,25,25,,25,3.109567,3.091751,0.2903606,0.2011873,,,,,,,,,,screen pass
+closure,low,hot 25 mV bound,5,0.015,25,0,,-25,3.12015,3.094995,0.2011737,0.2902837,,,,,,,,,,screen pass
+closure,low,cold 20 mV bound,5,0.015,25,25,,20,3.106684,3.092431,0.2323039,0.1609526,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,5,0.015,25,0,,-20,3.11515,3.095026,0.1609389,0.232227,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",5,0.015,25,1000,,603.5091,3.443208,3.013083,7.010628,4.856953,,,,,,,,,,screen fail
+closure,low,cold 25 mV bound,5,0.015,100,25,,25,3.11281,3.092053,0.1564703,0.1243309,,,,,,,,,,screen pass
+closure,low,hot 25 mV bound,5,0.015,100,0,,-25,3.12015,3.094015,0.1243325,0.1564182,,,,,,,,,,screen pass
+closure,low,cold 20 mV bound,5,0.015,100,25,,20,3.109279,3.092672,0.1251867,0.09946439,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,5,0.015,100,0,,-20,3.11515,3.094242,0.09946595,0.1251346,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",5,0.015,100,1000,,603.5091,3.521512,3.020369,3.778076,3.001368,,,,,,,,,,screen fail
+closure,low,cold 25 mV bound,5,0.035,10,25,,25,3.099362,3.09249,0.3303149,0.08767082,,,,,,,,,,screen pass
+closure,low,hot 25 mV bound,5,0.035,10,0,,-25,3.12015,3.09515,0.08767933,0.3302366,,,,,,,,,,screen pass
+closure,low,cold 20 mV bound,5,0.035,10,25,,20,3.098519,3.093022,0.2642676,0.07013496,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,5,0.035,10,0,,-20,3.11515,3.09515,0.07014346,0.2641893,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",5,0.035,10,1000,,603.5091,3.196815,3.030922,7.975176,2.116271,,,,,,,,,,screen fail
+closure,low,cold 25 mV bound,5,0.035,25,25,,25,3.103638,3.092291,0.2439197,0.10671,,,,,,,,,,screen pass
+closure,low,hot 25 mV bound,5,0.035,25,0,,-25,3.12015,3.09515,0.1067157,0.2438559,,,,,,,,,,screen pass
+closure,low,cold 20 mV bound,5,0.035,25,25,,20,3.101941,3.092863,0.1951485,0.08536689,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,5,0.035,25,0,,-20,3.11515,3.09515,0.0853726,0.1950847,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",5,0.035,25,1000,,603.5091,3.300062,3.02613,5.889317,2.575929,,,,,,,,,,screen fail
+closure,low,cold 25 mV bound,5,0.035,100,25,,25,3.109023,3.092344,0.142156,0.09025832,,,,,,,,,,screen pass
+closure,low,hot 25 mV bound,5,0.035,100,0,,-25,3.12015,3.094559,0.09026773,0.1421092,,,,,,,,,,screen pass
+closure,low,cold 20 mV bound,5,0.035,100,25,,20,3.106249,3.092905,0.1137342,0.07220477,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,5,0.035,100,0,,-20,3.11515,3.094677,0.07221418,0.1136874,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",5,0.035,100,1000,,603.5091,3.43006,3.027404,3.432439,2.17872,,,,,,,,,,screen fail
+closure,low,cold 25 mV bound,5,0.22,10,25,,25,3.094993,3.09383,0.1018918,0,,,,,,,,,,screen pass
+closure,low,hot 25 mV bound,5,0.22,10,0,,-25,3.12015,3.09515,-2.499997e-12,0.1018691,,,,,,,,,,screen pass
+closure,low,cold 20 mV bound,5,0.22,10,25,,20,3.095023,3.094094,0.08151799,0,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,5,0.22,10,0,,-20,3.11515,3.09515,-1.999997e-12,0.08149525,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",5,0.22,10,1000,,603.5091,3.091265,3.063266,2.460065,0,,,,,,,,,,screen fail
+closure,low,cold 25 mV bound,5,0.22,25,25,,25,3.094998,3.093795,0.09348094,0,,,,,,,,,,screen pass
+closure,low,hot 25 mV bound,5,0.22,25,0,,-25,3.12015,3.09515,-2.499998e-12,0.09345821,,,,,,,,,,screen pass
+closure,low,cold 20 mV bound,5,0.22,25,25,,20,3.095027,3.094066,0.0747893,0,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,5,0.22,25,0,,-20,3.11515,3.09515,-1.999999e-12,0.07476657,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",5,0.22,25,1000,,603.5091,3.091372,3.06243,2.257024,0,,,,,,,,,,screen fail
+closure,low,cold 25 mV bound,5,0.22,100,25,,25,3.095018,3.093647,0.07482864,0,,,,,,,,,,screen pass
+closure,low,hot 25 mV bound,5,0.22,100,0,,-25,3.12015,3.09515,-2.5e-12,0.07480586,,,,,,,,,,screen pass
+closure,low,cold 20 mV bound,5,0.22,100,25,,20,3.095043,3.093948,0.05986746,0,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,5,0.22,100,0,,-20,3.11515,3.09515,-2e-12,0.05984468,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",5,0.22,100,1000,,603.5091,3.091854,3.058862,1.806752,0,,,,,,,,,,screen fail
+closure,low,cold 25 mV bound,13.2,0.015,10,25,,25,3.099258,3.088556,0.5797555,0.2276195,,,,,,,,,,screen fail
+closure,low,hot 25 mV bound,13.2,0.015,10,0,,-25,3.12015,3.09515,0.2276265,0.5796987,,,,,,,,,,screen fail
+closure,low,cold 20 mV bound,13.2,0.015,10,25,,20,3.098436,3.089875,0.4638158,0.1820942,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,13.2,0.015,10,0,,-20,3.11515,3.09515,0.1821012,0.4637589,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",13.2,0.015,10,1000,,1319.45,3.311946,2.747135,30.59761,12.01339,,,,,,,,,,screen fail
+closure,low,cold 25 mV bound,13.2,0.015,25,25,,25,3.102765,3.088455,0.4110059,0.2115433,,,,,,,,,,screen pass
+closure,low,hot 25 mV bound,13.2,0.015,25,0,,-25,3.12015,3.09515,0.2115525,0.4109597,,,,,,,,,,screen pass
+closure,low,cold 20 mV bound,13.2,0.015,25,25,,20,3.101242,3.089794,0.3288139,0.1692328,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,13.2,0.015,25,0,,-20,3.11515,3.09515,0.169242,0.3287677,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",13.2,0.015,25,1000,,1319.45,3.497081,2.741808,21.69148,11.16495,,,,,,,,,,screen fail
+closure,low,cold 25 mV bound,13.2,0.015,100,25,,25,3.107228,3.089162,0.2300948,0.1433297,,,,,,,,,,screen pass
+closure,low,hot 25 mV bound,13.2,0.015,100,0,,-25,3.12015,3.093172,0.1433456,0.2300597,,,,,,,,,,screen pass
+closure,low,cold 20 mV bound,13.2,0.015,100,25,,20,3.104812,3.090359,0.1840828,0.1146606,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,13.2,0.015,100,0,,-20,3.11515,3.093568,0.1146765,0.1840478,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",13.2,0.015,100,1000,,1319.45,3.732597,2.779117,12.14349,7.564859,,,,,,,,,,screen fail
+closure,low,cold 25 mV bound,13.2,0.035,10,25,,25,3.094872,3.090296,0.4152306,0.02691994,,,,,,,,,,screen pass
+closure,low,hot 25 mV bound,13.2,0.035,10,0,,-25,3.12015,3.09515,0.02693997,0.4151909,,,,,,,,,,screen pass
+closure,low,cold 20 mV bound,13.2,0.035,10,25,,20,3.094927,3.091267,0.3321924,0.02153195,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,13.2,0.035,10,0,,-20,3.11515,3.09515,0.02155198,0.3321527,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",13.2,0.035,10,1000,,1319.45,3.080519,2.838996,21.91453,1.421037,,,,,,,,,,screen fail
+closure,low,cold 25 mV bound,13.2,0.035,25,25,,25,3.096509,3.089884,0.3224741,0.07050744,,,,,,,,,,screen pass
+closure,low,hot 25 mV bound,13.2,0.035,25,0,,-25,3.12015,3.09515,0.07052632,0.3224387,,,,,,,,,,screen pass
+closure,low,cold 20 mV bound,13.2,0.035,25,25,,20,3.096237,3.090937,0.2579864,0.05640218,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,13.2,0.035,25,0,,-20,3.11515,3.09515,0.05642105,0.257951,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",13.2,0.035,25,1000,,1319.45,3.166899,2.81723,17.01909,3.721483,,,,,,,,,,screen fail
+closure,low,cold 25 mV bound,13.2,0.035,100,25,,25,3.102661,3.089968,0.20007,0.08420462,,,,,,,,,,screen pass
+closure,low,hot 25 mV bound,13.2,0.035,100,0,,-25,3.12015,3.094447,0.08422502,0.2000402,,,,,,,,,,screen pass
+closure,low,cold 20 mV bound,13.2,0.035,100,25,,20,3.101158,3.091005,0.160062,0.06735961,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,13.2,0.035,100,0,,-20,3.11515,3.094588,0.06738001,0.1600322,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",13.2,0.035,100,1000,,1319.45,3.491563,2.821693,10.55891,4.444412,,,,,,,,,,screen fail
+closure,low,cold 25 mV bound,13.2,0.22,10,25,,25,3.093358,3.092996,0.1068556,0,,,,,,,,,,screen pass
+closure,low,hot 25 mV bound,13.2,0.22,10,0,,-25,3.12015,3.09515,-2.499997e-12,0.1068464,,,,,,,,,,screen pass
+closure,low,cold 20 mV bound,13.2,0.22,10,25,,20,3.093715,3.093427,0.08548636,0,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,13.2,0.22,10,0,,-20,3.11515,3.09515,-1.999994e-12,0.08547708,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",13.2,0.22,10,1000,,1319.45,3.000634,2.981492,5.639507,0,,,,,,,,,,screen fail
+closure,low,cold 25 mV bound,13.2,0.22,25,25,,25,3.093393,3.092968,0.1012501,0,,,,,,,,,,screen pass
+closure,low,hot 25 mV bound,13.2,0.22,25,0,,-25,3.12015,3.09515,-2.499999e-12,0.1012403,,,,,,,,,,screen pass
+closure,low,cold 20 mV bound,13.2,0.22,25,25,,20,3.093743,3.093405,0.08100206,0,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,13.2,0.22,25,0,,-20,3.11515,3.09515,-1.999999e-12,0.08099223,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",13.2,0.22,25,1000,,1319.45,3.002519,2.980011,5.343653,0,,,,,,,,,,screen fail
+closure,low,cold 25 mV bound,13.2,0.22,100,25,,25,3.093583,3.092836,0.08696372,0,,,,,,,,,,screen pass
+closure,low,hot 25 mV bound,13.2,0.22,100,0,,-25,3.12015,3.09515,-2.5e-12,0.08695239,,,,,,,,,,screen pass
+closure,low,cold 20 mV bound,13.2,0.22,100,25,,20,3.093895,3.093299,0.06957324,0,,,,,,,,,,screen pass
+closure,low,hot 20 mV bound,13.2,0.22,100,0,,-20,3.11515,3.09515,-2e-12,0.06956191,,,,,,,,,,screen pass
+closure,low,"7 ms forced, 1 mA",13.2,0.22,100,1000,,1319.45,3.012519,2.973036,4.589626,0,,,,,,,,,,screen fail
+collapse,low,100 ns PRE fall,5,0.015,10,,,,,,,3.758352,0.0631338,3.082521,-3.758352,,,,,,50,no reverse stress allowance
+collapse,low,100 ns PRE fall,5,0.015,25,,,,,,,1.529663,0.0255752,3.090034,-1.529663,,,,,,50,no reverse stress allowance
+collapse,low,100 ns PRE fall,5,0.015,100,,,,,,,0.3857673,0.00643457,3.093863,-0.3857673,,,,,,50,no reverse stress allowance
+collapse,low,100 ns PRE fall,5,0.035,10,,,,,,,3.637726,0.0616047,3.082827,-3.637726,,,,,,50,no reverse stress allowance
+collapse,low,100 ns PRE fall,5,0.035,25,,,,,,,1.509573,0.0253225,3.090085,-1.509573,,,,,,50,no reverse stress allowance
+collapse,low,100 ns PRE fall,5,0.035,100,,,,,,,0.3844861,0.00641852,3.093866,-0.3844861,,,,,,50,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.015,10,,,,,,,3.768056,0.0632314,3.090359,-3.768056,,,,,,50,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.015,25,,,,,,,1.531246,0.0255911,3.093211,-1.531246,,,,,,50,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.015,100,,,,,,,0.3858672,0.00643557,3.094662,-0.3858672,,,,,,50,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.035,10,,,,,,,3.647054,0.0616992,3.090475,-3.647054,,,,,,50,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.035,25,,,,,,,1.511131,0.0253382,3.09323,-1.511131,,,,,,50,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.035,100,,,,,,,0.3845856,0.00641952,3.094664,-0.3845856,,,,,,50,no reverse stress allowance
+collapse,low,100 ns PRE fall,5,0.015,10,,,,,,,46.16812,5.31385,2.032377,-46.16812,,,,,,250,no reverse stress allowance
+collapse,low,100 ns PRE fall,5,0.015,25,,,,,,,22.01222,2.35599,2.623951,-22.01222,,,,,,250,no reverse stress allowance
+collapse,low,100 ns PRE fall,5,0.015,100,,,,,,,6.010565,0.620829,2.970984,-6.010565,,,,,,250,no reverse stress allowance
+collapse,low,100 ns PRE fall,5,0.035,10,,,,,,,38.42053,4.69375,2.156399,-38.42053,,,,,,250,no reverse stress allowance
+collapse,low,100 ns PRE fall,5,0.035,25,,,,,,,20.35133,2.23412,2.648326,-20.35133,,,,,,250,no reverse stress allowance
+collapse,low,100 ns PRE fall,5,0.035,100,,,,,,,5.890265,0.612365,2.972676,-5.890265,,,,,,250,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.015,10,,,,,,,50.54393,5.55741,2.674133,-50.54393,,,,,,250,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.015,25,,,,,,,22.8102,2.39911,2.913399,-22.8102,,,,,,250,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.015,100,,,,,,,6.06385,0.623666,3.047902,-6.06385,,,,,,250,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.035,10,,,,,,,42.00615,4.90093,2.723867,-42.00615,,,,,,250,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.035,25,,,,,,,21.08596,2.27443,2.922844,-21.08596,,,,,,250,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.035,100,,,,,,,5.942439,0.615154,3.048547,-5.942439,,,,,,250,no reverse stress allowance
+collapse,low,100 ns PRE fall,5,0.015,10,,,,,,,54.06802,24.4692,-0.9786367,29.52784,,,,,,1000,no reverse stress allowance
+collapse,low,100 ns PRE fall,5,0.015,25,,,,,,,37.31667,25.2548,-1.955808,-14.95675,,,,,,1000,no reverse stress allowance
+collapse,low,100 ns PRE fall,5,0.015,100,,,,,,,19.85907,11.4585,0.8034569,-19.85907,,,,,,1000,no reverse stress allowance
+collapse,low,100 ns PRE fall,5,0.035,10,,,,,,,41.75547,19.511,-0.5935606,9.792099,,,,,,1000,no reverse stress allowance
+collapse,low,100 ns PRE fall,5,0.035,25,,,,,,,31.13417,21.2413,-1.1531,-11.90592,,,,,,1000,no reverse stress allowance
+collapse,low,100 ns PRE fall,5,0.035,100,,,,,,,18.13701,10.8038,0.9343957,-18.13701,,,,,,1000,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.015,10,,,,,,,77.6858,53.7108,-0.9738468,-33.55781,,,,,,1000,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.015,25,,,,,,,55.6235,37.2678,0.2718331,-54.14156,,,,,,1000,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.015,100,,,,,,,24.37934,12.5987,2.140704,-24.37934,,,,,,1000,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.035,10,,,,,,,54.21962,38.425,0.1841674,-24.93451,,,,,,1000,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.035,25,,,,,,,42.73382,30.443,0.7888654,-39.84756,,,,,,1000,no reverse stress allowance
+collapse,low,100 ns PRE fall,13.2,0.035,100,,,,,,,22.25636,11.8627,2.19646,-22.25636,,,,,,1000,no reverse stress allowance
+loading,low,all five after closure,,,,,,,,,0.4217909,,,,,3.06115,0.05,0.001,0.4,3.055681,,illustrative only
+loading,low,all five after closure,,,,,,,,,0.4,,,,,3.06115,0.05,100,0.4,3.055681,,illustrative only
+loading,low,all five after closure,,,,,,,,,0.3721477,,,,,3.063595,0.05,500,0.3730038,3.055681,,illustrative only
+loading,low,all five after closure,,,,,,,,,0.4108369,,,,,3.00115,0.2,0.001,0.4,3.018432,,illustrative only
+loading,low,all five after closure,,,,,,,,,0.3999981,,,,,3.001152,0.2,100,0.4,3.018432,,illustrative only
+loading,low,all five after closure,,,,,,,,,0.3659019,,,,,3.010653,0.2,500,0.3683479,3.018432,,illustrative only
+precharge,high,cold,5,,,0,13.56072,14.37509,,,,,,,,,,,,,,match
+precharge,high,cold,5,,,25,17.1488,14.8646,,,,,,,,,,,,,,match
+precharge,high,cold,5,,,50,,,,,,,,,,,,,,,,reject
+precharge,high,cold,5,,,100,,,,,,,,,,,,,,,,reject
+precharge,high,cold,5,,,1000,,,,,,,,,,,,,,,,reject
+precharge,high,cold,13.2,,,0,35.6363,14.76016,,,,,,,,,,,,,,match
+precharge,high,cold,13.2,,,25,45.10883,14.94803,,,,,,,,,,,,,,match
+precharge,high,cold,13.2,,,50,,,,,,,,,,,,,,,,reject
+precharge,high,cold,13.2,,,100,,,,,,,,,,,,,,,,reject
+precharge,high,cold,13.2,,,1000,,,,,,,,,,,,,,,,reject
+precharge,high,hot retained,13.2,,,0,,-200,,,,,,,,,,,,,,reject
+precharge,high,one port early at 1.7 V,,,,,,,,,0.006191809,,,,,,,,0.01881572,,,reject
+closure,high,cold 25 mV bound,5,0.015,10,25,,25,4.621583,4.606782,0.4238568,0.2457927,,,,,,,,,,screen pass
+closure,high,hot 25 mV bound,5,0.015,10,0,,-25,4.63515,4.61015,0.2457702,0.423755,,,,,,,,,,screen pass
+closure,high,cold 20 mV bound,5,0.015,10,25,,20,4.619297,4.607455,0.3391057,0.1966387,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,5,0.015,10,0,,-20,4.63015,4.61015,0.1966162,0.339004,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",5,0.015,10,1000,,680.5586,4.921404,4.518443,11.53967,6.691334,,,,,,,,,,screen fail
+closure,high,cold 25 mV bound,5,0.015,25,25,,25,4.624567,4.606751,0.2903606,0.2011873,,,,,,,,,,screen pass
+closure,high,hot 25 mV bound,5,0.015,25,0,,-25,4.63515,4.609995,0.2011737,0.2902837,,,,,,,,,,screen pass
+closure,high,cold 20 mV bound,5,0.015,25,25,,20,4.621684,4.607431,0.2323039,0.1609526,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,5,0.015,25,0,,-20,4.63015,4.610026,0.1609389,0.232227,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",5,0.015,25,1000,,680.5586,5.002635,4.517611,7.905278,5.476964,,,,,,,,,,screen fail
+closure,high,cold 25 mV bound,5,0.015,100,25,,25,4.62781,4.607053,0.1564703,0.1243309,,,,,,,,,,screen pass
+closure,high,hot 25 mV bound,5,0.015,100,0,,-25,4.63515,4.609015,0.1243325,0.1564182,,,,,,,,,,screen pass
+closure,high,cold 20 mV bound,5,0.015,100,25,,20,4.624279,4.607672,0.1251867,0.09946439,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,5,0.015,100,0,,-20,4.63015,4.609242,0.09946595,0.1251346,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",5,0.015,100,1000,,680.5586,5.090934,4.525827,4.260153,3.384557,,,,,,,,,,screen fail
+closure,high,cold 25 mV bound,5,0.035,10,25,,25,4.614362,4.60749,0.3303149,0.08767082,,,,,,,,,,screen pass
+closure,high,hot 25 mV bound,5,0.035,10,0,,-25,4.63515,4.61015,0.08767933,0.3302366,,,,,,,,,,screen pass
+closure,high,cold 20 mV bound,5,0.035,10,25,,20,4.613519,4.608022,0.2642676,0.07013496,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,5,0.035,10,0,,-20,4.63015,4.61015,0.07014346,0.2641893,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",5,0.035,10,1000,,680.5586,4.724796,4.537725,8.992944,2.386495,,,,,,,,,,screen fail
+closure,high,cold 25 mV bound,5,0.035,25,25,,25,4.618638,4.607291,0.2439197,0.10671,,,,,,,,,,screen pass
+closure,high,hot 25 mV bound,5,0.035,25,0,,-25,4.63515,4.61015,0.1067157,0.2438559,,,,,,,,,,screen pass
+closure,high,cold 20 mV bound,5,0.035,25,25,,20,4.616941,4.607863,0.1951485,0.08536689,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,5,0.035,25,0,,-20,4.63015,4.61015,0.0853726,0.1950847,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",5,0.035,25,1000,,680.5586,4.841222,4.532323,6.640881,2.904823,,,,,,,,,,screen fail
+closure,high,cold 25 mV bound,5,0.035,100,25,,25,4.624023,4.607344,0.142156,0.09025832,,,,,,,,,,screen pass
+closure,high,hot 25 mV bound,5,0.035,100,0,,-25,4.63515,4.609559,0.09026773,0.1421092,,,,,,,,,,screen pass
+closure,high,cold 20 mV bound,5,0.035,100,25,,20,4.621249,4.607905,0.1137342,0.07220477,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,5,0.035,100,0,,-20,4.63015,4.609677,0.07221418,0.1136874,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",5,0.035,100,1000,,680.5586,4.987814,4.533761,3.870417,2.456923,,,,,,,,,,screen fail
+closure,high,cold 25 mV bound,5,0.22,10,25,,25,4.609993,4.60883,0.1018918,0,,,,,,,,,,screen pass
+closure,high,hot 25 mV bound,5,0.22,10,0,,-25,4.63515,4.61015,-2.499993e-12,0.1018691,,,,,,,,,,screen pass
+closure,high,cold 20 mV bound,5,0.22,10,25,,20,4.610023,4.609094,0.08151799,0,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,5,0.22,10,0,,-20,4.63015,4.61015,-1.999997e-12,0.08149525,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",5,0.22,10,1000,,680.5586,4.605804,4.574198,2.774027,0,,,,,,,,,,screen fail
+closure,high,cold 25 mV bound,5,0.22,25,25,,25,4.609998,4.608795,0.09348094,0,,,,,,,,,,screen pass
+closure,high,hot 25 mV bound,5,0.22,25,0,,-25,4.63515,4.61015,-2.5e-12,0.09345821,,,,,,,,,,screen pass
+closure,high,cold 20 mV bound,5,0.22,25,25,,20,4.610027,4.609066,0.0747893,0,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,5,0.22,25,0,,-20,4.63015,4.61015,-1.999999e-12,0.07476657,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",5,0.22,25,1000,,680.5586,4.605924,4.573255,2.545061,0,,,,,,,,,,screen fail
+closure,high,cold 25 mV bound,5,0.22,100,25,,25,4.610018,4.608647,0.07482864,0,,,,,,,,,,screen pass
+closure,high,hot 25 mV bound,5,0.22,100,0,,-25,4.63515,4.61015,-2.5e-12,0.07480586,,,,,,,,,,screen pass
+closure,high,cold 20 mV bound,5,0.22,100,25,,20,4.610043,4.608948,0.05986746,0,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,5,0.22,100,0,,-20,4.63015,4.61015,-2e-12,0.05984468,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",5,0.22,100,1000,,680.5586,4.606467,4.569233,2.037302,0,,,,,,,,,,screen fail
+closure,high,cold 25 mV bound,13.2,0.015,10,25,,25,4.614258,4.603556,0.5797555,0.2276195,,,,,,,,,,screen fail
+closure,high,hot 25 mV bound,13.2,0.015,10,0,,-25,4.63515,4.61015,0.2276265,0.5796987,,,,,,,,,,screen fail
+closure,high,cold 20 mV bound,13.2,0.015,10,25,,20,4.613436,4.604875,0.4638158,0.1820942,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,13.2,0.015,10,0,,-20,4.63015,4.61015,0.1821012,0.4637589,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",13.2,0.015,10,1000,,1809.676,4.9075,4.132845,41.9649,16.47694,,,,,,,,,,screen fail
+closure,high,cold 25 mV bound,13.2,0.015,25,25,,25,4.617765,4.603455,0.4110059,0.2115433,,,,,,,,,,screen pass
+closure,high,hot 25 mV bound,13.2,0.015,25,0,,-25,4.63515,4.61015,0.2115525,0.4109597,,,,,,,,,,screen pass
+closure,high,cold 20 mV bound,13.2,0.015,25,25,,20,4.616242,4.604794,0.3288139,0.1692328,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,13.2,0.015,25,0,,-20,4.63015,4.61015,0.169242,0.3287677,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",13.2,0.015,25,1000,,1809.676,5.16142,4.125541,29.75,15.31329,,,,,,,,,,screen fail
+closure,high,cold 25 mV bound,13.2,0.015,100,25,,25,4.622228,4.604162,0.2300948,0.1433297,,,,,,,,,,screen pass
+closure,high,hot 25 mV bound,13.2,0.015,100,0,,-25,4.63515,4.608172,0.1433456,0.2300597,,,,,,,,,,screen pass
+closure,high,cold 20 mV bound,13.2,0.015,100,25,,20,4.619812,4.605359,0.1840828,0.1146606,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,13.2,0.015,100,0,,-20,4.63015,4.608568,0.1146765,0.1840478,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",13.2,0.015,100,1000,,1809.676,5.484441,4.176715,16.65474,10.37573,,,,,,,,,,screen fail
+closure,high,cold 25 mV bound,13.2,0.035,10,25,,25,4.609872,4.605296,0.4152306,0.02691994,,,,,,,,,,screen pass
+closure,high,hot 25 mV bound,13.2,0.035,10,0,,-25,4.63515,4.61015,0.02693997,0.4151909,,,,,,,,,,screen pass
+closure,high,cold 20 mV bound,13.2,0.035,10,25,,20,4.609927,4.606267,0.3321924,0.02153195,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,13.2,0.035,10,0,,-20,4.63015,4.61015,0.02155198,0.3321527,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",13.2,0.035,10,1000,,1809.676,4.590115,4.258833,30.056,1.949303,,,,,,,,,,screen fail
+closure,high,cold 25 mV bound,13.2,0.035,25,25,,25,4.611509,4.604884,0.3224741,0.07050744,,,,,,,,,,screen pass
+closure,high,hot 25 mV bound,13.2,0.035,25,0,,-25,4.63515,4.61015,0.07052632,0.3224387,,,,,,,,,,screen pass
+closure,high,cold 20 mV bound,13.2,0.035,25,25,,20,4.611237,4.605937,0.2579864,0.05640218,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,13.2,0.035,25,0,,-20,4.63015,4.61015,0.05642105,0.257951,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",13.2,0.035,25,1000,,1809.676,4.708575,4.228983,23.3418,5.104437,,,,,,,,,,screen fail
+closure,high,cold 25 mV bound,13.2,0.035,100,25,,25,4.617661,4.604968,0.20007,0.08420462,,,,,,,,,,screen pass
+closure,high,hot 25 mV bound,13.2,0.035,100,0,,-25,4.63515,4.609447,0.08422502,0.2000402,,,,,,,,,,screen pass
+closure,high,cold 20 mV bound,13.2,0.035,100,25,,20,4.616158,4.606005,0.160062,0.06735961,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,13.2,0.035,100,0,,-20,4.63015,4.609588,0.06738001,0.1600322,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",13.2,0.035,100,1000,,1809.676,5.153866,4.235107,14.48151,6.095984,,,,,,,,,,screen fail
+closure,high,cold 25 mV bound,13.2,0.22,10,25,,25,4.608358,4.607996,0.1068556,0,,,,,,,,,,screen pass
+closure,high,hot 25 mV bound,13.2,0.22,10,0,,-25,4.63515,4.61015,-2.499993e-12,0.1068464,,,,,,,,,,screen pass
+closure,high,cold 20 mV bound,13.2,0.22,10,25,,20,4.608715,4.608427,0.08548636,0,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,13.2,0.22,10,0,,-20,4.63015,4.61015,-1.99999e-12,0.08547708,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",13.2,0.22,10,1000,,1809.676,4.480611,4.454271,7.734662,0,,,,,,,,,,screen fail
+closure,high,cold 25 mV bound,13.2,0.22,25,25,,25,4.608393,4.607968,0.1012501,0,,,,,,,,,,screen pass
+closure,high,hot 25 mV bound,13.2,0.22,25,0,,-25,4.63515,4.61015,-2.5e-12,0.1012403,,,,,,,,,,screen pass
+closure,high,cold 20 mV bound,13.2,0.22,25,25,,20,4.608743,4.608405,0.08100206,0,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,13.2,0.22,25,0,,-20,4.63015,4.61015,-1.999999e-12,0.08099223,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",13.2,0.22,25,1000,,1809.676,4.483197,4.452239,7.328877,0,,,,,,,,,,screen fail
+closure,high,cold 25 mV bound,13.2,0.22,100,25,,25,4.608583,4.607836,0.08696372,0,,,,,,,,,,screen pass
+closure,high,hot 25 mV bound,13.2,0.22,100,0,,-25,4.63515,4.61015,-2.499999e-12,0.08695239,,,,,,,,,,screen pass
+closure,high,cold 20 mV bound,13.2,0.22,100,25,,20,4.608895,4.608299,0.06957324,0,,,,,,,,,,screen pass
+closure,high,hot 20 mV bound,13.2,0.22,100,0,,-20,4.63015,4.61015,-2e-12,0.06956191,,,,,,,,,,screen pass
+closure,high,"7 ms forced, 1 mA",13.2,0.22,100,1000,,1809.676,4.496913,4.442673,6.294679,0,,,,,,,,,,screen fail
+collapse,high,100 ns PRE fall,5,0.015,10,,,,,,,5.597973,0.0940362,4.591339,-5.597973,,,,,,50,no reverse stress allowance
+collapse,high,100 ns PRE fall,5,0.015,25,,,,,,,2.278395,0.0380936,4.60253,-2.278395,,,,,,50,no reverse stress allowance
+collapse,high,100 ns PRE fall,5,0.015,100,,,,,,,0.574591,0.00958413,4.608233,-0.574591,,,,,,50,no reverse stress allowance
+collapse,high,100 ns PRE fall,5,0.035,10,,,,,,,5.418304,0.0917587,4.591795,-5.418304,,,,,,50,no reverse stress allowance
+collapse,high,100 ns PRE fall,5,0.035,25,,,,,,,2.248472,0.0377173,4.602605,-2.248472,,,,,,50,no reverse stress allowance
+collapse,high,100 ns PRE fall,5,0.035,100,,,,,,,0.5726826,0.00956023,4.608238,-0.5726826,,,,,,50,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.015,10,,,,,,,5.612428,0.0941816,4.603014,-5.612428,,,,,,50,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.015,25,,,,,,,2.280753,0.0381173,4.607262,-2.280753,,,,,,50,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.015,100,,,,,,,0.5747398,0.00958562,4.609424,-0.5747398,,,,,,50,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.035,10,,,,,,,5.432198,0.0918994,4.603187,-5.432198,,,,,,50,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.035,25,,,,,,,2.250793,0.0377406,4.60729,-2.250793,,,,,,50,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.035,100,,,,,,,0.5728308,0.00956172,4.609425,-0.5728308,,,,,,50,no reverse stress allowance
+collapse,high,100 ns PRE fall,5,0.015,10,,,,,,,68.76629,7.91485,3.027176,-68.76629,,,,,,250,no reverse stress allowance
+collapse,high,100 ns PRE fall,5,0.015,25,,,,,,,32.78666,3.50918,3.908311,-32.78666,,,,,,250,no reverse stress allowance
+collapse,high,100 ns PRE fall,5,0.015,100,,,,,,,8.952589,0.924709,4.425207,-8.952589,,,,,,250,no reverse stress allowance
+collapse,high,100 ns PRE fall,5,0.035,10,,,,,,,57.22644,6.99122,3.211904,-57.22644,,,,,,250,no reverse stress allowance
+collapse,high,100 ns PRE fall,5,0.035,25,,,,,,,30.3128,3.32766,3.944616,-30.3128,,,,,,250,no reverse stress allowance
+collapse,high,100 ns PRE fall,5,0.035,100,,,,,,,8.773405,0.912103,4.427729,-8.773405,,,,,,250,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.015,10,,,,,,,75.28394,8.27763,3.983055,-75.28394,,,,,,250,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.015,25,,,,,,,33.97524,3.57341,4.339436,-33.97524,,,,,,250,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.015,100,,,,,,,9.031956,0.928935,4.539776,-9.031956,,,,,,250,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.035,10,,,,,,,62.56713,7.29981,4.057133,-62.56713,,,,,,250,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.035,25,,,,,,,31.40701,3.38771,4.353504,-31.40701,,,,,,250,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.035,100,,,,,,,8.851117,0.916257,4.540736,-8.851117,,,,,,250,no reverse stress allowance
+collapse,high,100 ns PRE fall,5,0.015,10,,,,,,,80.53299,36.4463,-1.457655,43.981,,,,,,1000,no reverse stress allowance
+collapse,high,100 ns PRE fall,5,0.015,25,,,,,,,55.58226,37.6164,-2.913128,-22.27771,,,,,,1000,no reverse stress allowance
+collapse,high,100 ns PRE fall,5,0.015,100,,,,,,,29.57959,17.0671,1.196729,-29.57959,,,,,,1000,no reverse stress allowance
+collapse,high,100 ns PRE fall,5,0.035,10,,,,,,,62.19375,29.0612,-0.884094,14.58509,,,,,,1000,no reverse stress allowance
+collapse,high,100 ns PRE fall,5,0.035,25,,,,,,,46.37359,31.6383,-1.717513,-17.73358,,,,,,1000,no reverse stress allowance
+collapse,high,100 ns PRE fall,5,0.035,100,,,,,,,27.01463,16.092,1.391759,-27.01463,,,,,,1000,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.015,10,,,,,,,115.7111,80.0009,-1.450521,-49.98354,,,,,,1000,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.015,25,,,,,,,82.84985,55.5095,0.4048888,-80.64252,,,,,,1000,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.015,100,,,,,,,36.31243,18.7654,3.188527,-36.31243,,,,,,1000,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.035,10,,,,,,,80.7588,57.2331,0.2743128,-37.13935,,,,,,1000,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.035,25,,,,,,,63.65097,45.344,1.174996,-59.35196,,,,,,1000,no reverse stress allowance
+collapse,high,100 ns PRE fall,13.2,0.035,100,,,,,,,33.15031,17.6692,3.271573,-33.15031,,,,,,1000,no reverse stress allowance
+loading,high,all five after closure,,,,,,,,,0.4217909,,,,,4.57615,0.05,0.001,0.4,4.57079,,illustrative only
+loading,high,all five after closure,,,,,,,,,0.4,,,,,4.57615,0.05,100,0.4,4.57079,,illustrative only
+loading,high,all five after closure,,,,,,,,,0.4,,,,,4.57615,0.05,500,0.4,4.57079,,illustrative only
+loading,high,all five after closure,,,,,,,,,0.4108369,,,,,4.51615,0.2,0.001,0.4,4.533335,,illustrative only
+loading,high,all five after closure,,,,,,,,,0.4,,,,,4.51615,0.2,100,0.4,4.533335,,illustrative only
+loading,high,all five after closure,,,,,,,,,0.3996968,,,,,4.516429,0.2,500,0.4,4.533335,,illustrative only

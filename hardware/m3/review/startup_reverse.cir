@@ -1,0 +1,17 @@
+M3 D reverse exposure BEFORE cessation, not turn-off or SOA prediction
+* @PARAMS@
+* PRE forced low externally; no damping/clamp/source credit after cessation.
+Vpre pre 0 PWL(0 {target} 1u {target} 1.1u 0)
+Rpath pre drain {path}
+Lloop drain bank {ind} ic=0
+Cbank bank 0 {cap} ic={target}
+* Force a sample at the end of the observation window without switching power.
+Vmarker marker 0 PWL(0 0 {1u+delay} 1 {1u+delay+1n} 0)
+Brev rev 0 V=max(0,-i(Lloop))
+.options reltol=1e-6
+.tran 0.5n {1u+delay+1n} 0 {step} uic
+.meas tran i_min min i(Lloop) from=1u to={1u+delay}
+.meas tran q_reverse integ v(rev) from=1u to={1u+delay}
+.meas tran bank_end find v(bank) at={1u+delay}
+.meas tran i_end find i(Lloop) at={1u+delay}
+.end

@@ -1,0 +1,22 @@
+M3 D loading after closure, identical ideal branches (not MAX4995 dynamics)
+* @PARAMS@
+* Loop already closed. 5 parallel output capacitors behind 5 switches.
+Vsrc src 0 {target}
+Rfeed src pre {feed}
+Cpre pre 0 47u ic={target}
+Rpath pre drain 35m
+Lloop drain bank 25n ic=0
+Cbank bank 0 13.2u ic={target}
+Venable cmd 0 PWL(0 0 10u 0 {10u+ramp} 1)
+* Scale the current limit with command during the hypothetical ramp. No ramp
+* control is guaranteed on a MAX4995 ON input. Resistive dummies: 60 / 90 ohms.
+Bports bank out I=5*V(cmd)*min(80m,max(0,(V(bank)-V(out))/0.350))
+Cout out 0 13.2u ic=0
+Rload out 0 {rload/5}
+.options reltol=1e-6
+.tran 20n {12u+ramp+500u} 0 {step} uic
+.meas tran bank_lo min v(bank) from=10u
+.meas tran i_peak max i(Lloop) from=10u
+.meas tran i_ports max par('5*V(cmd)*min(80m,max(0,(V(bank)-V(out))/0.350))') from=10u
+.meas tran out_end find v(out) at={11u+ramp+500u}
+.end

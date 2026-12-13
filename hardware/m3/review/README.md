@@ -1,10 +1,10 @@
-# M3 C | Secondary schematic review — production blocked
+# M3 D | Secondary schematic review — production blocked
 
 **NOT FOR FABRICATION OR ENERGIZATION.** [Project](m3.kicad_pro) · [Root](m3.kicad_sch) · [Monitor](Monitor.kicad_sch) · [PDF](m3.pdf) · [Netlist](net.xml) · [ERC](erc.rpt)
 
-**Release decision:** [Primary and fit](m3primary.md) · [Buck](buck.md) · [Five ports](ports.md). All five branches are drawn, none is powered. The root joins the sense, logic and return nets. CUT12 and DRV12 have no source. BUCK_OUT → PRE and SW_OUT → BANK are intentionally open. XR13 is the bank witness, not a supply. Do not connect these gaps.
+**Release decision:** [Primary and fit](m3primary.md) · [Buck](buck.md) · [Five ports](ports.md) · [Matched startup and reverse collapse](startup.md). All five branches are drawn, none is powered. The root joins the sense, logic and return nets. CUT12 and DRV12 have no source. BUCK_OUT → PRE and SW_OUT → BANK are intentionally open. XR13 is the bank witness, not a supply. XR14 is the open PORT_RUN control interface. Do not connect these gaps.
 
-**Combined screen:** the proposed buck misses the low-mode monitor boundary by 12.89 mV. With the new provisional 350 mΩ port resistance rather than 135 mΩ, subtract another 10.75 mV from the isolated buck study's healthy minima: 2.92444 / 4.39895 V before dynamics. The nominal 70 mA limit is conditional at 3.3 V. ON follows BANK, so precharge cannot assume disabled loads. These findings supersede the individual studies wherever their assumptions differ. No complete source-to-load simulation is claimed.
+**Combined screen:** the proposed buck misses the low-mode monitor boundary by 12.89 mV. With the provisional 350 mΩ port resistance rather than 135 mΩ, subtract another 10.75 mV from the isolated buck study's healthy minima: 2.92444 / 4.39895 V before dynamics. The nominal 70 mA limit is conditional at 3.3 V. Each port now has its own ON pull-down and separate series command resistor; PORT_RUN has no driver. Matched closure improves normal startup in the model but provides no reverse isolation during a hard PRE collapse. No complete source-to-load simulation is claimed.
 
 ![Root](svg/m3.svg)
 ![Monitor](svg/m3-Monitor.svg)
@@ -15,7 +15,7 @@
 ![Buck](svg/m3-Buck.svg)
 ![Ports](svg/m3-Ports.svg)
 
-KiCad 10.0.8 root export. XR markers are review endpoints only. XML source path shortened to the filename. Passive pins do not check drive or power. Extracted CLI reported a missing global api.v1.schema.json resource separately. No qualified mains source, mode interlock, sequencer or complete feed. No PCB or factory files.
+KiCad 10.0.8 root export: 0 ERC errors and warnings; 68 nets, with exact critical memberships and otherwise unchanged connectivity against C. XR markers are review endpoints only. XML source path shortened to the filename. Passive pins do not check drive or power. Extracted CLI reported a missing global api.v1.schema.json resource separately. No qualified mains source, mode interlock, sequencer or complete feed. No PCB or factory files.
 
 ## Guard and bias
 
@@ -28,6 +28,8 @@ Illustrative only: reserve 30 ns of 179.4 ns for the driver. To remove two 35 nC
 U501 TPS70950DBVR uses the plain DBV pinout, not A/B: EN intentionally floating per TI, NC open. At 6 mA assumed AUX load, 13.3 V to 4.9 V gives ~50 mW excluding bias. Require 2.2–47 µF effective total output capacitance and verify ESR and startup. DRV12 is not powered. Check AUX5 injection during collapse, input surge and the complete current budget before enabling.[7]
 
 ## Why SW_OUT stays open
+
+Revision D [screens a two-sided match and default-off loads](startup.md). The following transfer and equalization results are historical C counterexamples, not startup behavior of the revised circuit.
 
 The detector watches PRE, which can **fall** while an empty downstream capacitor rings high. In [transfer.cir](transfer.cir), an ideal abrupt connection joins a charged 47 µF reservoir to 5, 12, 13.2 or 26.4 µF through 25 nH and 35/100/220 mΩ with no regulator refill. The last case lumps the switched capacitance into BANK for sensitivity. At 35 mΩ and 5 µF the simulated peaks are 4.105 and 6.115 V for low and high mode; two of 24 cases exceed the dummy ceilings even before ringing reserve. This is a counterexample to assuming safe closure, not measured overshoot. [Results](transfer.txt).
 

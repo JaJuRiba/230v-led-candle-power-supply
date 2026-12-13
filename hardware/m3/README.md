@@ -1,6 +1,6 @@
 # M3 | One voltage regulator, five current limits
 
-[Revision C: secondary circuit review](review/README.md) · [Schematic PDF](review/m3.pdf)
+[Revision D: secondary circuit review](review/README.md) · [Schematic PDF](review/m3.pdf) · [Default-off ports and matched-startup study](review/startup.md)
 
 [Simulation results and circuit budgets](simulation.md) · [Five-port model](ports.cir) · [Weld fault model](weld.cir)
 
