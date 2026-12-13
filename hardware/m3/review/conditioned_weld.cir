@@ -1,0 +1,21 @@
+M3 secondary fixture: welded final pass element, no physical energization
+* Fixture begins with the final guard already closed. No pass-transistor model.
+.param H=5.6 V0=3.09515 CL=4.7u CO=15u ILIM=0.4 RPATH=0.1
+.param TSTOP=1u TSTEP=1n
+* A settled higher rail upstream of an ideal conditioned source is implicit.
+* Cap CL is AFTER the limiter: its discharge is NOT subject to ILIM.
+Cpin pin 0 {CL} ic={H}
+Cout out 0 {CO} ic={V0}
+* Rpath represents the welded pass + conducting guard path; no L or ESR.
+Rfault pin sense {RPATH}
+Vfault sense out 0
+* Applied from t=0 as a pessimistic full-compliance source term. This can
+* drive pin above H in a very small-C run; there is no supply clamp here.
+Iconditioned 0 pin {ILIM}
+* Observe up to imposed opening time; no model of the actuator after opening.
+Vmarker marker 0 PWL(0 0 {TSTOP} 1 {TSTOP+1n} 0)
+.tran {TSTEP} {TSTOP+1n} 0 {TSTEP} uic
+.meas tran endpoint FIND v(out) AT={TSTOP}
+.meas tran peak MAX v(out) FROM=0 TO={TSTOP}
+.meas tran ipath FIND i(Vfault) AT={TSTOP}
+.end

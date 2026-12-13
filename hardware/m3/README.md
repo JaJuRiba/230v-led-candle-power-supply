@@ -2,7 +2,7 @@
 
 [Revision E: secondary circuit review](review/README.md) · [Schematic PDF](review/m3.pdf) · [Matched closure](review/startup.md) · [Port staging and reverse-path decision](review/staged.md)
 
-[Simulation results and circuit budgets](simulation.md) · [Five-port model](ports.cir) · [Weld fault model](weld.cir)
+[Simulation results and circuit budgets](simulation.md) · [Five-port model](ports.cir) · [Buck weld fault model](weld.cir) · [Alternative higher-rail weld screen](review/conditioned_weld.md)
 
 **Offline secondary design. NOT FOR FABRICATION OR ENERGIZATION.** No external module substituted. P1 remains DC-only. No branch or primary connection released.
 
